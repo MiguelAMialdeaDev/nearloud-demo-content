@@ -1,0 +1,320 @@
+{
+  "verifiedOn": "2026-12-08",
+  "nota": "Datos de ciudad de la guía de Asturias. Cada dato visible lleva al menos dos fuentes consultadas en diciembre de 2026; los que salen de una parada remiten a las fuentes ya verificadas de esa parada.",
+  "portada": "https://commons.wikimedia.org/wiki/File:Ma%C3%B1ana_en_el_Lago_Enol.jpg",
+  "presentacion": "Todos sus datos salen de las historias de las paradas (ovi-catedral, ovi-santa-maria-naranco, cgo-santa-cueva, cgo-capital-reino, cgo-lago-enol, gij-elogio-horizonte, avi-niemeyer, avi-cudillero-marina, rll-tito-bustillo, ovi-gascona) y de rutas.csv; ver sus fuentes en cada parada.",
+  "ciudad": {
+    "cover": [
+      {
+        "fact": "Portada: File:Mañana en el Lago Enol.jpg, CC BY-SA 4.0, Luis Cayola (Lucapelcp), obra propia, 4928 x 3264. Licencia comprobada con la API de Commons el 8 de diciembre de 2026",
+        "urls": [
+          "https://commons.wikimedia.org/wiki/File:Ma%C3%B1ana_en_el_Lago_Enol.jpg",
+          "https://commons.wikimedia.org/w/api.php?action=query&titles=File:Ma%C3%B1ana_en_el_Lago_Enol.jpg&prop=imageinfo&iiprop=url|size|extmetadata&format=json"
+        ]
+      }
+    ],
+    "center": [
+      {
+        "fact": "Centro de la guía en Oviedo, la capital; todas las paradas quedan a menos de 150 km y las zonas de Dónde ir a menos de 30 km",
+        "urls": [
+          "https://es.wikipedia.org/wiki/Oviedo",
+          "https://nominatim.openstreetmap.org/search?q=Oviedo&format=jsonv2"
+        ]
+      }
+    ],
+    "summary": [
+      {
+        "fact": "Las cinco zonas y las rutas a pie y en coche",
+        "urls": [
+          "rutas.csv de la guía (columnas modo y zona)"
+        ]
+      },
+      {
+        "fact": "Un reino nacido en una cueva (Covadonga, hacia 722)",
+        "urls": [
+          "Ver las fuentes de la parada cgo-santa-cueva en su ficha (campo fuentes de cgo-santa-cueva.json)",
+          "https://es.wikipedia.org/wiki/Batalla_de_Covadonga"
+        ]
+      },
+      {
+        "fact": "La sidra se escancia",
+        "urls": [
+          "https://www.turismoasturias.es/gastronomia/sidra",
+          "https://es.wikipedia.org/wiki/Sidra_de_Asturias"
+        ]
+      }
+    ],
+    "food": [
+      {
+        "fact": "Fabada: fabes con compango de chorizo, morcilla y tocino",
+        "urls": [
+          "https://es.wikipedia.org/wiki/Fabada_asturiana",
+          "https://asturias.com/receta-fabada-asturiana/",
+          "https://www.turismoasturias.es/fabada-new"
+        ]
+      },
+      {
+        "fact": "Cachopo: dos filetes de ternera con jamón y queso, empanados y fritos; con patatas; grande, para compartir",
+        "urls": [
+          "https://es.wikipedia.org/wiki/Cachopo",
+          "https://www.turismoasturias.es/es/-/blogs/cachopo-asturiano-origen-y-variedades"
+        ]
+      },
+      {
+        "fact": "Escanciado: chorro desde lo alto contra el borde del vaso, culín de unos dos dedos, se bebe enseguida",
+        "urls": [
+          "https://www.turismoasturias.es/gastronomia/sidra",
+          "https://es.wikipedia.org/wiki/Sidra_de_Asturias",
+          "Ver las fuentes de la parada ovi-gascona en su ficha (campo fuentes de ovi-gascona.json)"
+        ]
+      },
+      {
+        "fact": "Cabrales: queso azul de leche cruda (vaca, oveja o cabra) que madura en cuevas naturales de los Picos de Europa",
+        "urls": [
+          "https://es.wikipedia.org/wiki/Queso_de_Cabrales",
+          "https://www.asturias.es/documents/4911212/4919355/DOP-cabrales.pdf/15d23072-1548-fd72-12c2-a7561f929c18",
+          "https://www.directoalpaladar.com/ingredientes-y-alimentos/como-se-elabora-un-queso-de-cabrales-mitos-y-verdades-sobre-el-mas-famoso-queso-asturiano"
+        ]
+      },
+      {
+        "fact": "Arroz con leche requemado: azúcar por encima quemado con un hierro o gancho caliente (hoy también soplete)",
+        "urls": [
+          "https://www.turismoasturias.es/es/-/arroz-con-leche",
+          "https://asturias.com/receta-arroz-con-leche/"
+        ]
+      }
+    ],
+    "funFacts": [
+      {
+        "fact": "La Cruz de la Victoria, en la Cámara Santa, es la cruz de la bandera de Asturias",
+        "urls": [
+          "Ver las fuentes de la parada ovi-catedral en su ficha (campo fuentes de ovi-catedral.json)",
+          "https://es.wikipedia.org/wiki/Cruz_de_la_Victoria"
+        ]
+      },
+      {
+        "fact": "Parque Nacional de la Montaña de Covadonga, primero de España, julio de 1918; Picos de Europa en 1995",
+        "urls": [
+          "Ver las fuentes de la parada cgo-lago-enol en su ficha (campo fuentes de cgo-lago-enol.json)",
+          "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/picos-europa/historia.html"
+        ]
+      },
+      {
+        "fact": "Carbayones por el Carbayón, talado en 1879 para abrir la calle Uría; placa en la acera",
+        "urls": [
+          "Ver las fuentes de la parada ovi-escandalera en su ficha (campo fuentes de ovi-escandalera.json)"
+        ]
+      },
+      {
+        "fact": "UNESCO inscribe la cultura sidrera asturiana en diciembre de 2024 (decisión 19.COM 7.B.7)",
+        "urls": [
+          "https://ich.unesco.org/en/decisions/19.COM/7.B.7",
+          "https://es.wikipedia.org/wiki/Sidra_de_Asturias",
+          "https://www.turismoasturias.es/gastronomia/sidra"
+        ]
+      },
+      {
+        "fact": "Cudillero en Volver a empezar, primer Óscar español a película de habla no inglesa",
+        "urls": [
+          "Ver las fuentes de la parada avi-cudillero-marina en su ficha (campo fuentes de avi-cudillero-marina.json)"
+        ]
+      },
+      {
+        "fact": "Virgen sumergida en el lago Enol desde 1972; los buzos la sacan cada 8 de septiembre",
+        "urls": [
+          "Ver las fuentes de la parada cgo-lago-enol en su ficha (campo fuentes de cgo-lago-enol.json)"
+        ]
+      }
+    ],
+    "arrival": [
+      {
+        "fact": "Aeropuerto en Santiago del Monte (Castrillón); 15 km de Avilés, 40 de Gijón y 47 de Oviedo",
+        "urls": [
+          "https://es.wikipedia.org/wiki/Aeropuerto_de_Asturias",
+          "https://asturias.com/como-llegar-a-asturias-en-avion/"
+        ]
+      },
+      {
+        "fact": "Bus ALSA del aeropuerto a Oviedo, Gijón y Avilés, más o menos cada hora de 6:00 a 0:00, parada junto a Llegadas; para en Salinas y Piedras Blancas",
+        "urls": [
+          "https://www.aena.es/es/asturias/como-llegar/autobus.html",
+          "https://www.alsa.com/en/airports/asturias",
+          "https://asturias.com/como-llegar-a-asturias-en-avion/"
+        ]
+      },
+      {
+        "fact": "Duración del bus: unos 45 min a Oviedo, 35 a 45 a Gijón, 15 a 25 a Avilés",
+        "urls": [
+          "https://www.alsa.com/en/airports/asturias",
+          "https://www.omio.es/autobuses/aeropuerto-de-asturias/oviedo-mruqw"
+        ]
+      },
+      {
+        "fact": "Tren Madrid a Oviedo en unas 3 h 10 a 3 h 35 según el tren (AVE, Avlo, Alvia), sigue hasta Gijón",
+        "urls": [
+          "https://asturias.com/como-llegar-a-asturias-en-ave/",
+          "https://www.thetrainline.com/train-times/madrid-to-oviedo",
+          "https://www.omio.co.uk/trains/madrid/oviedo",
+          "https://es.wikipedia.org/wiki/Variante_de_Pajares"
+        ]
+      },
+      {
+        "fact": "ALSA tiene rutas entre Oviedo y Cangas de Onís, Ribadesella y Llanes; el Principado añadió en 2024 una línea exprés Llanes a Oviedo con parada en Ribadesella",
+        "urls": [
+          "https://www.alsa.com/ruta/oviedo-cangues-de-onis",
+          "https://www.alsa.com/ruta/ribadesella-llanes",
+          "https://actualidad.asturias.es/documents/533407/0/2024_03_02+NP+Llanes+linea+expres+autobus.pdf"
+        ]
+      },
+      {
+        "fact": "Acceso regulado a los Lagos 2026: fechas, bus desde Cangas o Covadonga, 9 € adulto, 3,50 € de 4 a 11 años, gratis menores de 3, venta en buslagoscovadonga.es, en aparcamiento solo si quedan plazas, primer bus 8:00, última subida 17:45 hasta septiembre y 16:00 desde octubre",
+        "urls": [
+          "https://www.turismoasturias.es/es/organiza-tu-viaje/como-llegar/acceso-a-lagos",
+          "https://asturias.com/plan-de-lagos-de-covadonga/",
+          "Ver las fuentes de la parada cgo-lago-enol en su ficha (campo fuentes de cgo-lago-enol.json)"
+        ]
+      }
+    ],
+    "monuments": [
+      {
+        "fact": "Precios, notas y enlaces copiados de ciudad-monumentos.json, que sale de las paradas ya verificadas (ovi-catedral, ovi-santa-maria-naranco, ovi-san-miguel-lillo, ovi-santullano, gij-jardin-botanico, gij-universidad-laboral, gij-acuario, avi-franciscanos, avi-san-nicolas, avi-gauzon, avi-selgas, cgo-basilica, rll-tito-bustillo, rll-san-antolin-bedon); los datos sin confirmar van con SUPUESTO y la app no los enseña",
+        "urls": [
+          "expansion/asturias/ciudad-monumentos.json"
+        ]
+      }
+    ],
+    "luggage": [
+      {
+        "fact": "Radical Storage y Stasher tienen puntos de consigna en comercios de Oviedo (cerca de la catedral y de la estación de tren)",
+        "urls": [
+          "https://radicalstorage.com/luggage-storage/oviedo/centro-comercial-los-prados/luggage-storage-cathedral-of-san-salvador",
+          "https://italo.radicalstorage.com/luggage-storage/oviedo/oviedo-train-station/luggage-storage-oviedo-train-station",
+          "https://stasher.com/luggage-storage/oviedo"
+        ]
+      }
+    ],
+    "zoneNotes": [
+      {
+        "fact": "Bus a los Lagos los días de acceso regulado, 9 €, en buslagoscovadonga.es",
+        "urls": [
+          "https://www.turismoasturias.es/es/organiza-tu-viaje/como-llegar/acceso-a-lagos",
+          "https://asturias.com/plan-de-lagos-de-covadonga/"
+        ]
+      }
+    ],
+    "dayCost": [
+      {
+        "fact": "Menú del día en Asturias 2026: 14 € de media (Hostelería de España y Edenred)",
+        "urls": [
+          "https://www.que.es/2026/11/30/precio-menu-del-dia-2026/",
+          "https://www.xataka.com/magnet/hosteleros-han-subido-menu-dia-rozar-15-euros-no-esta-claro-que-eso-vaya-a-salvarlo-su-crisis-existencial"
+        ]
+      },
+      {
+        "fact": "Bus Lagos 9 € y 3,50 €; lanzadera Cangas a Covadonga 1,55 € solo ida",
+        "urls": [
+          "https://www.turismoasturias.es/es/organiza-tu-viaje/como-llegar/acceso-a-lagos",
+          "https://asturias.com/plan-de-lagos-de-covadonga/"
+        ]
+      },
+      {
+        "fact": "Catedral 8 €, Acuario 21,50 € y 13 €, Tito Bustillo 4,14 € y miércoles gratis",
+        "urls": [
+          "expansion/asturias/ciudad-monumentos.json y fuentes de ovi-catedral, gij-acuario, rll-tito-bustillo"
+        ]
+      },
+      {
+        "fact": "Días de ejemplo sumados solo con esos precios: 14 + 8 = 22; 9 + 14 = 23; 21,50 + 14 = 35,50",
+        "urls": [
+          "cálculo propio"
+        ]
+      }
+    ]
+  },
+  "zones": {
+    "gascona-comer": [
+      {
+        "fact": "Más de diez sidrerías en unos 250 m; sidra por botellas, para compartir; a unos 200 m de la catedral (distancia entre coordenadas)",
+        "urls": [
+          "Ver las fuentes de la parada ovi-gascona en su ficha (campo fuentes de ovi-gascona.json)"
+        ]
+      }
+    ],
+    "fontan-comer": [
+      {
+        "fact": "Plaza de soportales con sidrerías y terrazas, mercado cubierto, mercadillo jueves y sábados por la mañana; a unos 110 m de la plaza de la Constitución",
+        "urls": [
+          "Ver las fuentes de la parada ovi-fontan en su ficha (campo fuentes de ovi-fontan.json)"
+        ]
+      }
+    ],
+    "galiana-comer": [
+      {
+        "fact": "Más de 250 m de soportales, antes talleres de artesanos, hoy bares y restaurantes; se llena a la hora del vermú; arranca en la plaza Álvarez Acebal",
+        "urls": [
+          "Ver las fuentes de la parada avi-galiana en su ficha (campo fuentes de avi-galiana.json)"
+        ]
+      }
+    ],
+    "naranco-aire-libre": [
+      {
+        "fact": "Cima a unos 635 m, Oviedo a los pies, con día despejado el mar y los Picos; se sube en coche por la avenida de los Monumentos",
+        "urls": [
+          "Ver las fuentes de la parada ovi-cristo-naranco en su ficha (campo fuentes de ovi-cristo-naranco.json)"
+        ]
+      }
+    ],
+    "campo-san-francisco-aire-libre": [
+      {
+        "fact": "Unas nueve hectáreas, casi mil árboles, paseo del Bombé y quiosco de la música; junto a la Escandalera",
+        "urls": [
+          "Ver las fuentes de la parada ovi-campo-san-francisco en su ficha (campo fuentes de ovi-campo-san-francisco.json)"
+        ]
+      }
+    ],
+    "san-lorenzo-aire-libre": [
+      {
+        "fact": "Playa de alrededor de kilómetro y medio, paseo de unos tres kilómetros recorrido todo el año; con pleamar queda poca playa; empieza junto a San Pedro",
+        "urls": [
+          "Ver las fuentes de la parada gij-muro-san-lorenzo en su ficha (campo fuentes de gij-muro-san-lorenzo.json)"
+        ]
+      }
+    ],
+    "santa-catalina-aire-libre": [
+      {
+        "fact": "Parque en lo alto de Cimadevilla con el Elogio del Horizonte; vistas a San Lorenzo y al puerto deportivo",
+        "urls": [
+          "Ver las fuentes de la parada gij-elogio-horizonte en su ficha (campo fuentes de gij-elogio-horizonte.json)"
+        ]
+      }
+    ],
+    "salinas-aire-libre": [
+      {
+        "fact": "Casi tres kilómetros de playa hasta la ría, dunas de El Espartal con pasarelas, escuelas de surf, socorristas del 1 de junio al 30 de septiembre",
+        "urls": [
+          "Ver las fuentes de la parada avi-salinas en su ficha (campo fuentes de avi-salinas.json)"
+        ]
+      },
+      {
+        "fact": "El bus del aeropuerto para en Salinas",
+        "urls": [
+          "https://www.aena.es/es/asturias/como-llegar/autobus.html",
+          "https://es.wikipedia.org/wiki/Aeropuerto_de_Asturias"
+        ]
+      }
+    ]
+  },
+  "descartados": [
+    "Precio del bus ALSA del aeropuerto: solo agregadores (Omio, Movelia: desde unos 9 € a Oviedo o Gijón, unos 5 € a Avilés); ALSA y el CTA no lo muestran sin su buscador. En la guía va 'Consulta la tarifa en alsa.es'.",
+    "Precio del tren Madrid a Asturias: tarifa dinámica de Renfe; solo cifras de agregadores. En la guía va 'Según antelación'.",
+    "Nombre del tren Avril en la relación Madrid a Asturias: no confirmado en dos fuentes; se dice tren de alta velocidad de Renfe.",
+    "Duración de Madrid a Gijón (3 h 47 en asturias.com): una sola fuente.",
+    "Aparcamientos del plan de Lagos: 3 € según Turismo Asturias y 2 € según asturias.com; no se pone.",
+    "Billete sencillo de bus urbano (TUA Oviedo 1,20 €, Emtusa Gijón 1,50 €): solo redtransporte.com, sin web oficial leída; fuera del coste del día.",
+    "Precio de una botella de sidra en sidrería (unos 3 € en una guía de Turismo Asturias de 2022): dato viejo, fuera del coste del día.",
+    "Taquillas automáticas de la estación de autobuses de Oviedo: ALSA y Stasher no coinciden; no se pone.",
+    "Cachopo: año de origen (bar Pelayo de Oviedo, 1947 o mediados de los cuarenta) y autoría: las fuentes no coinciden; no se pone.",
+    "Faba asturiana: DOP según Wikipedia, IGP según Turismo Asturias; no se pone.",
+    "Zonas de Dónde ir en Cangas de Onís, Covadonga, los Lagos, Ribadesella y Llanes: el validador no deja zonas a más de 30 km del centro (Oviedo) y estas quedan a 60 a 95 km."
+  ]
+}

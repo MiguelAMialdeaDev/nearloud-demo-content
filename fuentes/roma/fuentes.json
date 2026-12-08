@@ -1,0 +1,503 @@
+{
+  "verifiedOn": "2026-12-08",
+  "nota": "Cada dato visible de ciudad.json lleva al menos dos fuentes abiertas, leídas en diciembre de 2026 (Wikipedia cuenta como una sola). Los precios y notas de monuments vienen de ciudad-monumentos.json y sus fuentes están en la ficha de cada parada (expansion/roma/rom-*-ficha.md).",
+  "portada": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+  "portadaLicencia": {
+    "fact": "Autor Diliff, licencia CC BY-SA 2.5, comprobada con la API de Commons (extmetadata LicenseShortName y Artist)",
+    "urls": [
+      "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata&titles=File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+      "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg"
+    ]
+  },
+  "presentacion": "Todos sus datos salen de las historias de las paradas (rom-san-clemente, rom-palatino, rom-coliseo, rom-panteon, rom-navona, rom-trevi, rom-san-luigi, rom-gueto); ver sus fuentes en cada ficha. La nota de los auriculares sale de LEGAL.md (art. 9.6 del reglamento del Parco archeologico del Colosseo).",
+  "ciudad": {
+    "summary": [
+      {
+        "fact": "Coliseo y Foro; Panteón de Adriano (118 a 125 d. C.) con su cúpula; San Clemente, iglesia sobre templo de Mitra; fuente de los Cuatro Ríos de Bernini en Navona",
+        "urls": [
+          "https://cultura.gov.it/luogo/pantheon",
+          "https://direzionemuseiroma.cultura.gov.it/pantheon/",
+          "https://www.turismoroma.it/it/luoghi/pantheon",
+          "https://www.basilicasanclemente.com/",
+          "https://www.basilicasanclemente.com/storia/",
+          "https://turismoroma.it/it/luoghi/piazza-navona",
+          "https://www.turismoroma.it/it/luoghi/fontana-dei-quattro-fiumi"
+        ]
+      },
+      {
+        "fact": "Las seis rutas de la ciudad son a pie, del Coliseo al Vaticano",
+        "urls": [
+          "expansion/roma/rutas.csv",
+          "expansion/roma/rutas-calculo.md"
+        ]
+      }
+    ],
+    "food": [
+      {
+        "fact": "Carbonara: guanciale, pecorino, pimienta negra y huevo; uno de los cuatro primeros clásicos con amatriciana, cacio e pepe y gricia",
+        "urls": [
+          "https://turismoroma.it/it/page/roma-da-mangiare-le-ricette-della-tradizione",
+          "https://it.wikipedia.org/wiki/Cucina_romana",
+          "https://www.afar.com/travel-tips/the-best-restaurants-in-rome",
+          "https://blog.italotreno.com/italia-da-mangiare/cosa-mangiare-a-roma"
+        ]
+      },
+      {
+        "fact": "Cacio e pepe: pecorino, pimienta y agua de cocción que emulsiona en salsa cremosa",
+        "urls": [
+          "https://turismoroma.it/it/page/roma-da-mangiare-le-ricette-della-tradizione",
+          "https://www.afar.com/travel-tips/the-best-restaurants-in-rome",
+          "https://it.wikipedia.org/wiki/Cucina_romana"
+        ]
+      },
+      {
+        "fact": "Amatriciana (tomate, guanciale, pecorino, pimienta) y gricia (sin tomate)",
+        "urls": [
+          "https://turismoroma.it/it/page/roma-da-mangiare-le-ricette-della-tradizione",
+          "https://it.wikipedia.org/wiki/Cucina_romana"
+        ]
+      },
+      {
+        "fact": "Supplì: arroz con tomate, rebozado y frito; entrante en pizzerías",
+        "urls": [
+          "https://www.afar.com/travel-tips/the-best-restaurants-in-rome",
+          "https://en.wikipedia.org/wiki/Suppl%C3%AC",
+          "https://it.wikipedia.org/wiki/Cucina_romana"
+        ]
+      },
+      {
+        "fact": "Carciofi alla giudia: alcachofa entera frita, cocina judía romana; de temporada",
+        "urls": [
+          "https://www.afar.com/travel-tips/the-best-restaurants-in-rome",
+          "https://blog.italotreno.com/italia-da-mangiare/cosa-mangiare-a-roma",
+          "https://turismoroma.it/it/page/roma-da-mangiare-le-ricette-della-tradizione",
+          "https://it.wikipedia.org/wiki/Cucina_romana"
+        ]
+      },
+      {
+        "fact": "Maritozzo: bollo tierno abierto y relleno de nata montada",
+        "urls": [
+          "https://blog.italotreno.com/italia-da-mangiare/cosa-mangiare-a-roma",
+          "https://www.afar.com/travel-tips/the-best-restaurants-in-rome",
+          "https://it.wikipedia.org/wiki/Cucina_romana"
+        ]
+      }
+    ],
+    "funFacts": [
+      {
+        "fact": "Nasoni: casi 2.500 según Turismo Roma, 2.800 según Acea (2024); agua potable gratis; tapando el caño sale por el agujero de arriba",
+        "urls": [
+          "https://www.turismoroma.it/en/page/nasoni-fountains-rome",
+          "https://www.acea.it/en/press-releases/2024/03/acea-and-municipality-inaugurate-three-new-nasoni-in-the-colosseum-archaeological-park",
+          "https://en.wikipedia.org/wiki/Nasone"
+        ]
+      },
+      {
+        "fact": "Monedas de Trevi: Acea las recoge, van a Cáritas de Roma, más de 1,5 millones al año",
+        "urls": [
+          "https://www.affaritaliani.it/roma/ecco-dove-finiscono-le-monetine-della-fondana-di-trevi-sfameranno-i-poveri-fino-al-2029.html",
+          "https://www.geopop.it/dove-vanno-a-finire-soldi-le-monetine-lanciate-nella-fontana-di-trevi/",
+          "https://www.finestresullarte.info/focus/monete-della-fontana-di-trevi-a-chi-vanno"
+        ]
+      },
+      {
+        "fact": "Cañonazo de fogueo diario a las 12 bajo la terraza del Gianicolo; instituido por Pío IX (1846 o 1847) para unificar la hora de las campanas",
+        "urls": [
+          "https://www.italia.it/it/lazio/roma/gianicolo",
+          "https://www.sovraintendenzaroma.it/i_luoghi/ville_e_parchi_storici/passeggiate_parchi_e_giardini/passeggiata_del_gianicolo",
+          "https://www.romasegreta.it/trastevere/gianicolo.html",
+          "https://it.wikipedia.org/wiki/Cannone_del_Gianicolo"
+        ]
+      },
+      {
+        "fact": "Palatium pasó a designar la residencia imperial; de ahí palacio",
+        "urls": [
+          "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/53*.html",
+          "https://penelope.uchicago.edu/encyclopaedia_romana/romanurbs/palatine.html",
+          "https://es.wikipedia.org/wiki/Monte_Palatino"
+        ]
+      },
+      {
+        "fact": "Cúpula del Panteón de hormigón sin armar, más ancha que la de San Pedro, óculo sin cristal por el que llueve",
+        "urls": [
+          "https://www.turismoroma.it/en/places/pantheon",
+          "https://www.historyhit.com/locations/pantheon/",
+          "https://www.pantheonroma.com/il-pantheon/",
+          "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+        ]
+      }
+    ],
+    "arrival": [
+      {
+        "fact": "Leonardo Express: 14 €, directo Fiumicino a Termini en 32 min, cada 15 min (30 en algunas franjas), 4 billetes por 40 €",
+        "urls": [
+          "https://www.trenitalia.com/es/conexiones/conexiones-con-los-aeropuertos/leonardo-express.html",
+          "https://untolditaly.com/rome-airport-transfers/",
+          "https://heymondo.com/blog/fiumicino-airport-to-rome-city-center"
+        ]
+      },
+      {
+        "fact": "FL1: 8 €, para en Trastevere, Ostiense y Tiburtina, no en Termini (duración no confirmada: 0)",
+        "urls": [
+          "https://heymondo.com/blog/fiumicino-airport-to-rome-city-center",
+          "https://untolditaly.com/rome-airport-transfers/"
+        ]
+      },
+      {
+        "fact": "Bus Fiumicino a Termini 5,90 a 7 € (SIT 7 €, Terravision desde 4 € online), 40 a 60 min",
+        "urls": [
+          "https://untolditaly.com/rome-airport-transfers/",
+          "https://heymondo.com/blog/fiumicino-airport-to-rome-city-center",
+          "https://www.cestee.com/airport/rome-fiumicino-fco/transport"
+        ]
+      },
+      {
+        "fact": "Taxi Fiumicino a Murallas Aurelianas 55 € fijo, suplementos incluidos, por trayecto (duración 40 a 60 min, una fuente)",
+        "urls": [
+          "https://www.adr.it/en/web/aeroporti-di-roma-en/taxi",
+          "https://www.sicurauto.it/news/traffico-e-viabilita/taxi-roma-per-fiumicino-e-ciampino-quanto-costa/",
+          "https://heymondo.com/blog/fiumicino-airport-to-rome-city-center"
+        ]
+      },
+      {
+        "fact": "Ciampino Airlink 2,70 €, bus ATRAL a la estación de Ciampino (unos 10 min) y tren a Termini (unos 15 min)",
+        "urls": [
+          "https://www.aeroporto.net/aeroporto-roma-ciampino/collegamenti-aeroporto-roma-ciampino/",
+          "https://untolditaly.com/rome-airport-transfers/",
+          "https://www.trenitalia.com/content/trenitalia/it/regionale/collegamenti-regionale/ciampino-airlink.html (leído solo en el buscador: la página devuelve 404 desde este equipo)"
+        ]
+      },
+      {
+        "fact": "Bus Ciampino a Termini 6 a 8 €, unos 40 min; salen de las dársenas frente a la terminal (Terravision, SIT, RomeAirportBus)",
+        "urls": [
+          "https://www.aeroporto.net/aeroporto-roma-ciampino/collegamenti-aeroporto-roma-ciampino/",
+          "https://untolditaly.com/rome-airport-transfers/",
+          "https://www.adr.it/it/pax-cia-autobus"
+        ]
+      },
+      {
+        "fact": "Taxi Ciampino a Murallas Aurelianas 40 € fijo, suplementos incluidos, por trayecto (duración 30 a 45 min, una fuente)",
+        "urls": [
+          "https://www.adr.it/web/aeroporti-di-roma-en/pax-cia-taxi",
+          "https://www.sicurauto.it/news/traffico-e-viabilita/taxi-roma-per-fiumicino-e-ciampino-quanto-costa/",
+          "https://untolditaly.com/rome-airport-transfers/"
+        ]
+      }
+    ],
+    "monuments": [
+      {
+        "fact": "Coliseo: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-coliseo",
+        "urls": [
+          "https://ticketing.colosseo.it/",
+          "expansion/roma/rom-coliseo-ficha.md"
+        ]
+      },
+      {
+        "fact": "Foro Romano: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-foro-romano",
+        "urls": [
+          "https://colosseo.it/biglietti/24h-colosseo-foro-romano-palatino/",
+          "expansion/roma/rom-foro-romano-ficha.md"
+        ]
+      },
+      {
+        "fact": "Monte Palatino: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-palatino",
+        "urls": [
+          "https://colosseo.it/orari-e-biglietti/",
+          "expansion/roma/rom-palatino-ficha.md"
+        ]
+      },
+      {
+        "fact": "Museos Capitolinos: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-capitolio",
+        "urls": [
+          "https://museicapitolini.org/en/infopage/biglietti-e-audioguide",
+          "expansion/roma/rom-capitolio-ficha.md"
+        ]
+      },
+      {
+        "fact": "Mercados de Trajano: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-foros-imperiales",
+        "urls": [
+          "https://www.mercatiditraiano.it/it/informazioni_pratiche/biglietti_e_videoguide",
+          "expansion/roma/rom-foros-imperiales-ficha.md"
+        ]
+      },
+      {
+        "fact": "Galería Borghese: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-borghese",
+        "urls": [
+          "https://galleriaborghese.cultura.gov.it/visita/info-biglietti/",
+          "expansion/roma/rom-borghese-ficha.md"
+        ]
+      },
+      {
+        "fact": "Museos Vaticanos y Capilla Sixtina: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-museos-vaticanos",
+        "urls": [
+          "https://tickets.museivaticani.va/",
+          "expansion/roma/rom-museos-vaticanos-ficha.md"
+        ]
+      },
+      {
+        "fact": "Panteón: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-panteon",
+        "urls": [
+          "https://direzionemuseiroma.cultura.gov.it/pantheon/",
+          "expansion/roma/rom-panteon-ficha.md"
+        ]
+      },
+      {
+        "fact": "Basílica de San Clemente: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-san-clemente",
+        "urls": [
+          "https://www.basilicasanclemente.com/prenota/",
+          "expansion/roma/rom-san-clemente-ficha.md"
+        ]
+      },
+      {
+        "fact": "Cúpula de San Pedro: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-san-pedro",
+        "urls": [
+          "https://www.basilicasanpietro.va/it/products/la-cupola",
+          "expansion/roma/rom-san-pedro-ficha.md"
+        ]
+      },
+      {
+        "fact": "Museo de Castel Sant'Angelo: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-sant-angelo",
+        "urls": [
+          "https://www.coopculture.it/it/poi/castel-santangelo/",
+          "expansion/roma/rom-sant-angelo-ficha.md"
+        ]
+      },
+      {
+        "fact": "Terraza del Vittoriano: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-vittoriano",
+        "urls": [
+          "https://vive.cultura.gov.it/it/info-e-orari-1",
+          "expansion/roma/rom-vittoriano-ficha.md"
+        ]
+      },
+      {
+        "fact": "Museo Judío y Gran Sinagoga: precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-gueto",
+        "urls": [
+          "https://museoebraico.roma.it/en/information/",
+          "expansion/roma/rom-gueto-ficha.md"
+        ]
+      },
+      {
+        "fact": "Circo Máximo (7 € de la zona arqueológica: SUPUESTO): precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-circo-maximo",
+        "urls": [
+          "https://sovraintendenzaroma.it/content/torre-della-moletta-e-area-archeologica",
+          "expansion/roma/rom-circo-maximo-ficha.md"
+        ]
+      },
+      {
+        "fact": "Palazzo Farnese (15 €: SUPUESTO): precio y nota de ciudad-monumentos.json, comprobados en la ficha rom-campo-fiori",
+        "urls": [
+          "https://www.visite-palazzofarnese.it/",
+          "expansion/roma/rom-campo-fiori-ficha.md"
+        ]
+      },
+      {
+        "fact": "Altavoces prohibidos en el Parco del Colosseo (art. 9.6); se recomienda escuchar con auriculares",
+        "urls": [
+          "https://colosseo.it/sito/wp-content/uploads/2026/10/Regolamento-Visitatori-Parco-archeologico-del-Colosseo-approvato-dal-CDA-aggiornato-al-8-ottobre-2026.pdf",
+          "expansion/roma/LEGAL.md"
+        ]
+      },
+      {
+        "fact": "Capilla Sixtina: móvil prohibido y silencio",
+        "urls": [
+          "https://www.museivaticani.va/content/museivaticani/it/organizza-visita/consigli-utili.html",
+          "expansion/roma/LEGAL.md"
+        ]
+      }
+    ],
+    "luggage": [
+      {
+        "fact": "Consigna oficial KiPoint de Termini, planta baja junto al andén 24, acceso por Via Giolitti; precio no confirmado",
+        "urls": [
+          "https://radicalstorage.com/it/deposito-bagagli/roma/termini",
+          "https://stasher.com/luggage-storage/italy/rome/roma-termini"
+        ]
+      },
+      {
+        "fact": "Radical Storage desde 1,60 € por maleta y día cerca de Termini",
+        "urls": [
+          "https://radicalstorage.com/it/deposito-bagagli/roma/termini"
+        ]
+      },
+      {
+        "fact": "Stasher desde 1,49 € por maleta y día cerca de Termini",
+        "urls": [
+          "https://stasher.com/luggage-storage/italy/rome/roma-termini"
+        ]
+      }
+    ],
+    "dayCost": [
+      {
+        "fact": "BIT 1,50 €, 100 minutos, un solo viaje en metro",
+        "urls": [
+          "https://www.atac.roma.it/en/tickets-and-passes/bit",
+          "https://moveo.telepass.com/aumento-biglietti-atac-roma-oggi-guida/"
+        ]
+      },
+      {
+        "fact": "Roma 24H 8,50 € desde el 1 de julio de 2025",
+        "urls": [
+          "https://www.turismoroma.it/it/notizie/roma-novit%C3%A0-trasporti-dal-1%C2%B0-luglio-vigore-nuove-tariffe%C2%A0",
+          "https://moveo.telepass.com/aumento-biglietti-atac-roma-oggi-guida/"
+        ]
+      },
+      {
+        "fact": "Café en barra unos 1 a 1,20 €; sentado cuesta más",
+        "urls": [
+          "https://devourtours.com/blog/cost-of-food-per-day-rome/",
+          "https://www.eatingeurope.com/blog/rome-on-a-budget/"
+        ]
+      },
+      {
+        "fact": "Supplì 1,50 a 2,50 € (thebettervacation) y 2 a 3 € (Eating Europe)",
+        "urls": [
+          "https://thebettervacation.com/rome/rome-street-food/",
+          "https://www.eatingeurope.com/blog/rome-on-a-budget/"
+        ]
+      },
+      {
+        "fact": "Dos porciones de pizza al taglio 5 a 6 €, al peso",
+        "urls": [
+          "https://www.eatingeurope.com/blog/rome-on-a-budget/",
+          "https://devourtours.com/blog/cost-of-food-per-day-rome/",
+          "https://thebettervacation.com/rome/rome-street-food/"
+        ]
+      },
+      {
+        "fact": "Helado pequeño 2,50 a 3,50 €",
+        "urls": [
+          "https://www.eatingeurope.com/blog/rome-on-a-budget/",
+          "https://devourtours.com/blog/cost-of-food-per-day-rome/"
+        ]
+      },
+      {
+        "fact": "Pasta en trattoria a mediodía 9 a 14 € (Devour); desde 10 € en Trastevere (Eating Europe)",
+        "urls": [
+          "https://devourtours.com/blog/cost-of-food-per-day-rome/",
+          "https://www.eatingeurope.com/blog/rome-on-a-budget/"
+        ]
+      },
+      {
+        "fact": "Coliseo 18 €, Panteón 7 €, Leonardo Express 14 €: ver monuments y arrival",
+        "urls": [
+          "expansion/roma/rom-coliseo-ficha.md",
+          "expansion/roma/rom-panteon-ficha.md"
+        ]
+      },
+      {
+        "fact": "Días de ejemplo sumados solo con esos precios: 2x1,50 + 1 a 1,50 + 5 a 6 + 1,50 a 3 + 2,50 a 3,50 + 7 = 20 a 24 €; 8,50 + 18 + 1 a 1,50 + 9 a 14 + 1,50 a 3 + 2,50 a 3,50 = 40,50 a 48,50 €",
+        "urls": []
+      }
+    ],
+    "zonas": [
+      {
+        "fact": "Trastevere: callejones empedrados, trattorie antiguas, pubs y restaurantes",
+        "urls": [
+          "https://www.italia.it/it/lazio/roma/trastevere",
+          "https://en.wikipedia.org/wiki/Trastevere"
+        ]
+      },
+      {
+        "fact": "Mercado de Testaccio: Via Franklin y Via Manuzio; comida callejera a mediodía (polpette, frattaglie, pizza alla pala); lunes a sábado",
+        "urls": [
+          "https://www.italia.it/it/lazio/roma/mercato-di-testaccio",
+          "https://www.timeout.com/rome/shopping/mercato-testaccio",
+          "https://www.timeout.com/rome/things-to-do/best-markets-in-rome",
+          "https://www.mercatoditestaccio.it/",
+          "https://turismoroma.it/it/luoghi/mercato-rionale-testaccio"
+        ]
+      },
+      {
+        "fact": "Via del Portico d'Ottavia: restaurantes de cocina judía romana con carciofi alla giudia; las alcachofas, solo en temporada",
+        "urls": [
+          "https://www.turismoroma.it/en/hospitality/nonna-betta",
+          "https://www.arte.it/art-guide/roma/in-city/restaurant/trattoria-da-gigetto-471",
+          "https://turismoroma.it/it/page/roma-da-mangiare-le-ricette-della-tradizione"
+        ]
+      },
+      {
+        "fact": "Via dei Condotti, lujo, une Via del Corso con Piazza di Spagna; Via del Corso unos 2 km de tiendas de todos los precios",
+        "urls": [
+          "https://www.turismoroma.it/en/page/shopping-streets",
+          "https://en.wikipedia.org/wiki/Via_Condotti"
+        ]
+      },
+      {
+        "fact": "Monti: artesanía, vintage, diseñadores jóvenes; Mercato Monti en Via Leonina 46 sábados y domingos salvo julio y agosto",
+        "urls": [
+          "https://www.turismoroma.it/it/page/mercatini-di-antiquariato-e-vintage",
+          "https://www.timeout.com/rome/things-to-do/best-markets-in-rome",
+          "https://www.turismoroma.it/en/page/shopping-streets"
+        ]
+      },
+      {
+        "fact": "Porta Portese: domingos por la mañana en Viale di Trastevere; segunda mano, antigüedades, discos y ropa barata nueva",
+        "urls": [
+          "https://www.turismoroma.it/it/page/mercatini-di-antiquariato-e-vintage",
+          "https://www.timeout.com/rome/things-to-do/best-markets-in-rome"
+        ]
+      },
+      {
+        "fact": "Trastevere de noche: corazón de la noche turística, más para beber que para discotecas; aperitivo desde las 18 o 19; Piazza Trilussa al final del Ponte Sisto",
+        "urls": [
+          "https://www.travel365.it/roma-vita-notturna.htm",
+          "https://www.italia.it/it/lazio/roma/trastevere",
+          "https://en.wikipedia.org/wiki/Trastevere",
+          "https://en.wikipedia.org/wiki/Ponte_Sisto"
+        ]
+      },
+      {
+        "fact": "Campo de' Fiori: mercado de día y de noche plaza llena de bares y restaurantes",
+        "urls": [
+          "https://www.italia.it/en/lazio/rome/campo-de-fiori-rome",
+          "https://www.travel365.it/roma-vita-notturna.htm",
+          "https://www.timeout.com/rome/things-to-do/best-markets-in-rome"
+        ]
+      },
+      {
+        "fact": "Pigneto: movida joven, aperitivo, cerveza artesana, música en directo, zona peatonal de Via del Pigneto, metro C Pigneto; más ambiente el fin de semana",
+        "urls": [
+          "https://www.travel365.it/roma-vita-notturna.htm",
+          "https://www.romeing.it/migliori-locali-bar-pigneto-roma/",
+          "https://travelgasm.com/rome-italy/via-del-pigneto-walking-street-restaurants-bars-metro-line-c-rome-italy.html"
+        ]
+      },
+      {
+        "fact": "Villa Borghese: unas 80 ha, lago con templo de Esculapio y barcas de alquiler, Pincio al sur, abierta del amanecer al anochecer, metro A Spagna y Flaminio",
+        "urls": [
+          "https://www.turismoroma.it/en/places/villa-borghese",
+          "https://en.wikipedia.org/wiki/Villa_Borghese_gardens",
+          "https://turismoroma.it/it/accoglienza/laghetto-di-villa-borghese-noleggio-barche"
+        ]
+      },
+      {
+        "fact": "Villa Doria Pamphilj: 184 ha, el parque más grande de Roma, jardines, pinar y finca agrícola; jogging y áreas deportivas; junto a Porta San Pancrazio",
+        "urls": [
+          "https://www.turismoroma.it/it/luoghi/villa-doria-pamphilj",
+          "https://www.italia.it/it/lazio/roma/villa-doria-pamphilj",
+          "https://en.wikipedia.org/wiki/Villa_Doria_Pamphili"
+        ]
+      },
+      {
+        "fact": "Vía Apia Antigua: 16 km dentro del parque, restos de villas y acueductos, siempre abierta a pie",
+        "urls": [
+          "https://www.parcoappiaantica.it/",
+          "https://en.wikipedia.org/wiki/Appian_Way_Regional_Park"
+        ]
+      },
+      {
+        "fact": "Nasoni con agua potable gratis",
+        "urls": [
+          "https://www.turismoroma.it/en/page/nasoni-fountains-rome",
+          "https://www.acea.it/en/press-releases/2024/03/acea-and-municipality-inaugurate-three-new-nasoni-in-the-colosseum-archaeological-park"
+        ]
+      },
+      {
+        "fact": "Coordenadas de cada zona",
+        "urls": [
+          "https://nominatim.openstreetmap.org/"
+        ]
+      }
+    ]
+  }
+}

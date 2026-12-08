@@ -1,0 +1,365 @@
+{
+  "cityId": "asturias",
+  "name": "Asturias",
+  "country": "ES",
+  "centerLatitude": 43.3614,
+  "centerLongitude": -5.8494,
+  "isPremium": false,
+  "revision": 1,
+  "summary": "Asturias se recorre por zonas: Oviedo, Gijón, Avilés y Cudillero, Cangas de Onís con Covadonga y los Lagos, y Ribadesella y Llanes. Cada zona tiene sus paseos a pie, y para la costa y Covadonga el coche ayuda mucho. Aquí nació un reino en una cueva, y aquí la sidra se escancia.",
+  "food": [
+    "Fabada: fabes, las alubias blancas asturianas, cocidas despacio con su compango: chorizo, morcilla y tocino.",
+    "Cachopo: dos filetes de ternera con jamón y queso dentro, empanados y fritos. Es grande, se suele compartir y viene con patatas.",
+    "Sidra natural escanciada: el camarero la deja caer desde lo alto contra el borde del vaso para despertarla. Te sirve un culín, un par de dedos, y se bebe de un trago.",
+    "Queso de Cabrales: queso azul de leche cruda que madura en cuevas naturales de los Picos de Europa.",
+    "Arroz con leche requemado: de postre, con una capa de azúcar quemado por encima que cruje al meter la cuchara."
+  ],
+  "funFacts": [
+    "La cruz de la bandera de Asturias es la Cruz de la Victoria, que se guarda en la Cámara Santa de la catedral de Oviedo.",
+    "El primer parque nacional de España nació aquí en julio de 1918: el de la Montaña de Covadonga, que en 1995 creció hasta ser el Parque Nacional de los Picos de Europa.",
+    "A los de Oviedo los llaman carbayones por el Carbayón, un gran roble que se taló en 1879 para abrir la calle Uría. Una placa en la acera marca dónde estaba.",
+    "En diciembre de 2024 la UNESCO inscribió la cultura sidrera asturiana como Patrimonio Cultural Inmaterial de la Humanidad.",
+    "El puerto de Cudillero sale en Volver a empezar, la primera película española que ganó el Óscar a la mejor película de habla no inglesa.",
+    "En el fondo del lago Enol hay una imagen de la Virgen de Covadonga desde 1972. Cada 8 de septiembre, día de Asturias, los buzos la sacan a flote."
+  ],
+  "coverImageUrl": "file:///android_asset/catalog/images/asturias-cover.jpg",
+  "practicalGuide": {
+    "lastVerified": "2026-12-08",
+    "arrival": [
+      {
+        "mode": "Autobús ALSA del aeropuerto a Oviedo",
+        "price": "Consulta la tarifa en alsa.es",
+        "durationMin": 45,
+        "note": "El aeropuerto está en Santiago del Monte (Castrillón), a 47 km de Oviedo. Sale junto a Llegadas más o menos cada hora, de 6:00 a 0:00."
+      },
+      {
+        "mode": "Autobús ALSA del aeropuerto a Gijón",
+        "price": "Consulta la tarifa en alsa.es",
+        "durationMin": 40,
+        "note": "Gijón queda a unos 40 km. El mismo servicio para también en Salinas y Piedras Blancas."
+      },
+      {
+        "mode": "Autobús ALSA del aeropuerto a Avilés",
+        "price": "Consulta la tarifa en alsa.es",
+        "durationMin": 20,
+        "note": "Avilés es la ciudad más cercana al aeropuerto, a unos 15 km."
+      },
+      {
+        "mode": "Tren de alta velocidad desde Madrid Chamartín",
+        "price": "Según antelación",
+        "durationMin": 200,
+        "note": "Trenes de Renfe a Oviedo en unas 3 h 10 a 3 h 35, según el tren. Siguen hasta Gijón. El precio cambia según la antelación."
+      },
+      {
+        "mode": "Coche entre zonas",
+        "price": "Según alquiler",
+        "durationMin": 0,
+        "note": "Lo más cómodo para la costa, Covadonga y las rutas en coche de la guía. Entre Oviedo, Gijón y Avilés también hay autobús."
+      },
+      {
+        "mode": "Autobuses ALSA entre zonas",
+        "price": "Consulta la tarifa en alsa.es",
+        "durationMin": 0,
+        "note": "ALSA une Oviedo con Gijón, Avilés, Cangas de Onís, Ribadesella y Llanes. Mira los horarios antes de ir."
+      },
+      {
+        "mode": "Bus a los Lagos de Covadonga (acceso regulado)",
+        "price": "9 € ida y vuelta",
+        "durationMin": 0,
+        "note": "Los días de acceso regulado la carretera de los Lagos se cierra a los coches y se sube en bus desde Cangas de Onís o Covadonga. De 4 a 11 años, 3,50 €; menores de 3, gratis. Compra en buslagoscovadonga.es: en el aparcamiento solo venden si quedan plazas. En 2026: Semana Santa, fines de semana de mayo, del 1 de junio al 18 de octubre (salvo 6 de junio, 25 de julio y 8 de septiembre) y puentes de octubre, noviembre y diciembre. Primer bus a las 8:00; última subida a las 17:45 hasta septiembre y a las 16:00 desde octubre. El calendario de 2027 se publica cada año: míralo antes de ir."
+      }
+    ],
+    "monuments": [
+      {
+        "name": "Catedral de San Salvador y Cámara Santa",
+        "price": "8 € adultos; 7 € mayores de 65; 5 € escolares de 13 a 17 años y universitarios menores de 25; 4 € peregrinos con credencial, familias numerosas y desempleados; gratis menores de 12 con un adulto",
+        "bookAheadDays": 0,
+        "note": "La entrada del conjunto incluye la catedral, la Cámara Santa, el Museo de la Iglesia y el claustro. La subida a la torre gótica va aparte y en grupos pequeños: resérvala antes. Los domingos no hay visita turística.",
+        "bookingUrl": "https://catedraldeoviedo.sacatuentrada.es/es"
+      },
+      {
+        "name": "Santa María del Naranco",
+        "price": "5 € la entrada conjunta con San Miguel de Lillo; lunes por la mañana gratis y sin guía",
+        "bookAheadDays": 0,
+        "note": "Una sola entrada sirve para Santa María y San Miguel de Lillo, y se compra aquí. La visita es guiada y con aforo limitado. El exterior se ve sin entrada. SUPUESTO: estuvo cerrado por obras desde abril de 2026 con reapertura prevista a finales de septiembre; confirma por teléfono que ha reabierto.",
+        "bookingUrl": "https://www.santamariadelnaranco.es/"
+      },
+      {
+        "name": "San Miguel de Lillo",
+        "price": "5 € la entrada conjunta con Santa María del Naranco; lunes gratis",
+        "bookAheadDays": 0,
+        "note": "La entrada se compra en Santa María del Naranco, a unos trescientos metros, y las visitas empiezan siempre allí: son guiadas y con aforo limitado.",
+        "bookingUrl": "https://www.santamariadelnaranco.com/producto/entrada-general/"
+      },
+      {
+        "name": "San Julián de los Prados (Santullano)",
+        "price": "4 € adultos; 1 € niños de 7 a 12 años; primer lunes de cada mes gratis y sin guía",
+        "bookAheadDays": 0,
+        "note": "Solo se entra con visita guiada de unos 30 minutos, en pases fijos. De octubre a abril solo hay pases por la mañana (el último a las 11:30). Se paga en la propia iglesia.",
+        "bookingUrl": "https://www.centroprerromanicoasturiano.com/santuyano"
+      },
+      {
+        "name": "Jardín Botánico Atlántico",
+        "price": "General 2,90 €. Reducida 1,80 € para jóvenes de 12 a 26 años y mayores de 65 (SUPUESTO: también personas con discapacidad, con acreditación). Grupos de más de 10 personas, 2,20 €. Bono anual 25 €, familiar 40 €. Gratis: SUPUESTO menores hasta 11 años según la web municipal (la ordenanza dice hasta 12), siempre con un adulto; SUPUESTO también docentes y guías oficiales de turismo acreditados y miembros del ICOM. Visitas guiadas incluidas en la entrada.",
+        "bookAheadDays": 0,
+        "note": "Reserva unas dos horas y pregunta en taquilla por las visitas guiadas: van incluidas en la entrada y se pueden reservar en el 985 185 130. En invierno cierra a las 18:00 y los lunes, y se entra hasta unos 45 minutos antes del cierre. SUPUESTO: desde abril de 2026 la zona de la casa de La Isla se visita solo con guía (la prensa habla de los jueves); confírmalo en taquilla. SUPUESTO: hay entrada conjunta con la Laboral (7 €), según la ordenanza de precios.",
+        "bookingUrl": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon"
+      },
+      {
+        "name": "Universidad Laboral, Ciudad de la Cultura",
+        "price": "Plaza y jardines: gratis. Visita guiada: 6 euros; reducida 4,50 euros (niños de 4 a 11 años, mayores de 65, personas con discapacidad, familias numerosas y titulares de carnés con convenio, como Club Cultura Asturias o Pasaporte Cultural, con documento); gratis de 0 a 3 años. Subida sola a la torre: 2,50 euros, sin tarifa reducida; gratis de 0 a 3 años.",
+        "bookAheadDays": 0,
+        "note": "La plaza y los jardines son de acceso libre. Para entrar en el teatro y la iglesia y subir a la torre necesitas la visita guiada (75 minutos, máximo 30 personas; los sábados y domingos a las 17:00 cambia el teatro por las antiguas cocinas y la lavandería): compra la entrada en la web de Turismo Asturias o en la recepción, junto al atrio. En diciembre hay pocos pases y la torre se cierra con mal tiempo. Desde el centro llegan las líneas 1, 2 y 18 de Emtusa, parada Universidad Laboral. El Jardín Botánico está a unos 500 metros.",
+        "bookingUrl": "https://www.laboralciudaddelacultura.com/visitas-guiadas"
+      },
+      {
+        "name": "Acuario de Gijón",
+        "price": "General (15 a 64 años): 21,50 €. Infantil (3 a 14 años): 13 €. Senior (65 años o más): 14 €. Menores de 3 años: gratis. SUPUESTO (solo lo publica la web oficial): carné joven o estudiante 15 €, discapacidad 11,50 €, y descuentos con la Tarjeta Ciudadana de Gijón y para familia numerosa.",
+        "bookAheadDays": 0,
+        "note": "Compra la entrada en la web: el aforo es limitado y la propia web anima a comprar online para ahorrar. Calcula cerca de una hora y cuarenta minutos de visita y recuerda que la taquilla y el acceso cierran una hora antes del cierre. El acuario no tiene aparcamiento propio; hay un aparcamiento público a unos cincuenta metros, el de Poniente. Es accesible en silla de ruedas y tiene ascensor.",
+        "bookingUrl": "https://acuariogijon.es/entradas/"
+      },
+      {
+        "name": "Padres Franciscanos, Capilla de los Alas y tumba de Pedro Menéndez",
+        "price": "SUPUESTO: entrada libre a la iglesia, que es lugar de culto. Ver la puerta románica, la capilla de los Alas y los Caños desde la calle no cuesta nada.",
+        "bookAheadDays": 0,
+        "note": "La puerta románica, la capilla de los Alas y los Caños se ven desde la calle a cualquier hora y sin pagar. Para ver el sepulcro tienes que entrar en la iglesia: ve con tiempo, en silencio y fuera de misa. La Oficina de Turismo de Avilés no organiza visitas guiadas, pero varias empresas recorren el casco histórico con reserva previa. Los Caños de San Francisco están a unos 300 metros, junto a la actual iglesia de San Nicolás de Bari.",
+        "bookingUrl": "https://avilescomarca.info/que-hacer/casco-historico-de-aviles/iglesia-de-los-padres-franciscanos-2/"
+      },
+      {
+        "name": "Iglesia de San Nicolás de Bari, antiguo convento de San Francisco",
+        "price": "SUPUESTO: gratis; no consta ninguna tarifa.",
+        "bookAheadDays": 0,
+        "note": "Es una parroquia en uso y no publica horario de visita: lo normal es encontrarla abierta en torno a las misas, y dentro conviene respetar el culto. El claustro es hoy parte de un colegio, así que puede que no se pueda entrar. El soportal, la portada a través de la reja y los Caños se ven siempre desde la calle.",
+        "bookingUrl": "https://avilescomarca.info/que-hacer/casco-historico-de-aviles/iglesia-de-san-nicolas-de-bari/"
+      },
+      {
+        "name": "Castillo de Gauzón (Raíces)",
+        "price": "SUPUESTO: visita guiada gratuita para todos los públicos, con reserva previa. Mirar el peñón desde el paseo es gratis.",
+        "bookAheadDays": 0,
+        "note": "Las ruinas de la cima solo se visitan con guía. Turismo Asturias anuncia visitas guiadas gratuitas con el equipo de arqueología, que incluyen el centro de interpretación y el monasterio de Raíces; se reservan por teléfono en el 646 846 108 y las fechas cambian, así que mira la agenda antes de ir. El peñón se ve desde el paseo a cualquier hora.",
+        "bookingUrl": "https://www.turismoasturias.es/agenda-de-asturias/-/calendarsuite/event/castillo-de-gauzon-visitas-guiadas/17469912/JXvXAPSD7JC0"
+      },
+      {
+        "name": "Palacio de Selgas (El Pito)",
+        "price": "SUPUESTO: entrada general 14 euros, con audioguía 16 euros (tarifas de la web oficial para 2026; Turismo de Asturias aún da 12 y 14 euros). Reducida 8 euros para menores de 16 años, personas con discapacidad y residentes en Cudillero, con acreditación. Gratis menores de 10 años. Visita guiada: 37 euros por grupo más la entrada de cada persona, con reserva de al menos 48 horas.",
+        "bookAheadDays": 0,
+        "note": "La Quinta solo abre en verano. Desde mediados de septiembre hasta junio está cerrada y solo verás por fuera la entrada, las escuelas y la iglesia; fuera de temporada se visita únicamente con reserva por correo o teléfono. Según la Fundación, no hay venta online: la entrada se compra en la propia finca, con efectivo o tarjeta, y no aceptan billetes de 100, 200 ni 500 euros. Los lunes cierra, y los miércoles por la tarde solo hay visita guiada con reserva.",
+        "bookingUrl": "https://www.selgas-fagalde.com/visitas/"
+      },
+      {
+        "name": "Museo de Covadonga (junto a la basílica)",
+        "price": "3 €",
+        "bookAheadDays": 0,
+        "note": "La basílica es de entrada libre; el museo cobra. 5 € con visita guiada; reducida 1 € (3 € con visita guiada) para jóvenes de 13 a 17 años, estudiantes, mayores de 65 y grupos de 10 o más; gratis menores de 13. Los sábados y domingos hay visitas guiadas a las 11:00 y las 13:00, con reserva en la web del santuario. De Semana Santa al 13 de octubre: 10:30 a 14:00 y 16:00 a 19:00; del 13 de octubre a Semana Santa, hasta las 18:30.",
+        "bookingUrl": "https://museodecovadonga.es/precios/"
+      },
+      {
+        "name": "Cueva y Centro de Arte Rupestre Tito Bustillo",
+        "price": "Cueva: 4,14 € general; 2,12 € reducida (de 7 a 11 años, mayores de 65, familias numerosas, grupos de 20 o más, carné internacional de estudiante o Carné Joven Europeo y personas con discapacidad acreditada). Centro de Arte Rupestre: 5,45 € general; 3,29 € reducida (de 4 a 11 años, mayores de 65, familias numerosas, grupos de 20 o más, personas con discapacidad acreditada, carné internacional de estudiante y varios carnés y pasaportes culturales). Gratis los miércoles en los dos, para grupos escolares y guías oficiales con solicitud previa, y en el Centro de 0 a 3 años. Son entradas separadas.",
+        "bookAheadDays": 0,
+        "note": "Las entradas de la cueva son pocas (quince por pase y unas ciento cincuenta al día): resérvalas en la web con tiempo, sobre todo en verano. Recógelas en la recepción del Centro de Arte Rupestre al menos media hora antes del pase o pierdes el turno. La entrada de la cueva no incluye el Centro: se compran por separado.",
+        "bookingUrl": "https://www.centrotitobustillo.com/entradas"
+      },
+      {
+        "name": "Monasterio de San Antolín de Bedón",
+        "price": "SUPUESTO: no hay tarifa publicada. Pregunta el precio al concertar la visita.",
+        "bookAheadDays": 0,
+        "note": "El interior suele estar cerrado. Turismo Asturias da el teléfono 626 990 398 para concertar la visita, pensada para grupos con reserva: llama antes de venir. SUPUESTO: abierto todo el año solo con visita concertada; confírmalo antes de ir.",
+        "bookingUrl": "https://www.turismoasturias.es/descubre/cultura/patrimonio-religioso/san-antolin-de-bedon"
+      }
+    ],
+    "luggage": [
+      {
+        "name": "Radical Storage",
+        "area": "Comercios de Oviedo, cerca de la catedral y de la estación de tren",
+        "price": "Consulta el precio en su web o app",
+        "bookingUrl": "https://radicalstorage.com/luggage-storage/oviedo"
+      },
+      {
+        "name": "Stasher",
+        "area": "Comercios del centro de Oviedo",
+        "price": "Consulta el precio en su web o app",
+        "bookingUrl": "https://stasher.com/luggage-storage/oviedo"
+      }
+    ],
+    "zones": [
+      {
+        "id": "gascona-comer",
+        "kind": "comer",
+        "name": "Calle Gascona, Bulevar de la Sidra (Oviedo)",
+        "summary": "Más de diez sidrerías en unos 250 metros. Aquí ves escanciar de cerca y pides la sidra por botellas, para compartir.",
+        "tags": [
+          "Sidra",
+          "Sidrerías"
+        ],
+        "bestTime": "",
+        "gettingThere": "A unos 200 metros de la catedral, a pie",
+        "latitude": 43.36437,
+        "longitude": -5.84471
+      },
+      {
+        "id": "fontan-comer",
+        "kind": "comer",
+        "name": "Plaza y Mercado del Fontán (Oviedo)",
+        "summary": "Plaza de soportales con sidrerías y terrazas junto al mercado cubierto. Jueves y sábados por la mañana hay mercadillo.",
+        "tags": [
+          "Mercado",
+          "Sidrerías",
+          "Terrazas"
+        ],
+        "bestTime": "Jueves o sábado por la mañana, con mercadillo",
+        "gettingThere": "En el casco antiguo, junto a la plaza de la Constitución",
+        "latitude": 43.35975,
+        "longitude": -5.84585
+      },
+      {
+        "id": "galiana-comer",
+        "kind": "comer",
+        "name": "Calle Galiana (Avilés)",
+        "summary": "Más de 250 metros de soportales donde antes trabajaban los artesanos. Hoy hay bares y restaurantes, y al mediodía se llena.",
+        "tags": [
+          "Vermut",
+          "Terrazas",
+          "Soportales"
+        ],
+        "bestTime": "A la hora del vermú",
+        "gettingThere": "En el casco histórico de Avilés, junto a la plaza Álvarez Acebal",
+        "latitude": 43.554,
+        "longitude": -5.92484
+      },
+      {
+        "id": "naranco-aire-libre",
+        "kind": "aire_libre",
+        "name": "Monte Naranco y mirador del Cristo (Oviedo)",
+        "summary": "Mirador a unos 635 metros, con Oviedo entero a tus pies. Con el día despejado se ven el mar y los Picos de Europa.",
+        "tags": [
+          "Vistas",
+          "Prerrománico"
+        ],
+        "bestTime": "Un día despejado; con niebla no se ve nada",
+        "gettingThere": "En coche por la avenida de los Monumentos",
+        "latitude": 43.38452,
+        "longitude": -5.8638
+      },
+      {
+        "id": "campo-san-francisco-aire-libre",
+        "kind": "aire_libre",
+        "name": "Campo de San Francisco (Oviedo)",
+        "summary": "Unas nueve hectáreas de parque en pleno centro, con casi mil árboles, el paseo del Bombé y su quiosco de la música.",
+        "tags": [
+          "Pasear",
+          "Árboles"
+        ],
+        "bestTime": "",
+        "gettingThere": "Junto a la plaza de la Escandalera",
+        "latitude": 43.36118,
+        "longitude": -5.85152
+      },
+      {
+        "id": "san-lorenzo-aire-libre",
+        "kind": "aire_libre",
+        "name": "Muro y playa de San Lorenzo (Gijón)",
+        "summary": "Playa urbana de casi kilómetro y medio con un paseo de unos tres kilómetros que los gijoneses recorren todo el año.",
+        "tags": [
+          "Pasear",
+          "Nadar"
+        ],
+        "bestTime": "Con marea baja; en pleamar queda poca arena",
+        "gettingThere": "Desde la iglesia de San Pedro, junto a Cimadevilla",
+        "latitude": 43.54245,
+        "longitude": -5.6594
+      },
+      {
+        "id": "santa-catalina-aire-libre",
+        "kind": "aire_libre",
+        "name": "Cerro de Santa Catalina (Gijón)",
+        "summary": "Parque en lo alto de Cimadevilla con el Elogio del Horizonte de Chillida y vistas a San Lorenzo y al puerto deportivo.",
+        "tags": [
+          "Vistas",
+          "Pasear"
+        ],
+        "bestTime": "",
+        "gettingThere": "Subiendo a pie por el barrio de Cimadevilla",
+        "latitude": 43.54893,
+        "longitude": -5.663
+      },
+      {
+        "id": "salinas-aire-libre",
+        "kind": "aire_libre",
+        "name": "Playa de Salinas y dunas de El Espartal",
+        "summary": "Casi tres kilómetros de arena hasta la ría de Avilés, dunas protegidas con pasarelas y escuelas de surf en la villa.",
+        "tags": [
+          "Nadar",
+          "Surf",
+          "Pasear"
+        ],
+        "bestTime": "Socorristas del 1 de junio al 30 de septiembre",
+        "gettingThere": "Para en Salinas el bus ALSA del aeropuerto",
+        "latitude": 43.57708,
+        "longitude": -5.9621
+      }
+    ],
+    "zoneNotes": {
+      "aire_libre": "Para los Lagos de Covadonga, mira antes si es día de acceso regulado: esos días se sube en bus desde Cangas de Onís o Covadonga (9 € ida y vuelta, en buslagoscovadonga.es)."
+    },
+    "zonesLastVerified": "12/2026",
+    "nearbySearches": [
+      "Sidrería",
+      "Cachopo",
+      "Fabada",
+      "Café"
+    ],
+    "dayCost": {
+      "items": [
+        {
+          "label": "Menú del día",
+          "price": "14 €",
+          "note": "Media en Asturias en 2026, según Hostelería de España y Edenred."
+        },
+        {
+          "label": "Bus a los Lagos, ida y vuelta",
+          "price": "9 €",
+          "note": "Días de acceso regulado. Niños de 4 a 11 años, 3,50 €."
+        },
+        {
+          "label": "Lanzadera Cangas a Covadonga",
+          "price": "1,55 €",
+          "note": "Solo ida, en los días de acceso regulado."
+        },
+        {
+          "label": "Catedral de Oviedo y Cámara Santa",
+          "price": "8 €",
+          "note": "Con credencial de peregrino, 4 €. Menores de 12, gratis."
+        },
+        {
+          "label": "Acuario de Gijón, adulto",
+          "price": "21,50 €",
+          "note": "De 3 a 14 años, 13 €. Mejor comprar online."
+        },
+        {
+          "label": "Cueva de Tito Bustillo",
+          "price": "4,14 €",
+          "note": "Pocas plazas por pase: reserva con tiempo. Los miércoles, gratis."
+        }
+      ],
+      "days": [
+        {
+          "label": "Un día en Oviedo",
+          "price": "22 €",
+          "note": "Menú del día y la catedral con la Cámara Santa."
+        },
+        {
+          "label": "Un día en Covadonga y los Lagos",
+          "price": "23 €",
+          "note": "Bus a los Lagos y menú del día. La Santa Cueva es gratis."
+        },
+        {
+          "label": "Un día en Gijón con acuario",
+          "price": "35,50 €",
+          "note": "Acuario y menú del día. El paseo del Muro es gratis."
+        }
+      ]
+    }
+  }
+}
