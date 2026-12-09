@@ -50,5 +50,31 @@
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/catarroja-cover.jpg"
+  },
+  {
+    "cityId": "roma",
+    "name": "Roma",
+    "country": "IT",
+    "centerLatitude": 41.8986,
+    "centerLongitude": 12.4769,
+    "isPremium": false,
+    "totalSizeBytes": 51561227,
+    "revision": 2,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/roma-cover.jpg"
+  },
+  {
+    "cityId": "asturias",
+    "name": "Asturias",
+    "country": "ES",
+    "centerLatitude": 43.3614,
+    "centerLongitude": -5.8494,
+    "isPremium": false,
+    "totalSizeBytes": 42846854,
+    "revision": 2,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/asturias-cover.jpg"
   }
 ]
