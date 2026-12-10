@@ -59,7 +59,7 @@
     "centerLongitude": 12.4769,
     "isPremium": false,
     "totalSizeBytes": 51561227,
-    "revision": 2,
+    "revision": 3,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/roma-cover.jpg"
@@ -72,7 +72,7 @@
     "centerLongitude": -5.8494,
     "isPremium": false,
     "totalSizeBytes": 42846854,
-    "revision": 2,
+    "revision": 3,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/asturias-cover.jpg"
