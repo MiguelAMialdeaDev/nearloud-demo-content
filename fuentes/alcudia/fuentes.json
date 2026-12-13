@@ -1,0 +1,461 @@
+{
+  "verifiedOn": "2026-12-12",
+  "lugares": {
+    "alc-placa": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-placa-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://www.lalcudia.com/web/",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=135&Itemid=1033",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=136&Itemid=986",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=411&Itemid=1018",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=467&Itemid=1060",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=468&Itemid=1059",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=470&Itemid=1062",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=123&Itemid=975",
+          "https://www.lalcudia.com/temp_arxius/historia/Capitol%202.pdf",
+          "https://www.lalcudia.com/temp_arxius/historia/Capitol%203.pdf",
+          "https://argos.gva.es/bdmun/pls/argos_mun/DMEDB_MUNDATOSGENERALES.DibujaPagina?aNMunId=46019&aVLengua=C",
+          "https://turisme.dival.es/en/destino/lalcudia/",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lalcudia",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/comtat-de-lalcudia",
+          "https://puv.uv.es/documents/get/document/id/6523/62a._cartes_de_poblament_cm.pdf",
+          "https://alcudia.comercioscomunitatvalenciana.com/va/comercios/view/agencia-desenvolupament-local-alcudia",
+          "https://www.festivalesdeespana.com/festival/festes-majors-de-l-alcudia-verge-del-oreto-l-alcudia",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://ca.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://www.openstreetmap.org/way/84609540",
+          "https://www.openstreetmap.org/node/6376861937",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19517&lon=-0.50721&format=json&zoom=18",
+          "https://commons.wikimedia.org/wiki/Category:Town_hall_of_l%27Alc%C3%BAdia",
+          "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_Major_de_l%27Alc%C3%BAdia.jpg",
+          "https://commons.wikimedia.org/wiki/File:Casa_dels_Llauradors,_l%27Alc%C3%BAdia_(Ribera_Alta_-_Pa%C3%ADs_Valenci%C3%A0).jpg"
+        ]
+      }
+    ],
+    "alc-sant-andreu": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-sant-andreu-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://dogv.gva.es/datos/2006/10/17/pdf/2006_11656.pdf",
+          "https://www.boe.es/boe/dias/2006/12/27/pdfs/A45880-45884.pdf",
+          "https://www.yumpu.com/es/document/view/14541051/iglesia-parroquial-de-san-andres-apostol-lalcudia",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=411&Itemid=1018",
+          "https://www.santandreualcudia.com/historia/",
+          "https://www.santandreualcudia.com/es/parroquia",
+          "https://www.campaners.com/php/torrepdf.php?numer=1647",
+          "https://www.valencia.es/cas/actualidad/-/content/exposici%C3%B3n-conmemorativa-jos%C3%A9-vergara-gimeno-a-val%C3%A8ncia",
+          "https://valenciaplaza.com/arte-museos-fotografia-valencia-comunitat-valenciana/valencia-redescubre-el-trazo-de-jose-vergara",
+          "https://www.vaticannews.va/es/santos/11/30/s--andres--apostol.html",
+          "https://www.vatican.va/content/benedict-xvi/es/audiences/2006/documents/hf_ben-xvi_aud_20060614.html",
+          "https://turisme.dival.es/en/destino/lalcudia/",
+          "https://www.hoteles.net/valencia/alcudia/la-alcudia-valencia.html",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://ca.wikipedia.org/wiki/L'Alc%C3%BAdia",
+          "https://es.wikipedia.org/wiki/Iglesia_de_San_Andr%C3%A9s_(La_Alcudia)",
+          "https://ca.wikipedia.org/wiki/Esgl%C3%A9sia_de_Sant_Andreu_Ap%C3%B2stol_de_l'Alc%C3%BAdia",
+          "https://es.wikipedia.org/wiki/Jos%C3%A9_Vergara_Gimeno",
+          "https://es.wikipedia.org/wiki/Andr%C3%A9s_el_Ap%C3%B3stol",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19558&lon=-0.50665&format=json&zoom=18",
+          "https://www.openstreetmap.org/way/85090612",
+          "https://www.openstreetmap.org/way/702265583",
+          "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Andreu_Ap%C3%B2stol_de_l%27Alc%C3%BAdia.jpg"
+        ]
+      }
+    ],
+    "alc-casa-solera": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-casa-solera-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=407&Itemid=1014",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=426&Itemid=1042",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=420&Itemid=1036",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=408&Itemid=1015",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=135&Itemid=1033",
+          "https://www.lalcudia.com/temp_arxius/LALCUDIA752%20MAIG%202015.pdf",
+          "https://turisme.dival.es/en/?p=91054",
+          "https://turisme.dival.es/en/lugar_interes/ethnological-museum-of-lalcudia-casa-de-la-solera/",
+          "https://turisme.dival.es/en/destino/lalcudia/",
+          "https://plazadeportiva.valenciaplaza.com/asociacion-musical-la-filharmonica-alcudiana",
+          "https://www.lasbandasdemusica.com/lalcudia-passio-per-la-musica/",
+          "https://ferranlerma.blogspot.com/2018/08/lalcudia-on-esta-la-catedral-de-la.html",
+          "https://blocs.mesvilaweb.cat/compromisalcudia/el-nostre-compromis-amb-el-medi-ambient-el-nostre-camp-un-urbanisme-sostenible-lhabitatge-i-la-mobilitat/",
+          "https://ca.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://commons.wikimedia.org/wiki/File:Museu_de_la_M%C3%BAsica.jpg",
+          "https://www.openstreetmap.org/way/84965008",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.1948&lon=-0.50666&format=json&zoom=18"
+        ]
+      }
+    ],
+    "alc-cooperativa-oreto": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-cooperativa-oreto-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://ca.wikipedia.org/wiki/l'Alc%C3%BAdia",
+          "https://en.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://es.wikipedia.org/wiki/Cayetano_Borso_di_Carminati",
+          "https://www.lalcudia.com/temp_arxius/LALCUDIA752/LALCUDIA752%20JUNY%202018.pdf",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=135&Itemid=984",
+          "https://arquitectosdevalencia.es/legados/cayetano-borso/",
+          "https://arquitectosdevalencia.es/contenido/exposicion-cayetano-borso-di-carminati-valencia-1900-1972/",
+          "https://valenciaplaza.com/arquitectura-patrimonio-valencia-comunitat-valenciana/jorge-stuyck-y-francisco-taberner-descubren-acayetano-borso",
+          "https://arquitecturaviva.com/works/centro-de-arte-bombas-gens-1",
+          "https://dialnet.unirioja.es/servlet/articulo?codigo=3325499",
+          "https://fruittoday.com/nace-oreto-el-kaki-de-septiembre/",
+          "https://cansocoopv.es/",
+          "https://revistamercados.com/empresa/cooperativa-agricola-ntra-sra-del-oreto-canso/",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lalcudia",
+          "https://commons.wikimedia.org/wiki/Category:Cayetano_Borso_di_Carminati",
+          "https://www.openstreetmap.org/way/726845284",
+          "https://www.openstreetmap.org/way/706780518",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19385&lon=-0.50596&format=json&zoom=18"
+        ]
+      }
+    ],
+    "alc-sant-antoni": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-sant-antoni-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=413&Itemid=1020",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=135&Itemid=1033",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=468&Itemid=1059",
+          "https://www.lalcudia.com/web/images/turisme/ERMITA%201.jpg",
+          "https://www.lalcudia.com/Turisme/imatges/ermita1.jpg",
+          "https://www.riberaturisme.es/lalcudia/",
+          "https://turisme.dival.es/wp-content/uploads/2022/11/Ribera-Alta.pdf",
+          "https://campaners.com/php/campanar.php?numer=1902",
+          "https://campaners.com/php/torrepdf.php?numer=1902",
+          "https://es.wikipedia.org/wiki/Ermita_de_San_Antonio_Abad_(La_Alcudia)",
+          "https://ca.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://www.wikidata.org/wiki/Q18575443",
+          "https://commons.wikimedia.org/wiki/Category:Ermita_de_Sant_Antoni_Abat_de_l%27Alc%C3%BAdia",
+          "https://commons.wikimedia.org/wiki/File:Ermita_de_Sant_Antoni_Abat_de_l%27Alc%C3%BAdia_(Ribera_Alta_-_Pa%C3%ADs_Valenci%C3%A0),_2.jpg",
+          "https://commons.wikimedia.org/wiki/File:Cer%C3%A0mica,_5_(Rajola_de_Val%C3%A8ncia)._Espai_p%C3%BAblic_de_l%27Alc%C3%BAdia_(Ribera_Alta_-_Pa%C3%ADs_Valenci%C3%A0).jpg",
+          "https://www.openstreetmap.org/way/725993373",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19416&lon=-0.50690&format=json&zoom=18"
+        ]
+      }
+    ],
+    "alc-mota": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-mota-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=135&Itemid=1033",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=136&Itemid=986",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=410&Itemid=1017",
+          "https://riberaturisme.es/portfolio-items/lalcudia/?lang=en",
+          "https://riberana.es/val/senia-de-sant-antoni-lalcudia/",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://ca.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://es.wikipedia.org/wiki/Acequia_Real_del_J%C3%BAcar",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sequia-reial-del-xuquer",
+          "https://www.redalyc.org/pdf/176/17654237012.pdf",
+          "https://www.valencia.es/es/-/infociudad-acequia-real-del-j%C3%BAcar",
+          "https://www.chj.es/es-es/ciudadano/publicaciones/Captulos/La%20primera%20Confederaci%C3%B3n%20Hidrogr%C3%A1fica%20del%20J%C3%BAcar%20(1934-1942)/Hidrografias_2_Canales_de_riego.pdf",
+          "https://www.boe.es/boe/dias/2020/04/13/pdfs/BOE-A-2020-4440.pdf",
+          "https://www.openstreetmap.org/way/84609661",
+          "https://www.openstreetmap.org/way/680987882",
+          "https://www.openstreetmap.org/way/233367395",
+          "https://www.openstreetmap.org/way/711114213",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19150&lon=-0.51163&format=json&zoom=18",
+          "https://www.chj.es/es-es/medioambiente/actuacionesfinalizadas/Documents/Obras/Ficha_Sector10.pdf"
+        ]
+      }
+    ],
+    "alc-senia": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-senia-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=410&Itemid=1017",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=135&Itemid=984",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=404&Itemid=1021",
+          "https://riberana.es/val/senia-de-sant-antoni-lalcudia/",
+          "https://riberana.es/senia-alcudia/",
+          "https://www.acequiarj.es/va/lalcudia/historia/",
+          "https://www.acequiarj.es/lalcudia/historia/",
+          "https://www.acequiarj.es/puntos-de-interes/norias-de-santa-barbara-y-san-antonio/",
+          "https://riberaturisme.es/portfolio-items/lalcudia/?lang=en",
+          "https://tractor.foroactivo.com/t5084-acequia-real-del-jucar",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://ca.wikipedia.org/wiki/l'Alc%C3%BAdia",
+          "https://es.wikipedia.org/wiki/Noria",
+          "https://ca.wikipedia.org/wiki/S%C3%ADnia",
+          "https://itrem.carm.es/en/monument/noria-grande-11066/",
+          "https://ca.wikipedia.org/wiki/Fanecada",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lalcudia",
+          "https://commons.wikimedia.org/wiki/File:Escrit_a_la_N%C3%B2ria_de_Sant_Antoni_(Pa%C3%ADs_Valenci%C3%A0).jpg",
+          "https://commons.wikimedia.org/wiki/File:S%C3%A9nia_de_la_s%C3%A9quia_reial_del_X%C3%BAquer.jpg",
+          "https://www.openstreetmap.org/way/800484979",
+          "https://www.openstreetmap.org/way/800484980"
+        ]
+      }
+    ],
+    "alc-santa-barbara": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-santa-barbara-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=412&Itemid=1019",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=409&Itemid=1016",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=405&Itemid=1012",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=135&Itemid=984",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=193:nits-de-musica-al-convent&catid=125",
+          "https://www.lalcudia.com/temp_arxius/historia/Capitol%202.pdf",
+          "https://www.lalcudia.com/temp_arxius/historia/Capitol%203.pdf",
+          "https://www.lalcudia.com/temp_arxius/historia/Capitol%204.pdf",
+          "https://dialnet.unirioja.es/descarga/libro/1022316.pdf",
+          "https://www.uv.es/departamento-historia-medieval-ciencias-historiograficas/es/investigacion/senorias-historicas-valencianas/cercador/alcudia-carlet-1286380739288/Feus.html?id=1286384149230",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lalcudia",
+          "https://riberaturisme.es/portfolio-items/lalcudia/",
+          "https://riberatelevisio.com/2026/07/15/lalcudia-enceta-les-nits-de-musica-al-convent-amb-un-gran-concert-de-mariachis/",
+          "https://ferranlerma.blogspot.com/2018/08/lalcudia-on-esta-la-catedral-de-la.html",
+          "https://es.wikipedia.org/wiki/Convento_de_Santa_B%C3%A1rbara_(La_Alcudia)",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://ca.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://ca.wikipedia.org/wiki/Llista_de_monuments_de_la_Ribera_Alta",
+          "https://en.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://www.wikidata.org/wiki/Q21129678",
+          "https://www.openstreetmap.org/way/679921011",
+          "https://www.openstreetmap.org/way/321530984",
+          "https://www.openstreetmap.org/way/728801564",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19818&lon=-0.50698&format=json&zoom=18",
+          "https://commons.wikimedia.org/wiki/File:Restes_del_Convent_de_Sant_Pere_d%27Alc%C3%A0ntara.jpg"
+        ]
+      }
+    ],
+    "alc-olivera": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-olivera-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=427&Itemid=1043",
+          "https://ca.wikipedia.org/wiki/l'Alcúdia",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://dogv.gva.es/datos/2023/04/04/pdf/2023_3268.pdf",
+          "https://carto.icv.gva.es/arcgis/rest/services/tm_medio_ambiente/forestal/MapServer/0/query?geometry=715387,4341737,715587,4341937&geometryType=esriGeometryEnvelope&inSR=25830&outFields=*&f=json",
+          "https://carto.icv.gva.es/arcgis/rest/services/tm_medio_ambiente/forestal/MapServer/46/query?geometry=715387,4341737,715587,4341937&geometryType=esriGeometryEnvelope&inSR=25830&outFields=*&f=json",
+          "https://mediambient.gva.es/es/web/cief/cataleg-d-arbres-monumentals-i-singulars",
+          "https://dadesobertes.gva.es/api/3/action/package_search?q=arboles%20monumentales",
+          "https://www.boe.es/buscar/act.php?id=BOE-A-2006-11581",
+          "https://www.xataka.com/ecologia-y-naturaleza/olivos-arqueologia-viva-vouves-grecia-supera-2-000-anos-no-necesariamente-viejo-europa",
+          "https://phys.org/news/2012-05-millennium-old-olive-trees-iberian-peninsula.html",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=552&Itemid=1102",
+          "https://ca.wikipedia.org/wiki/Ribera_Alta",
+          "https://ca.wikipedia.org/wiki/Via_Augusta",
+          "https://www.comunitatvalenciana.com/es/inspirate/via-augusta-valencia",
+          "https://www.openstreetmap.org/node/13092901258",
+          "https://www.openstreetmap.org/way/23215956",
+          "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.5060,39.1980,-0.5032,39.2002",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19880&lon=-0.50470&format=json&zoom=18",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19909&lon=-0.50461&format=json&zoom=18"
+        ]
+      }
+    ],
+    "alc-riu-magre": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-riu-magre-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://es.wikipedia.org/wiki/R%C3%ADo_Magro",
+          "https://ca.wikipedia.org/wiki/Riu_Magre",
+          "https://es.wikipedia.org/wiki/Embalse_de_Forata",
+          "https://turisme.dival.es/en/destino/lalcudia/",
+          "https://valencianews.es/comarcas/diputacio-recupera-el-margen-derecho-del-magro-en-lalcudia/",
+          "https://www.miteco.gob.es/content/dam/miteco/es/agua/participacion-publica/inundaciones/Propuesta%20plan%20resiliencia%20DANA%20CV%20consulta%20p%C3%BAblica.pdf",
+          "https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/seguridad-de-presas-y-embalses/presas-y-seguridad-h%C3%ADdrica/Informe_Forata_DANA24_INTEGRADO.pdf",
+          "https://www.miteco.gob.es/content/dam/miteco/es/agua/formacion/gestion-riesgos-inundacion/jornada-morfos-2025/Francesca_Segura_2025_Ponencia_Geomorfologia_DANA_Valencia_en_II_MorFOS.pdf",
+          "https://boe.es/boe/dias/2026/04/08/pdfs/BOE-B-2026-10820.pdf",
+          "https://mptmd.gob.es/en/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/2025/11/2025-11-04",
+          "https://www.infobae.com/espana/agencias/2024/10/30/una-madre-y-su-hija-vecinas-de-lalcudia-valencia-entre-las-victimas-mortales-de-la-dana/",
+          "https://www.vilaweb.cat/noticies/alcudia-un-any-despres-gota-freda-dani-miquel/",
+          "https://www.uv.es/sociallab/repositori_DANA/transferencia/garcia,cubero_dana.pdf",
+          "https://www.openstreetmap.org/way/770856290",
+          "https://www.openstreetmap.org/node/7681317917",
+          "https://www.openstreetmap.org/way/184360586",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.213&lon=-0.5053&format=json&zoom=18",
+          "https://commons.wikimedia.org/wiki/File:1._Riu_Magre._L%27Alc%C3%BAdia,_Pa%C3%ADs_Valenci%C3%A0.jpg"
+        ]
+      }
+    ],
+    "alc-montortal": [
+      {
+        "fact": "Cada dato de la historia, con sus fuentes y sus dudas, en docs/contenido/alcudia/alc-montortal-ficha.md del repo de la app (revisión final en docs/contenido/alcudia/REVISION.md).",
+        "urls": [
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://ca.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://ca.wikipedia.org/wiki/Montortal",
+          "https://es.wikipedia.org/wiki/Montortal",
+          "https://es.wikipedia.org/wiki/Iglesia_de_la_Inmaculada_(Montortal)",
+          "https://es.wikipedia.org/wiki/Marquesado_de_Montortal",
+          "https://es.wikipedia.org/wiki/Apeadero_de_Montortal",
+          "https://en.wikipedia.org/wiki/L%27Alc%C3%BAdia",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/montortal",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lalcudia",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/marquesat-de-montortal",
+          "https://lalcudia.com/ajuntament/urbanisme/PGOU/CATALOGO.PDF",
+          "https://www.lalcudia.com/temp_arxius/LALCUDIA752/LALCUDIA752%20GENER%202015.pdf",
+          "https://www.foro-ciudad.com/valencia/montortal/habitantes.html",
+          "https://www.wikidata.org/wiki/Q27067382",
+          "https://www.metrovalencia.es/es/estaciones/montortal/",
+          "https://commons.wikimedia.org/wiki/File:Montortal3.jpg",
+          "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Montortal.jpg",
+          "https://www.openstreetmap.org/way/721112677",
+          "https://www.openstreetmap.org/way/929001203",
+          "https://nominatim.openstreetmap.org/reverse?lat=39.17278&lon=-0.51762&format=json&zoom=18"
+        ]
+      }
+    ]
+  },
+  "presentacion": "Cada dato sale de las once historias y lleva las fuentes de su lugar: carta puebla, 54 pobladores, gallina y traca (alc-placa); Catedral de la Ribera, Andrés Mayoral y 1746, torre inclinada y fachada a medias (alc-sant-andreu); herramientas e instrumentos (alc-casa-solera); puerta de 1699 (alc-sant-antoni); Arcs de 1842 y la sénia (alc-mota); 136 años y el panel (alc-senia); 12.000 kilos y la avenida (alc-olivera); Àngela de Montagut y las ruinas (alc-santa-barbara); riada del 29 de octubre de 2024 (alc-riu-magre); Montortal municipio propio (alc-montortal).",
+  "ciudad": {
+    "summary": [
+      {
+        "fact": "L'Alcúdia está en la Ribera Alta.",
+        "urls": [
+          "https://turisme.dival.es/en/destino/lalcudia/",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://riberaturisme.es/portfolio-items/lalcudia/"
+        ]
+      },
+      {
+        "fact": "Resto del resumen: carta puebla de 1252 (alc-placa), Catedral de la Ribera (alc-sant-andreu), noria y arcos (alc-senia, alc-mota), olivo monumental (alc-olivera), ruinas del convento (alc-santa-barbara).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=136&Itemid=986",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=411&Itemid=1018",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=410&Itemid=1017",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=427&Itemid=1043",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=412&Itemid=1019"
+        ]
+      }
+    ],
+    "food": [
+      {
+        "fact": "Caqui: gran apuesta de la cooperativa CANSO, con la DO Kaki Ribera del Xúquer (ficha alc-cooperativa-oreto).",
+        "urls": [
+          "https://cansocoopv.es/",
+          "https://www.lalcudia.com/temp_arxius/LALCUDIA752/LALCUDIA752%20JUNY%202018.pdf",
+          "https://fruittoday.com/nace-oreto-el-kaki-de-septiembre/"
+        ]
+      },
+      {
+        "fact": "La naranja llegó en el siglo XX, fue una gran riqueza y hoy está en retroceso (ficha alc-cooperativa-oreto).",
+        "urls": [
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lalcudia"
+        ]
+      },
+      {
+        "fact": "Mercat Municipal frente a la cooperativa; mercado semanal el viernes (ficha alc-cooperativa-oreto).",
+        "urls": [
+          "https://www.openstreetmap.org/way/706780518",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lalcudia",
+          "https://www.lalcudia.com/temp_arxius/LALCUDIA752/LALCUDIA752%20JUNY%202018.pdf"
+        ]
+      },
+      {
+        "fact": "Feria Gastronómica entre las fiestas del pueblo (las dos fuentes); en octubre solo lo dice la Diputació, por eso va atribuido.",
+        "urls": [
+          "https://turisme.dival.es/en/destino/lalcudia/",
+          "https://riberaturisme.es/portfolio-items/lalcudia/"
+        ]
+      }
+    ],
+    "funFacts": [
+      {
+        "fact": "Carta puebla del 17 de enero de 1252, 54 pobladores, censo anual y gallina por Navidad (ficha alc-placa).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=136&Itemid=986",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=135&Itemid=1033",
+          "https://ca.wikipedia.org/wiki/L%27Alc%C3%BAdia"
+        ]
+      },
+      {
+        "fact": "Primera piedra de Sant Andreu por el arzobispo Andrés Mayoral el 30 de noviembre de 1746 (ficha alc-sant-andreu).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=411&Itemid=1018",
+          "https://www.santandreualcudia.com/historia/"
+        ]
+      },
+      {
+        "fact": "La Nòria de Sant Antoni trabajó 136 años, según su panel de azulejos (ficha alc-senia).",
+        "urls": [
+          "https://riberana.es/val/senia-de-sant-antoni-lalcudia/",
+          "https://commons.wikimedia.org/wiki/File:Escrit_a_la_N%C3%B2ria_de_Sant_Antoni_(Pa%C3%ADs_Valenci%C3%A0).jpg"
+        ]
+      },
+      {
+        "fact": "L'Olivera pesaba 12.000 kg al plantarla el día de Sant Andreu de 1993 (ficha alc-olivera; la Wikipedia cita la página municipal).",
+        "urls": [
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=427&Itemid=1043",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)"
+        ]
+      },
+      {
+        "fact": "Montortal, municipio hasta el 1 de enero de 1843; término de l'Alcúdia dividido en dos por Guadassuar (ficha alc-montortal).",
+        "urls": [
+          "https://www.lalcudia.com/temp_arxius/LALCUDIA752/LALCUDIA752%20GENER%202015.pdf",
+          "https://ca.wikipedia.org/wiki/Montortal",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lalcudia",
+          "https://www.enciclopedia.cat/gran-enciclopedia-catalana/montortal"
+        ]
+      }
+    ],
+    "center": [
+      {
+        "fact": "Centro: el punto de escucha de la Plaça del País Valencià (alc-placa), 39.19517, -0.50721.",
+        "urls": [
+          "https://nominatim.openstreetmap.org/reverse?lat=39.19517&lon=-0.50721&format=json&zoom=18",
+          "https://www.openstreetmap.org/way/84609540"
+        ]
+      }
+    ],
+    "cover": [
+      "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Andreu_Ap%C3%B2stol_de_l%27Alc%C3%BAdia.jpg",
+      "Licencia CC BY-SA 3.0 y autor Vicenç Salvador Torres Guerola comprobados en la API de Commons (extmetadata) el 2026-12-12. Foto vertical, 1056 x 1546."
+    ],
+    "arrival": [
+      {
+        "fact": "La línea 1 de Metrovalencia (Bétera a Castelló) para en L'Alcúdia.",
+        "urls": [
+          "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_L%27Alc%C3%BAdia",
+          "https://www.interempresas.net/ascensores-montacargas/660007-Metrovalencia-incorpora-dos-ascensores-estacion-lAlcudia-para-mejorar-accesibilidad.html",
+          "https://riberaturisme.es/portfolio-items/lalcudia/",
+          "https://www.metrovalencia.es/es/estaciones/lalcudia/"
+        ]
+      },
+      {
+        "fact": "La estación está al oeste del pueblo, en la calle Mestre Serrano.",
+        "urls": [
+          "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_L%27Alc%C3%BAdia",
+          "https://www.openstreetmap.org/way/711114213"
+        ]
+      },
+      {
+        "fact": "Montortal tiene parada propia de Metrovalencia (ficha alc-montortal).",
+        "urls": [
+          "https://www.metrovalencia.es/es/estaciones/montortal/",
+          "https://es.wikipedia.org/wiki/Apeadero_de_Montortal"
+        ]
+      },
+      {
+        "fact": "Se llega desde València por la A-7, que cruza el término; la CV-50 también lo cruza y pasa por la rotonda de l'Olivera.",
+        "urls": [
+          "https://riberaturisme.es/portfolio-items/lalcudia/",
+          "https://es.wikipedia.org/wiki/La_Alcudia_(Valencia)",
+          "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=427&Itemid=1043",
+          "https://www.openstreetmap.org/way/23215956"
+        ]
+      }
+    ],
+    "monuments": "Tal cual de expansion/alcudia/ciudad-monumentos.json, con las mismas fuentes que alc-casa-solera y alc-sant-antoni (sus SUPUESTO siguen en la tabla de llamadas de REVISION.md)."
+  },
+  "descartados": [
+    "Duración y precio del metro desde València: no se buscó una fuente doble; durationMin queda en 0 y el precio en blanco.",
+    "Distancia a València: la Diputació dice 60 km y la Wikipedia 35 km; no se da.",
+    "Paella y arroces como platos destacados, y la carabassa santa de Semana Santa: solo la Diputació.",
+    "Primera cooperativa productora de kaki de Europa: solo FruitToday.",
+    "Marimba de un barril y demás instrumentos del Museu de la Música: solo la página municipal (va en la historia con matiz, no en curiosidades).",
+    "Torrà popular de Sant Antoni: solo la página municipal.",
+    "Estación de L'Alcúdia: la Wikipedia dice que el edificio estaba precintado y en peligro de derrumbe en septiembre de 2025; Interempresas (julio de 2026) solo habla de ascensores nuevos. No se afirma nada sobre el edificio."
+  ]
+}

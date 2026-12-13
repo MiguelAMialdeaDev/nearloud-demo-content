@@ -1,3 +1,4 @@
 id,titulo,descripcion,dificultad,paradas,duracion_min,distancia_m,gratis
-cat-ruta-centro,El centro de Catarroja,Del Palau de Vivanco al mercado de 1926 y a la iglesia que pagaron los pescadores de les Barraques.,facil,cat-vivanco cat-mercat cat-sant-miquel,15,650,si
-cat-ruta-port,El Port y sus barcas,Del embarcador del que salía el ravatxol a las barcas de vela latina y las casas antiguas del Port.,facil,cat-embarcador cat-barques cat-cases-port,10,350,si
+cat-ruta-centro,El centro de Catarroja,"Del Palau de Vivanco al mercado de 1926 y a la iglesia que pagaron los pescadores de les Barraques.",facil,cat-vivanco cat-mercat cat-sant-miquel,23,550,si
+cat-ruta-memoria,"Puente, villa romana y museo","Del puente de piedra sobre el barranco a la villa romana bajo un solar y al museo de una pintora que regaló su obra al pueblo.",facil,cat-pont-pedra cat-hort-pepica cat-antonia-mir,41,1720,si
+cat-ruta-port,El Port y los arrozales,"Del camino de les Barraques entre arrozales al embarcador, las barcas de vela latina y las casas antiguas del Port.",facil,cat-barraques cat-arrossars cat-embarcador cat-barques cat-cases-port,42,1130,si

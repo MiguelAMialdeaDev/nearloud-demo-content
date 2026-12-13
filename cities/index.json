@@ -3,6 +3,13 @@
     "cityId": "valencia",
     "name": "Valencia",
     "country": "ES",
+    "region": {
+      "id": "comunitat-valenciana",
+      "name": "Comunitat Valenciana",
+      "names": {
+        "en": "Valencian Community"
+      }
+    },
     "centerLatitude": 39.4753,
     "centerLongitude": -0.3757,
     "isPremium": false,
@@ -16,6 +23,13 @@
     "cityId": "sevilla",
     "name": "Sevilla",
     "country": "ES",
+    "region": {
+      "id": "andalucia",
+      "name": "Andalucía",
+      "names": {
+        "en": "Andalusia"
+      }
+    },
     "centerLatitude": 37.38583,
     "centerLongitude": -5.99312,
     "isPremium": false,
@@ -29,6 +43,10 @@
     "cityId": "toledo",
     "name": "Toledo",
     "country": "ES",
+    "region": {
+      "id": "castilla-la-mancha",
+      "name": "Castilla-La Mancha"
+    },
     "centerLatitude": 39.8581,
     "centerLongitude": -4.0245,
     "isPremium": false,
@@ -45,8 +63,8 @@
     "centerLatitude": 39.4031,
     "centerLongitude": -0.4043,
     "isPremium": false,
-    "totalSizeBytes": 6924200,
-    "revision": 1,
+    "totalSizeBytes": 19731384,
+    "revision": 4,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/catarroja-cover.jpg"
@@ -55,6 +73,13 @@
     "cityId": "roma",
     "name": "Roma",
     "country": "IT",
+    "region": {
+      "id": "lazio",
+      "name": "Lacio",
+      "names": {
+        "en": "Lazio"
+      }
+    },
     "centerLatitude": 41.8986,
     "centerLongitude": 12.4769,
     "isPremium": false,
@@ -68,6 +93,10 @@
     "cityId": "asturias",
     "name": "Asturias",
     "country": "ES",
+    "region": {
+      "id": "asturias",
+      "name": "Asturias"
+    },
     "centerLatitude": 43.3614,
     "centerLongitude": -5.8494,
     "isPremium": false,
@@ -76,5 +105,18 @@
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/asturias-cover.jpg"
+  },
+  {
+    "cityId": "alcudia",
+    "name": "L'Alcúdia",
+    "country": "ES",
+    "centerLatitude": 39.19517,
+    "centerLongitude": -0.50721,
+    "isPremium": false,
+    "totalSizeBytes": 18175161,
+    "revision": 3,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/alcudia-cover.jpg"
   }
 ]

@@ -1,0 +1,71 @@
+{
+  "cityId": "alcudia",
+  "name": "L'Alcúdia",
+  "country": "ES",
+  "region": {
+    "id": "comunitat-valenciana",
+    "name": "Comunitat Valenciana",
+    "names": {
+      "en": "Valencian Community"
+    }
+  },
+  "centerLatitude": 39.19517,
+  "centerLongitude": -0.50721,
+  "isPremium": false,
+  "revision": 1,
+  "summary": "L'Alcúdia, en la Ribera Alta, nació con una carta puebla en 1252. Tiene una iglesia a la que llaman la Catedral de la Ribera, una noria y unos arcos que regaban la huerta, un olivo monumental y las ruinas de un convento.",
+  "food": [
+    "Caqui: la gran apuesta de la cooperativa del pueblo, con denominación de origen propia, la Kaki Ribera del Xúquer.",
+    "Naranja: fue la gran riqueza de l'Alcúdia en el siglo XX, aunque hoy ha ido cediendo terreno.",
+    "Mercat Municipal, frente a la fachada art déco de la cooperativa. El viernes es día de mercado.",
+    "Feria Gastronómica: una de las citas del calendario festivo del pueblo; según la Diputació, en octubre."
+  ],
+  "funFacts": [
+    "La carta puebla del 17 de enero de 1252 trajo 54 pobladores cristianos. Cada uno pagaba un censo al año y una gallina por Navidad.",
+    "La primera piedra de Sant Andreu la puso el arzobispo Andrés Mayoral el 30 de noviembre de 1746, día de San Andrés.",
+    "La Nòria de Sant Antoni regó las tierras del pueblo durante 136 años, según el panel de azulejos en el que cuenta su vida.",
+    "L'Olivera bimil·lenària pesaba unos 12.000 kilos cuando la plantaron, el día de Sant Andreu de 1993.",
+    "Montortal fue municipio propio hasta el 1 de enero de 1843. Por eso el término de l'Alcúdia está partido en dos."
+  ],
+  "coverImageUrl": "file:///android_asset/catalog/images/alcudia-cover.jpg",
+  "_coverCommons": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Andreu_Ap%C3%B2stol_de_l%27Alc%C3%BAdia.jpg",
+  "practicalGuide": {
+    "lastVerified": "12/2026",
+    "arrival": [
+      {
+        "mode": "Metrovalencia (línea 1)",
+        "price": "",
+        "durationMin": 0,
+        "note": "La línea 1 (Bétera a Castelló) para en L'Alcúdia, al oeste del pueblo, en la calle Mestre Serrano. Montortal tiene su propia parada."
+      },
+      {
+        "mode": "Coche",
+        "price": "",
+        "durationMin": 0,
+        "note": "Desde València, por la autovía A-7, que cruza el término. La CV-50 pasa junto a l'Olivera."
+      }
+    ],
+    "monuments": [
+      {
+        "name": "Casa de la Solera, museo etnológico",
+        "price": "Sin tarifa publicada",
+        "bookAheadDays": 0,
+        "note": "SUPUESTO: no hay tarifa publicada (la ficha de Turisme de la Diputació deja el precio en blanco). Pregunta al concertar la visita. SUPUESTO: sin horario fijo publicado; visita concertada con el área de Cultura del Ayuntamiento (gestiocultura@lalcudia.com, 962 997 843 o 962 996 193). SUPUESTO: cerrado en agosto. Confírmalo antes de ir.",
+        "bookingUrl": "https://turisme.dival.es/en/lugar_interes/ethnological-museum-of-lalcudia-casa-de-la-solera/"
+      },
+      {
+        "name": "Ermita de Sant Antoni Abat (interior)",
+        "price": "Sin tarifa publicada",
+        "bookAheadDays": 0,
+        "note": "SUPUESTO. No hay entrada ni precio publicados; ver la fachada desde la calle es libre. SUPUESTO. No hay horario de visita publicado. La fachada se ve en todo momento desde la calle del Pintor Vergara. Para el interior, pregunta en el Ayuntamiento de l'Alcúdia (96 254 02 66), enfrente de la ermita.",
+        "bookingUrl": "https://www.lalcudia.com/web/index.php?option=com_content&view=article&id=413&Itemid=1020"
+      }
+    ],
+    "luggage": []
+  },
+  "_coverCredit": {
+    "autor": "Vicenç Salvador Torres Guerola",
+    "licencia": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Andreu_Ap%C3%B2stol_de_l%27Alc%C3%BAdia.jpg"
+  }
+}
