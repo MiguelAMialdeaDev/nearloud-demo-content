@@ -2,6 +2,10 @@
   "cityId": "toledo",
   "name": "Toledo",
   "country": "ES",
+  "region": {
+    "id": "castilla-la-mancha",
+    "name": "Castilla-La Mancha"
+  },
   "centerLatitude": 39.8581,
   "centerLongitude": -4.0245,
   "isPremium": false,

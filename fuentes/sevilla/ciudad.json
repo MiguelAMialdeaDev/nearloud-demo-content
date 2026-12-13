@@ -2,6 +2,13 @@
   "cityId": "sevilla",
   "name": "Sevilla",
   "country": "ES",
+  "region": {
+    "id": "andalucia",
+    "name": "Andalucía",
+    "names": {
+      "en": "Andalusia"
+    }
+  },
   "centerLatitude": 37.38583,
   "centerLongitude": -5.99312,
   "isPremium": false,

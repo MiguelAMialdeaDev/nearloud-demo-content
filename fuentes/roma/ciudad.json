@@ -2,6 +2,13 @@
   "cityId": "roma",
   "name": "Roma",
   "country": "IT",
+  "region": {
+    "id": "lazio",
+    "name": "Lacio",
+    "names": {
+      "en": "Lazio"
+    }
+  },
   "centerLatitude": 41.8986,
   "centerLongitude": 12.4769,
   "isPremium": false,

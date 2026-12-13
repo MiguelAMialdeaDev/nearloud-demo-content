@@ -2,6 +2,10 @@
   "cityId": "asturias",
   "name": "Asturias",
   "country": "ES",
+  "region": {
+    "id": "asturias",
+    "name": "Asturias"
+  },
   "centerLatitude": 43.3614,
   "centerLongitude": -5.8494,
   "isPremium": false,

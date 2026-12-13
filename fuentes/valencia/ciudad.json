@@ -2,6 +2,13 @@
   "cityId": "valencia",
   "name": "Valencia",
   "country": "ES",
+  "region": {
+    "id": "comunitat-valenciana",
+    "name": "Comunitat Valenciana",
+    "names": {
+      "en": "Valencian Community"
+    }
+  },
   "centerLatitude": 39.4753,
   "centerLongitude": -0.3757,
   "isPremium": false,
