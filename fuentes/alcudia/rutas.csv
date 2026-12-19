@@ -1,3 +1,3 @@
 id,titulo,descripcion,dificultad,paradas,duracion_min,distancia_m,gratis
 alc-ruta-casco,Casco antiguo,"De la plaza mayor a la ermita de Sant Antoni y la cooperativa art déco, pasando por Sant Andreu y el museo del pueblo.",facil,alc-placa alc-sant-andreu alc-casa-solera alc-sant-antoni alc-cooperativa-oreto,30,410,si
-alc-ruta-agua,"Agua, olivo y convento","De los arcos de la Séquia Reial a la noria, el olivo milenario y las ruinas del convent de Santa Bàrbara.",facil,alc-mota alc-senia alc-olivera alc-santa-barbara,45,1760,si
+alc-ruta-agua,"Agua, olivo y convento","De los arcos de la Séquia Reial a la noria, el olivo milenario y las ruinas del convent de Santa Bàrbara.",facil,alc-mota alc-senia alc-olivera alc-santa-barbara,45,1760,no

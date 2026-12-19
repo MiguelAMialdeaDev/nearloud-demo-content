@@ -13,7 +13,7 @@
   "centerLongitude": -0.3757,
   "isPremium": false,
   "revision": 1,
-  "summary": "Valencia mezcla dos mil años de historia con la ciudad más luminosa del Mediterráneo: un casco antiguo que fue romano, árabe y cristiano, la Lonja gótica Patrimonio de la Humanidad, y la huerta que inventó la paella. Todo se recorre a pie.",
+  "summary": "Valencia mezcla dos mil años de historia con la ciudad más luminosa del Mediterráneo: un casco antiguo que fue romano, árabe y cristiano, la Lonja gótica Patrimonio de la Humanidad, y la huerta que inventó la paella. El centro se recorre a pie; a la Albufera y al mar llegas en autobús o tranvía.",
   "food": [
     "Paella valenciana: la original lleva pollo, conejo, garrofó y judía verde. La valenciana no lleva marisco; la de marisco es otro plato.",
     "Horchata de chufa con fartons, mejor en una horchatería histórica del centro.",
@@ -107,13 +107,13 @@
         "name": "Radical Storage",
         "area": "Comercios junto a Joaquín Sorolla, Estació del Nord y el centro",
         "price": "Desde unos 2 a 4 € por maleta y día",
-        "bookingUrl": ""
+        "bookingUrl": "https://radicalstorage.com/es/consigna-equipaje/valencia"
       },
       {
         "name": "Bounce",
         "area": "Comercios del centro y junto a Estació del Nord",
         "price": "Desde unos 2 a 4 € por maleta y día",
-        "bookingUrl": ""
+        "bookingUrl": "https://es.bounce.com/luggage-storage/valencia"
       }
     ],
     "zones": [
@@ -418,7 +418,7 @@
           "Pasear",
           "Deportes de agua"
         ],
-        "bestTime": "Baño vigilado en 2026: del 1 de junio al 15 de septiembre",
+        "bestTime": "Verano. Mira las fechas de baño vigilado de este año",
         "gettingThere": "Tranvía 4 o 6, paradas Platja les Arenes o Platja Malva-rosa",
         "latitude": 39.47917,
         "longitude": -0.32306
@@ -433,7 +433,7 @@
           "Nadar",
           "Pasear"
         ],
-        "bestTime": "Baño vigilado en 2026: solo julio y agosto",
+        "bestTime": "Verano. Mira las fechas de baño vigilado de este año",
         "gettingThere": "Bus EMT 24 o 25 desde Porta de la Mar, o en bici desde la Ciudad de las Artes",
         "latitude": 39.34186,
         "longitude": -0.31508
@@ -519,5 +519,11 @@
         }
       ]
     }
+  },
+  "_coverCommons": "https://commons.wikimedia.org/wiki/File:Skyline_de_la_Pla%C3%A7a_de_la_Reina_(retallat).JPG",
+  "_coverCredit": {
+    "autor": "Joanbanjo",
+    "licencia": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Skyline_de_la_Pla%C3%A7a_de_la_Reina_(retallat).JPG"
   }
 }

@@ -13,7 +13,7 @@
   "centerLongitude": -0.4043,
   "isPremium": false,
   "revision": 1,
-  "summary": "Catarroja vive entre la huerta y l'Albufera: un centro con un palacio barroco, un mercado de 1926 y la iglesia que pagaron los pescadores, y un Port de barcas tradicionales, vela latina y all i pebre.",
+  "summary": "Catarroja vive entre la huerta y l'Albufera: un centro con un palacio del siglo XVIII, un mercado de 1926 y la iglesia que pagaron los pescadores, y un Port de barcas tradicionales, vela latina y all i pebre.",
   "food": [
     "All i pebre: anguila de l'Albufera con patata, ajo y pimentón. Catarroja se llama a sí misma su cuna.",
     "Arròs amb fesols i naps: arroz con alubias y nabos, un clásico de la cocina del pueblo.",
@@ -55,15 +55,15 @@
       },
       {
         "name": "Tancat de la Pipa",
-        "price": "SUPUESTO: visita guiada gratuita, con reserva previa. Confírmalo al reservar.",
-        "bookAheadDays": 0,
-        "note": "Solo con visita guiada y reserva previa (608 746 865 o visitas@tancatdelapipa.net). Miércoles a domingo, de 10:00 a 14:00. Fines de semana de agosto, cerrado. SUPUESTO: también cierra los fines de semana de enero y los festivos.",
+        "price": "Pregunta al reservar",
+        "bookAheadDays": 3,
+        "note": "Solo con visita guiada y reserva previa (608 746 865 o visitas@tancatdelapipa.net). Miércoles a domingo, de 10:00 a 14:00. Fines de semana de agosto, cerrado.",
         "bookingUrl": "https://tancatdelapipa.net/contacto/"
       },
       {
         "name": "Paseo en barca desde el Port",
-        "price": "SUPUESTO: 70 € la barca para menos de 10 personas o 7 € por persona desde 10 (al atardecer, 80 € u 8 € por persona). Confírmalo con el barquero.",
-        "bookAheadDays": 0,
+        "price": "Se acuerda con el barquero al reservar",
+        "bookAheadDays": 3,
         "note": "Todo el año, con reserva por teléfono a los barqueros del Port. Según el barquero, el paseo dura entre hora y media y dos horas.",
         "bookingUrl": "https://www.catarroja.es/va/pagina/port-que-fer"
       }

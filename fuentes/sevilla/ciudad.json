@@ -79,7 +79,7 @@
         "name": "Casa de Pilatos",
         "price": "12 €",
         "bookAheadDays": 0,
-        "note": "Planta baja con guía o audioguía. Gratis menores de 11 años acompañados.",
+        "note": "Planta baja con guía o audioguía. Gratis niños de hasta 11 años acompañados.",
         "bookingUrl": "https://shop.articketing.com/monuments/casa-de-pilatos/tickets"
       },
       {
@@ -127,7 +127,7 @@
       {
         "name": "Ayuntamiento (visita guiada)",
         "price": "4 €",
-        "bookAheadDays": 0,
+        "bookAheadDays": 3,
         "note": "Solo con visita guiada y reserva previa. Jubilados 2 €. Los sábados, gratis para todos con reserva.",
         "bookingUrl": "https://www.sevilla.org/ciudad-de-sevilla/museos-patrimonio-monumental-y-cultural/conoce-el-patrimonio-municipal-de-sevilla"
       },
@@ -200,13 +200,13 @@
         "name": "Bounce",
         "area": "Comercios junto a Santa Justa y el centro",
         "price": "Según el local; la tarifa sale al reservar",
-        "bookingUrl": ""
+        "bookingUrl": "https://es.bounce.com/luggage-storage/seville"
       },
       {
         "name": "Radical Storage",
         "area": "Comercios junto a Santa Justa y el centro",
         "price": "Según el local; la tarifa sale al reservar",
-        "bookingUrl": ""
+        "bookingUrl": "https://radicalstorage.com/es/consigna-equipaje/sevilla"
       }
     ],
     "zones": [
@@ -515,7 +515,7 @@
         {
           "label": "Real Alcázar",
           "price": "15,50 €",
-          "note": "Gratis menores de 13 años acompañados."
+          "note": "Gratis niños de hasta 13 años acompañados."
         }
       ],
       "days": [

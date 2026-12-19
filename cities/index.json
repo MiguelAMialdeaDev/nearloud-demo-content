@@ -14,7 +14,7 @@
     "centerLongitude": -0.3757,
     "isPremium": false,
     "totalSizeBytes": 53085546,
-    "revision": 22,
+    "revision": 27,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/valencia-cover.jpg"
@@ -34,7 +34,7 @@
     "centerLongitude": -5.99312,
     "isPremium": false,
     "totalSizeBytes": 52801519,
-    "revision": 3,
+    "revision": 9,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/sevilla-cover.jpg"
@@ -51,7 +51,7 @@
     "centerLongitude": -4.0245,
     "isPremium": false,
     "totalSizeBytes": 51951578,
-    "revision": 3,
+    "revision": 10,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/toledo-cover.jpg"
@@ -64,7 +64,7 @@
     "centerLongitude": -0.4043,
     "isPremium": false,
     "totalSizeBytes": 19731384,
-    "revision": 4,
+    "revision": 6,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/catarroja-cover.jpg"
@@ -84,24 +84,24 @@
     "centerLongitude": 12.4769,
     "isPremium": false,
     "totalSizeBytes": 51561227,
-    "revision": 3,
+    "revision": 5,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/roma-cover.jpg"
   },
   {
     "cityId": "asturias",
-    "name": "Asturias",
+    "name": "Gijón y alrededores",
     "country": "ES",
     "region": {
       "id": "asturias",
       "name": "Asturias"
     },
-    "centerLatitude": 43.3614,
-    "centerLongitude": -5.8494,
+    "centerLatitude": 43.545,
+    "centerLongitude": -5.6625,
     "isPremium": false,
     "totalSizeBytes": 42846854,
-    "revision": 4,
+    "revision": 8,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/asturias-cover.jpg"
@@ -114,7 +114,7 @@
     "centerLongitude": -0.50721,
     "isPremium": false,
     "totalSizeBytes": 18175161,
-    "revision": 3,
+    "revision": 5,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/alcudia-cover.jpg"

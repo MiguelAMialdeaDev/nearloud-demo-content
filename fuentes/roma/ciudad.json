@@ -116,9 +116,9 @@
       {
         "name": "Galería Borghese",
         "price": "18 € (último turno 13 €)",
-        "bookAheadDays": 0,
+        "bookAheadDays": 10,
         "note": "Reserva obligatoria en la web oficial: las entradas son nominativas, con día y hora. Las gratuitas del primer domingo salen diez días antes a las 12:00.",
-        "bookingUrl": "https://galleriaborghese.cultura.gov.it/visita/info-biglietti/"
+        "bookingUrl": "https://galleriaborghese.cultura.gov.it/pianifica-la-visita/biglietti-e-prenotazioni/"
       },
       {
         "name": "Museos Vaticanos y Capilla Sixtina",
@@ -137,7 +137,7 @@
       {
         "name": "Basílica de San Clemente (subterráneos)",
         "price": "10 € (la iglesia de arriba es gratis)",
-        "bookAheadDays": 0,
+        "bookAheadDays": 3,
         "note": "Para bajar a los niveles inferiores hay que reservar en la web oficial y llegar diez minutos antes. Cierra de 12:30 a 14:00.",
         "bookingUrl": "https://www.basilicasanclemente.com/prenota/"
       },
@@ -171,14 +171,14 @@
       },
       {
         "name": "Circo Máximo: zona arqueológica y Experience",
-        "price": "Zona arqueológica 7 € (SUPUESTO), Circo Maximo Experience 12 €",
+        "price": "Circo Maximo Experience 12 €; zona arqueológica sola, a confirmar en taquilla",
         "bookAheadDays": 0,
         "note": "El prado es gratis. El acceso va por cupos: compra online o en el 060608. Cerrado los lunes.",
         "bookingUrl": "https://sovraintendenzaroma.it/content/torre-della-moletta-e-area-archeologica"
       },
       {
         "name": "Palazzo Farnese",
-        "price": "15 € con visita guiada (SUPUESTO; 20 € con los subterráneos)",
+        "price": "15 € con visita guiada (20 € con los subterráneos)",
         "bookAheadDays": 5,
         "note": "La venta cierra cinco días antes y hay que llevar el DNI o pasaporte original. La plaza y el mercado son gratis.",
         "bookingUrl": "https://www.visite-palazzofarnese.it/"

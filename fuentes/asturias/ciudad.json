@@ -1,13 +1,13 @@
 {
   "cityId": "asturias",
-  "name": "Asturias",
+  "name": "Gijón y alrededores",
   "country": "ES",
   "region": {
     "id": "asturias",
     "name": "Asturias"
   },
-  "centerLatitude": 43.3614,
-  "centerLongitude": -5.8494,
+  "centerLatitude": 43.545,
+  "centerLongitude": -5.6625,
   "isPremium": false,
   "revision": 1,
   "summary": "Gijón se recorre a pie: Cimadevilla, el barrio viejo sobre su cerro, el Muro de San Lorenzo, Poniente y el centro. Para la Campa Torres, Veranes y la costa de Perlora, Candás y Luanco, el coche ayuda. Aquí hubo castro astur, termas romanas y astilleros, y en la cuesta del Cholo la sidra se pide por botellas.",
@@ -29,7 +29,7 @@
   ],
   "coverImageUrl": "file:///android_asset/catalog/images/asturias-cover.jpg",
   "practicalGuide": {
-    "lastVerified": "2026-12-08",
+    "lastVerified": "12/2026",
     "arrival": [
       {
         "mode": "Autobús ALSA del aeropuerto a Gijón",
@@ -59,9 +59,9 @@
     "monuments": [
       {
         "name": "Jardín Botánico Atlántico",
-        "price": "General 2,90 €. Reducida 1,80 € para jóvenes de 12 a 26 años y mayores de 65 (SUPUESTO: también personas con discapacidad, con acreditación). Grupos de más de 10 personas, 2,20 €. Bono anual 25 €, familiar 40 €. Gratis: SUPUESTO menores hasta 11 años según la web municipal (la ordenanza dice hasta 12), siempre con un adulto; SUPUESTO también docentes y guías oficiales de turismo acreditados y miembros del ICOM. Visitas guiadas incluidas en la entrada.",
+        "price": "General 2,90 €. Reducida 1,80 € para jóvenes de 12 a 26 años y mayores de 65. Grupos de más de 10 personas, 2,20 €. Niños pequeños gratis, siempre con un adulto: confirma la edad en taquilla. Visitas guiadas incluidas en la entrada.",
         "bookAheadDays": 0,
-        "note": "Reserva unas dos horas y pregunta en taquilla por las visitas guiadas: van incluidas en la entrada y se pueden reservar en el 985 185 130. En invierno cierra a las 18:00 y los lunes, y se entra hasta unos 45 minutos antes del cierre. SUPUESTO: desde abril de 2026 la zona de la casa de La Isla se visita solo con guía (la prensa habla de los jueves); confírmalo en taquilla. SUPUESTO: hay entrada conjunta con la Laboral (7 €), según la ordenanza de precios.",
+        "note": "Reserva unas dos horas y pregunta en taquilla por las visitas guiadas: van incluidas en la entrada y se pueden reservar en el 985 185 130. En invierno cierra a las 18:00 y los lunes, y se entra hasta unos 45 minutos antes del cierre. Puede haber zonas que se visitan solo con guía: pregunta en taquilla.",
         "bookingUrl": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon"
       },
       {
@@ -73,7 +73,7 @@
       },
       {
         "name": "Acuario de Gijón",
-        "price": "General (15 a 64 años): 21,50 €. Infantil (3 a 14 años): 13 €. Senior (65 años o más): 14 €. Menores de 3 años: gratis. SUPUESTO (solo lo publica la web oficial): carné joven o estudiante 15 €, discapacidad 11,50 €, y descuentos con la Tarjeta Ciudadana de Gijón y para familia numerosa.",
+        "price": "General (15 a 64 años): 21,50 €. Infantil (3 a 14 años): 13 €. Senior (65 años o más): 14 €. Menores de 3 años: gratis. Mira otros descuentos en la web oficial.",
         "bookAheadDays": 0,
         "note": "Compra la entrada en la web: el aforo es limitado y la propia web anima a comprar online para ahorrar. Calcula cerca de una hora y cuarenta minutos de visita y recuerda que la taquilla y el acceso cierran una hora antes del cierre. El acuario no tiene aparcamiento propio; hay un aparcamiento público a unos cincuenta metros, el de Poniente. Es accesible en silla de ruedas y tiene ascensor.",
         "bookingUrl": "https://acuariogijon.es/entradas/"
@@ -182,5 +182,11 @@
         }
       ]
     }
+  },
+  "_coverCommons": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_2021,_Gij%C3%B3n.jpg",
+  "_coverCredit": {
+    "autor": "Fernando",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_2021,_Gij%C3%B3n.jpg"
   }
 }
