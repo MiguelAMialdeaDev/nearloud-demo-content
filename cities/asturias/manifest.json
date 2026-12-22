@@ -5,7 +5,7 @@
   "centerLatitude": 43.545,
   "centerLongitude": -5.6625,
   "isPremium": false,
-  "revision": 8,
+  "revision": 9,
   "summary": "Gijón se recorre a pie: Cimadevilla, el barrio viejo sobre su cerro, el Muro de San Lorenzo, Poniente y el centro. Para la Campa Torres, Veranes y la costa de Perlora, Candás y Luanco, el coche ayuda. Aquí hubo castro astur, termas romanas y astilleros, y en la cuesta del Cholo la sidra se pide por botellas.",
   "food": [
     "Fabada: fabes, las alubias blancas asturianas, cocidas despacio con su compango: chorizo, morcilla y tocino.",
@@ -3641,6 +3641,16 @@
             }
           ]
         }
+      },
+      "intro": {
+        "id": "asturias-presentacion-en",
+        "title": "Gijón in 2 minutes",
+        "transcript": "Gijón began on a hill almost surrounded by the sea. Two thousand years ago, at high tide, Cimadevilla was cut off from the land. It still has water on both sides, and from the top you can read the city in layers.\n\nThe first layer is on a headland to the west. Around the fifth century before Christ, Asturian people settled at the Campa Torres and cast bronze there, behind a moat cut into the rock. Then came Rome, which built public baths that still lie beneath the Plaza de Campo Valdés, and ringed the hill with a wall.\n\nAfter that, the sea as a trade. Gijón hunted whales until 1722, and they were hauled up to be cut apart on the same slope where people now drink cider in the afternoon sun: the Cuesta del Cholo.\n\nIn 1744 Jovellanos was born in Cimadevilla, the Enlightenment thinker who laid out the straight streets of the new town. And with the nineteenth century came coal. The Langreo railway carried it down to the port, and the western shore filled with factories and shipyards. Where one stood, there's now a beach, opened in 1995. In a former convent in the old quarter, turned into a tobacco factory, nearly two thousand cigarreras, the women tobacco workers, were employed at one time, and in 1903 they staged the first big women's strike in Asturias.\n\nThe port also saw people leave. At the Rinconín, a bronze mother, her hair blown by the wind, raises her arm toward the sea, like someone saying goodbye.\n\nAt the top of Cimadevilla stands a ten meter mass of concrete that people first nicknamed King Kong's toilet. Today it's the symbol of Gijón. Step underneath and stand still: it sounds like a seashell.\n\nThere are routes on foot around the city and one by car, to the Campa Torres and the Roman villa of Veranes. Each story plays on its own when you arrive. Listen with headphones, because many of these places don't allow loudspeakers. We'll tell you the rest along the way.",
+        "audioUrl": "file:///android_asset/catalog/audio/asturias/asturias-presentacion-en.m4a",
+        "audioSizeBytes": 1082464,
+        "sha256": "9720edbd6a1fae3a2eebab1f4c541833a5d3471aa1a9833c3160247a6437f63b",
+        "durationSeconds": 134,
+        "narrator": ""
       }
     }
   }
