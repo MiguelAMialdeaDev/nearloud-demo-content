@@ -1,0 +1,465 @@
+{
+  "cityId": "roma",
+  "name": "Roma",
+  "country": "IT",
+  "region": {
+    "id": "lazio",
+    "name": "Lacio",
+    "names": {
+      "en": "Lazio"
+    }
+  },
+  "centerLatitude": 41.8986,
+  "centerLongitude": 12.4769,
+  "isPremium": false,
+  "revision": 1,
+  "summary": "Roma se recorre por capas: el Coliseo y el Foro, un Panteón de casi dos mil años que conserva su cúpula, iglesias levantadas sobre templos y plazas barrocas con fuentes de Bernini. Del Coliseo al Vaticano, casi todo se hace a pie.",
+  "food": [
+    "Carbonara: guanciale (carrillada de cerdo curada), pecorino romano, huevo y pimienta negra. Es uno de los cuatro platos de pasta clásicos de Roma.",
+    "Cacio e pepe: solo pecorino romano, pimienta negra y el agua de cocer la pasta, que convierte el queso en una salsa cremosa.",
+    "Amatriciana y gricia: las dos llevan guanciale, pecorino y pimienta. La amatriciana añade tomate; la gricia no.",
+    "Supplì: croqueta alargada de arroz con tomate, rebozada y frita. Se pide de entrante en las pizzerías.",
+    "Carciofi alla giudia: alcachofa entera frita, de la cocina judía romana. Solo en temporada.",
+    "Maritozzo: bollo tierno abierto por la mitad y relleno de nata montada."
+  ],
+  "funFacts": [
+    "Roma tiene entre 2.500 y 2.800 fuentecillas de agua potable gratis, los nasoni. Si tapas el caño con el dedo, el agua sale por un agujerito de arriba y se bebe mejor.",
+    "Las monedas de la Fontana de Trevi las recoge la empresa del agua y van a Cáritas de Roma: en los últimos años, más de un millón y medio de euros al año.",
+    "Cada día a las 12 en punto, unos soldados disparan un cañonazo de fogueo bajo la terraza del Gianicolo. Empezó a mediados del siglo XIX para que todas las campanas de la ciudad dieran la hora a la vez.",
+    "La palabra palacio viene del monte Palatino, donde vivían los emperadores: su nombre latino, Palatium, acabó designando la casa del emperador.",
+    "La cúpula del Panteón es de hormigón sin una sola barra de hierro y es más ancha que la de San Pedro. Por el agujero de arriba, sin cristal, llueve dentro."
+  ],
+  "coverImageUrl": "file:///android_asset/catalog/images/roma-cover.jpg",
+  "_coverCommons": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+  "practicalGuide": {
+    "lastVerified": "12/2026",
+    "arrival": [
+      {
+        "mode": "Leonardo Express desde Fiumicino a Termini",
+        "price": "14 €",
+        "durationMin": 32,
+        "note": "Tren directo, sin paradas. Uno cada 15 minutos, cada 30 en algunas franjas. Cuatro billetes en una sola compra, 40 €."
+      },
+      {
+        "mode": "Tren regional FL1 desde Fiumicino",
+        "price": "8 €",
+        "durationMin": 0,
+        "note": "No va a Termini: para en Trastevere, Ostiense y Tiburtina. Útil si te alojas cerca de esas estaciones."
+      },
+      {
+        "mode": "Bus desde Fiumicino a Termini",
+        "price": "5,90 a 7 €",
+        "durationMin": 50,
+        "note": "Terravision, SIT y otras líneas. Con tráfico puede pasar de la hora."
+      },
+      {
+        "mode": "Taxi desde Fiumicino",
+        "price": "55 €",
+        "durationMin": 45,
+        "note": "Tarifa fija hasta cualquier punto dentro de las Murallas Aurelianas, con suplementos incluidos. Es por trayecto, no por persona."
+      },
+      {
+        "mode": "Ciampino Airlink (bus y tren a Termini)",
+        "price": "2,70 €",
+        "durationMin": 25,
+        "note": "Un solo billete: bus del aeropuerto a la estación de Ciampino y tren a Termini. Suma la espera entre los dos."
+      },
+      {
+        "mode": "Bus desde Ciampino a Termini",
+        "price": "6 a 8 €",
+        "durationMin": 40,
+        "note": "Terravision, SIT y otras líneas, con salida frente a la terminal."
+      },
+      {
+        "mode": "Taxi desde Ciampino",
+        "price": "40 €",
+        "durationMin": 30,
+        "note": "Tarifa fija hasta dentro de las Murallas Aurelianas, con suplementos incluidos. Es por trayecto, no por persona."
+      }
+    ],
+    "monuments": [
+      {
+        "name": "Coliseo",
+        "price": "18 € (entrada conjunta Coliseo, Foro Romano y Palatino, vale 24 horas)",
+        "bookAheadDays": 30,
+        "note": "Compra la entrada con hora en la web oficial. Gratis el primer domingo de cada mes. El Arco de Constantino se ve gratis desde la calle. Escucha con auriculares: dentro no se permiten altavoces.",
+        "bookingUrl": "https://ticketing.colosseo.it/"
+      },
+      {
+        "name": "Foro Romano",
+        "price": "18 € (la misma entrada de 24 horas del Coliseo y el Palatino)",
+        "bookAheadDays": 30,
+        "note": "La venta se abre 30 días antes. Entra por Largo della Salara Vecchia. En invierno cierra pronto: llega antes de las 15:30. Dentro, con auriculares: no se permiten altavoces.",
+        "bookingUrl": "https://colosseo.it/biglietti/24h-colosseo-foro-romano-palatino/"
+      },
+      {
+        "name": "Monte Palatino",
+        "price": "18 € (la misma entrada de 24 horas del Coliseo y el Foro)",
+        "bookAheadDays": 30,
+        "note": "La Casa de Augusto no va en la entrada básica y cierra los lunes. En invierno llega antes de las 15:30.",
+        "bookingUrl": "https://colosseo.it/orari-e-biglietti/"
+      },
+      {
+        "name": "Museos Capitolinos",
+        "price": "15 € (reducida 9,50 €, más 1 € de gastos si compras online)",
+        "bookAheadDays": 0,
+        "note": "La plaza es gratis. Compra la entrada en la web oficial y ve a primera hora: abren a las 9:30.",
+        "bookingUrl": "https://museicapitolini.org/en/infopage/biglietti-e-audioguide"
+      },
+      {
+        "name": "Mercados de Trajano (Museo de los Foros Imperiales)",
+        "price": "15 € (reducida 9,50 €)",
+        "bookAheadDays": 0,
+        "note": "La Columna Trajana se ve gratis desde la calle. La entrada del día se compra en taquilla sin recargo. Gratis el primer domingo de cada mes.",
+        "bookingUrl": "https://www.mercatiditraiano.it/it/informazioni_pratiche/biglietti_e_videoguide"
+      },
+      {
+        "name": "Galería Borghese",
+        "price": "18 € (último turno 13 €)",
+        "bookAheadDays": 10,
+        "note": "Reserva obligatoria en la web oficial: las entradas son nominativas, con día y hora. Las gratuitas del primer domingo salen diez días antes a las 12:00.",
+        "bookingUrl": "https://galleriaborghese.cultura.gov.it/pianifica-la-visita/biglietti-e-prenotazioni/"
+      },
+      {
+        "name": "Museos Vaticanos y Capilla Sixtina",
+        "price": "20 € en taquilla, 25 € con reserva online (20 € más 5 € de reserva)",
+        "bookAheadDays": 0,
+        "note": "Compra solo en la web oficial. Cerrado los domingos, salvo el último del mes, que es gratis pero sin reserva y con mucha cola. En la Capilla Sixtina el móvil está prohibido.",
+        "bookingUrl": "https://tickets.museivaticani.va/"
+      },
+      {
+        "name": "Panteón",
+        "price": "7 € (desde el 1 de julio de 2026)",
+        "bookAheadDays": 0,
+        "note": "Compra en línea en el portal Musei Italiani o en la taquilla de la plaza. Gratis el primer domingo de cada mes, sin reserva.",
+        "bookingUrl": "https://direzionemuseiroma.cultura.gov.it/pantheon/"
+      },
+      {
+        "name": "Basílica de San Clemente (subterráneos)",
+        "price": "10 € (la iglesia de arriba es gratis)",
+        "bookAheadDays": 3,
+        "note": "Para bajar a los niveles inferiores hay que reservar en la web oficial y llegar diez minutos antes. Cierra de 12:30 a 14:00.",
+        "bookingUrl": "https://www.basilicasanclemente.com/prenota/"
+      },
+      {
+        "name": "Cúpula de San Pedro",
+        "price": "17 € con escaleras, 22 € con ascensor (la plaza y la basílica son gratis)",
+        "bookAheadDays": 0,
+        "note": "La entrada online con hora incluye la basílica. Con ascensor te ahorras 231 escalones, pero los últimos 320 se suben a pie.",
+        "bookingUrl": "https://www.basilicasanpietro.va/it/products/la-cupola"
+      },
+      {
+        "name": "Museo de Castel Sant'Angelo",
+        "price": "18 € (desde el 1 de julio de 2026)",
+        "bookAheadDays": 0,
+        "note": "Compra la entrada con hora en CoopCulture, sobre todo en fines de semana y festivos. El puente y el exterior son gratis. Gratis el primer domingo de cada mes, sin reserva.",
+        "bookingUrl": "https://www.coopculture.it/it/poi/castel-santangelo/"
+      },
+      {
+        "name": "Terraza panorámica del Vittoriano",
+        "price": "18 € (entrada única con el Museo del Risorgimento y el Palazzo Venezia, vale 7 días)",
+        "bookAheadDays": 0,
+        "note": "La escalinata y el Altar de la Patria son gratis. Cómprala en la web oficial del VIVE o en taquilla.",
+        "bookingUrl": "https://vive.cultura.gov.it/it/info-e-orari-1"
+      },
+      {
+        "name": "Museo Judío y Gran Sinagoga",
+        "price": "12 € (incluye la visita guiada a la sinagoga)",
+        "bookAheadDays": 0,
+        "note": "Cierra los sábados y en las fiestas judías. La calle y el pórtico se ven gratis.",
+        "bookingUrl": "https://museoebraico.roma.it/en/information/"
+      },
+      {
+        "name": "Circo Máximo: zona arqueológica y Experience",
+        "price": "Circo Maximo Experience 12 €; zona arqueológica sola, a confirmar en taquilla",
+        "bookAheadDays": 0,
+        "note": "El prado es gratis. El acceso va por cupos: compra online o en el 060608. Cerrado los lunes.",
+        "bookingUrl": "https://sovraintendenzaroma.it/content/torre-della-moletta-e-area-archeologica"
+      },
+      {
+        "name": "Palazzo Farnese",
+        "price": "15 € con visita guiada (20 € con los subterráneos)",
+        "bookAheadDays": 5,
+        "note": "La venta cierra cinco días antes y hay que llevar el DNI o pasaporte original. La plaza y el mercado son gratis.",
+        "bookingUrl": "https://www.visite-palazzofarnese.it/"
+      }
+    ],
+    "luggage": [
+      {
+        "name": "Consigna de la estación Termini (KiPoint)",
+        "area": "Planta baja de Termini, junto al andén 24, entrada por Via Giolitti",
+        "price": "Consultar en la estación",
+        "bookingUrl": ""
+      },
+      {
+        "name": "Radical Storage",
+        "area": "Comercios junto a Termini y el centro",
+        "price": "Desde 1,60 € por maleta y día",
+        "bookingUrl": "https://radicalstorage.com/it/deposito-bagagli/roma/termini"
+      },
+      {
+        "name": "Stasher",
+        "area": "Comercios junto a Termini y el centro",
+        "price": "Desde 1,49 € por maleta y día",
+        "bookingUrl": "https://stasher.com/luggage-storage/italy/rome/roma-termini"
+      }
+    ],
+    "zones": [
+      {
+        "id": "trastevere-comer",
+        "kind": "comer",
+        "name": "Trastevere",
+        "summary": "Callejones empedrados con trattorie antiguas, pubs y restaurantes al otro lado del Tíber.",
+        "tags": [
+          "Trattorie",
+          "Cocina romana"
+        ],
+        "bestTime": "",
+        "gettingThere": "Al otro lado del Tíber, a pie desde la Isla Tiberina",
+        "latitude": 41.88956,
+        "longitude": 12.47051
+      },
+      {
+        "id": "testaccio-comer",
+        "kind": "comer",
+        "name": "Mercado de Testaccio",
+        "summary": "Mercado cubierto de barrio con puestos de comida callejera: bocadillos de albóndigas en salsa, de casquería y pizza.",
+        "tags": [
+          "Mercado",
+          "Bocadillos",
+          "Comida callejera"
+        ],
+        "bestTime": "A mediodía, de lunes a sábado",
+        "gettingThere": "Entradas por Via Beniamino Franklin y Via Aldo Manuzio",
+        "latitude": 41.87759,
+        "longitude": 12.47343
+      },
+      {
+        "id": "gueto-comer",
+        "kind": "comer",
+        "name": "Via del Portico d'Ottavia (Gueto)",
+        "summary": "La calle del antiguo gueto, con restaurantes de cocina judía romana donde se piden carciofi alla giudia.",
+        "tags": [
+          "Cocina judía romana",
+          "Alcachofas"
+        ],
+        "bestTime": "En temporada de alcachofas",
+        "gettingThere": "A pie desde el Teatro de Marcelo",
+        "latitude": 41.89246,
+        "longitude": 12.47835
+      },
+      {
+        "id": "tridente-compras",
+        "kind": "compras",
+        "name": "Via dei Condotti y Via del Corso",
+        "summary": "Firmas de lujo en Via dei Condotti, al pie de la Escalinata, y unos dos kilómetros de tiendas de todos los precios en Via del Corso.",
+        "tags": [
+          "Moda",
+          "Lujo"
+        ],
+        "bestTime": "",
+        "gettingThere": "Desde la Plaza de España",
+        "latitude": 41.90499,
+        "longitude": 12.48011
+      },
+      {
+        "id": "monti-compras",
+        "kind": "compras",
+        "name": "Monti",
+        "summary": "Barrio de artesanos, ropa vintage y diseñadores jóvenes. Los fines de semana, el Mercato Monti en Via Leonina.",
+        "tags": [
+          "Vintage",
+          "Artesanía",
+          "Diseño"
+        ],
+        "bestTime": "Mercato Monti: sábados y domingos, salvo julio y agosto",
+        "gettingThere": "A pie desde los Foros Imperiales",
+        "latitude": 41.89471,
+        "longitude": 12.49276
+      },
+      {
+        "id": "porta-portese-compras",
+        "kind": "compras",
+        "name": "Mercadillo de Porta Portese",
+        "summary": "Rastro de los domingos en Trastevere: objetos de segunda mano, antigüedades y discos, y cada vez más ropa barata.",
+        "tags": [
+          "Rastro",
+          "Segunda mano",
+          "Antigüedades"
+        ],
+        "bestTime": "Domingo por la mañana",
+        "gettingThere": "Viale di Trastevere, junto a la puerta de Porta Portese",
+        "latitude": 41.88412,
+        "longitude": 12.47393
+      },
+      {
+        "id": "trastevere-noche",
+        "kind": "noche",
+        "name": "Trastevere",
+        "summary": "El centro de la noche para quien visita Roma: bares y pubs en callejones y plazas, más para tomar algo que para bailar.",
+        "tags": [
+          "Bares",
+          "Pubs",
+          "Plazas"
+        ],
+        "bestTime": "Desde el aperitivo, hacia las 18:00",
+        "gettingThere": "Plaza Trilussa, al cruzar el Ponte Sisto",
+        "latitude": 41.89182,
+        "longitude": 12.47004
+      },
+      {
+        "id": "campo-fiori-noche",
+        "kind": "noche",
+        "name": "Campo de' Fiori",
+        "summary": "Mercado por la mañana y, por la noche, una plaza llena de bares y restaurantes para el aperitivo o la cena.",
+        "tags": [
+          "Aperitivo",
+          "Bares"
+        ],
+        "bestTime": "Desde el aperitivo, hacia las 18:00",
+        "gettingThere": "A pie desde Plaza Navona",
+        "latitude": 41.89558,
+        "longitude": 12.47216
+      },
+      {
+        "id": "pigneto-noche",
+        "kind": "noche",
+        "name": "Pigneto",
+        "summary": "Barrio de ambiente joven: bares de aperitivo, cerveza artesana y música en directo en la calle peatonal de Via del Pigneto.",
+        "tags": [
+          "Aperitivo",
+          "Cerveza artesana",
+          "Música en directo"
+        ],
+        "bestTime": "Por la tarde y noche, sobre todo el fin de semana",
+        "gettingThere": "Metro C, parada Pigneto",
+        "latitude": 41.88841,
+        "longitude": 12.52872
+      },
+      {
+        "id": "villa-borghese",
+        "kind": "aire_libre",
+        "name": "Villa Borghese y el Pincio",
+        "summary": "Parque de unas 80 hectáreas con un lago de barcas de alquiler junto al templo de Esculapio y, al sur, la terraza del Pincio.",
+        "tags": [
+          "Pasear",
+          "Barcas",
+          "Vistas"
+        ],
+        "bestTime": "Abre del amanecer al anochecer",
+        "gettingThere": "Metro A, Spagna o Flaminio",
+        "latitude": 41.91486,
+        "longitude": 12.48315
+      },
+      {
+        "id": "villa-doria-pamphilj",
+        "kind": "aire_libre",
+        "name": "Villa Doria Pamphilj",
+        "summary": "El parque público más grande de Roma: 184 hectáreas de jardines, pinar y finca agrícola, con sitio para correr.",
+        "tags": [
+          "Correr",
+          "Pasear"
+        ],
+        "bestTime": "",
+        "gettingThere": "Junto a Porta San Pancrazio, sobre el Gianicolo",
+        "latitude": 41.88433,
+        "longitude": 12.44776
+      },
+      {
+        "id": "appia-antica",
+        "kind": "aire_libre",
+        "name": "Vía Apia Antigua",
+        "summary": "Calzada romana de 16 km dentro de un parque, con restos de villas y acueductos a los lados. Siempre abierta para pasear.",
+        "tags": [
+          "Pasear",
+          "Historia"
+        ],
+        "bestTime": "",
+        "gettingThere": "",
+        "latitude": 41.85218,
+        "longitude": 12.52087
+      }
+    ],
+    "zoneNotes": {
+      "aire_libre": "En los parques y calles hay fuentecillas públicas, los nasoni, con agua potable gratis. Lleva una botella y rellénala."
+    },
+    "zonesLastVerified": "12/2026",
+    "nearbySearches": [
+      "Carbonara",
+      "Supplì",
+      "Pizza al taglio",
+      "Helado"
+    ],
+    "dayCost": {
+      "items": [
+        {
+          "label": "Billete de bus, tranvía o metro (BIT)",
+          "price": "1,50 €",
+          "note": "Vale 100 minutos en bus y tranvía, y un solo viaje en metro."
+        },
+        {
+          "label": "Billete de 24 horas (Roma 24H)",
+          "price": "8,50 €",
+          "note": "Transporte público ilimitado durante 24 horas."
+        },
+        {
+          "label": "Leonardo Express, Fiumicino a Termini",
+          "price": "14 €",
+          "note": "Ida, tren directo en 32 minutos."
+        },
+        {
+          "label": "Café en la barra",
+          "price": "1 a 1,50 €",
+          "note": "Sentado en terraza, sobre todo en plazas turísticas, cuesta bastante más."
+        },
+        {
+          "label": "Supplì",
+          "price": "1,50 a 3 €",
+          "note": "La unidad. En las pizzerías se pide de entrante."
+        },
+        {
+          "label": "Dos porciones de pizza al taglio",
+          "price": "5 a 6 €",
+          "note": "Se vende al peso."
+        },
+        {
+          "label": "Helado pequeño",
+          "price": "2,50 a 3,50 €",
+          "note": "Tarrina o cucurucho de dos sabores."
+        },
+        {
+          "label": "Plato de pasta en trattoria",
+          "price": "9 a 14 €",
+          "note": "A mediodía, en una trattoria de barrio."
+        },
+        {
+          "label": "Coliseo, Foro y Palatino",
+          "price": "18 €",
+          "note": "Una entrada para los tres, vale 24 horas."
+        },
+        {
+          "label": "Panteón",
+          "price": "7 €",
+          "note": "Gratis el primer domingo de cada mes."
+        }
+      ],
+      "days": [
+        {
+          "label": "Un día a pie por el centro",
+          "price": "20 a 24 €",
+          "note": "Dos BIT, café, pizza al taglio, supplì, helado y el Panteón."
+        },
+        {
+          "label": "Un día de Roma antigua",
+          "price": "40,50 a 48,50 €",
+          "note": "Roma 24H, Coliseo con Foro y Palatino, pasta, supplì, café y helado."
+        }
+      ]
+    }
+  },
+  "_coverCredit": {
+    "autor": "Diliff",
+    "licencia": "CC BY-SA 2.5",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg"
+  }
+}

@@ -2,11 +2,18 @@
   "cityId": "catarroja",
   "name": "Catarroja",
   "country": "ES",
+  "region": {
+    "id": "comunitat-valenciana",
+    "name": "Comunitat Valenciana",
+    "names": {
+      "en": "Valencian Community"
+    }
+  },
   "centerLatitude": 39.4031,
   "centerLongitude": -0.4043,
   "isPremium": false,
   "revision": 1,
-  "summary": "Catarroja vive entre la huerta y l'Albufera: un centro con un palacio barroco, un mercado de 1926 y la iglesia que pagaron los pescadores, y un Port de barcas tradicionales, vela latina y all i pebre.",
+  "summary": "Catarroja vive entre la huerta y l'Albufera: un centro con un palacio del siglo XVIII, un mercado de 1926 y la iglesia que pagaron los pescadores, y un Port de barcas tradicionales, vela latina y all i pebre.",
   "food": [
     "All i pebre: anguila de l'Albufera con patata, ajo y pimentón. Catarroja se llama a sí misma su cuna.",
     "Arròs amb fesols i naps: arroz con alubias y nabos, un clásico de la cocina del pueblo.",
@@ -40,25 +47,25 @@
     ],
     "monuments": [
       {
-        "name": "Paseo en barca desde el Port",
-        "price": "Consultar",
+        "name": "Museu Antonia Mir",
+        "price": "SUPUESTO: no hay tarifa publicada. Confírmalo en el teléfono del museo (96 126 52 92).",
         "bookAheadDays": 0,
-        "note": "Salen del embarcador por el canal, entre arrozales. Precio y hora, con el barquero.",
-        "bookingUrl": ""
+        "note": "SUPUESTO: viernes por la tarde, sábados por la mañana y por la tarde, domingos por la mañana. Es el horario publicado antes de la DANA de octubre de 2024, que dañó el museo; no hay horario actualizado ni noticia de reapertura. Confírmalo antes de ir.",
+        "bookingUrl": "https://www.catarroja.es/va/pagina/museu-antonia-mir-catarroja"
       },
       {
         "name": "Tancat de la Pipa",
-        "price": "Consultar",
-        "bookAheadDays": 2,
-        "note": "Reserva de 40 hectáreas junto al lago. Solo con visita concertada antes.",
-        "bookingUrl": ""
+        "price": "Pregunta al reservar",
+        "bookAheadDays": 3,
+        "note": "Solo con visita guiada y reserva previa (608 746 865 o visitas@tancatdelapipa.net). Miércoles a domingo, de 10:00 a 14:00. Fines de semana de agosto, cerrado.",
+        "bookingUrl": "https://tancatdelapipa.net/contacto/"
       },
       {
-        "name": "Mercat de Catarroja",
-        "price": "Gratis",
-        "bookAheadDays": 0,
-        "note": "Mercado de 1926. Mercadillo en la plaza los martes y viernes por la mañana.",
-        "bookingUrl": ""
+        "name": "Paseo en barca desde el Port",
+        "price": "Se acuerda con el barquero al reservar",
+        "bookAheadDays": 3,
+        "note": "Todo el año, con reserva por teléfono a los barqueros del Port. Según el barquero, el paseo dura entre hora y media y dos horas.",
+        "bookingUrl": "https://www.catarroja.es/va/pagina/port-que-fer"
       }
     ],
     "luggage": [],

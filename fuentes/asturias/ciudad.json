@@ -1,0 +1,192 @@
+{
+  "cityId": "asturias",
+  "name": "Gijón y alrededores",
+  "country": "ES",
+  "region": {
+    "id": "asturias",
+    "name": "Asturias"
+  },
+  "centerLatitude": 43.545,
+  "centerLongitude": -5.6625,
+  "isPremium": false,
+  "revision": 1,
+  "summary": "Gijón se recorre a pie: Cimadevilla, el barrio viejo sobre su cerro, el Muro de San Lorenzo, Poniente y el centro. Para la Campa Torres, Veranes y la costa de Perlora, Candás y Luanco, el coche ayuda. Aquí hubo castro astur, termas romanas y astilleros, y en la cuesta del Cholo la sidra se pide por botellas.",
+  "food": [
+    "Fabada: fabes, las alubias blancas asturianas, cocidas despacio con su compango: chorizo, morcilla y tocino.",
+    "Cachopo: dos filetes de ternera con jamón y queso dentro, empanados y fritos. Es grande, se suele compartir y viene con patatas.",
+    "Sidra natural escanciada: el camarero la deja caer desde lo alto contra el borde del vaso para despertarla. Se pide por botellas, para compartir, y te sirven un culín, un par de dedos, que se bebe de un trago. En la cuesta del Cholo se toma de pie, al sol de la tarde.",
+    "Queso de Cabrales: queso azul de leche cruda que madura en cuevas naturales de los Picos de Europa.",
+    "Sardinas asadas: en Candás, el 1 de agosto, por San Félix, el Festival de la Sardina llena el aire del olor de miles de sardinas asadas. Dicen que Candás llegó a tener veinticuatro fábricas de conservas, y en Luanco, cuando se acabaron las ballenas, llegó el bonito y con él las conservas.",
+    "Arroz con leche requemado: de postre, con una capa de azúcar quemado por encima que cruje al meter la cuchara."
+  ],
+  "funFacts": [
+    "Al Elogio del Horizonte de Chillida, inaugurado en 1990, le cayó al principio un mote: el váter de King Kong. Hoy es el símbolo de Gijón.",
+    "En el Muro de San Lorenzo nadie queda en la playa a secas: queda en la escalera tal. Van numeradas de la cero a la dieciséis, y la más famosa es la cuatro, la Escalerona.",
+    "El Molinón presume de ser el campo más viejo del fútbol profesional español que sigue en uso: la prueba más antigua es una nota de prensa de 1908. En 1969 fue el primer estadio de España con todas sus gradas techadas.",
+    "Gijón presume de haber levantado el primer monumento del mundo a Alexander Fleming, en el parque de Isabel la Católica. Fleming murió en marzo de 1955 y lo inauguró su viuda en septiembre de ese año.",
+    "A principios del siglo diecisiete, los pescadores de Candás llevaron a juicio a los delfines y calderones, a los que culpaban de que las capturas se hundieran. Un notario les leyó la sentencia desde un barco: quedaban expulsados.",
+    "El Ministerio de Educación considera la Universidad Laboral el mayor edificio civil construido en España en el siglo veinte. Se pensó como orfanato para los hijos de mineros muertos."
+  ],
+  "coverImageUrl": "file:///android_asset/catalog/images/asturias-cover.jpg",
+  "practicalGuide": {
+    "lastVerified": "12/2026",
+    "arrival": [
+      {
+        "mode": "Autobús ALSA del aeropuerto a Gijón",
+        "price": "Consulta la tarifa en alsa.es",
+        "durationMin": 40,
+        "note": "El aeropuerto está en Santiago del Monte (Castrillón), y Gijón queda a unos 40 km. Sale junto a Llegadas más o menos cada hora, de 6:00 a 0:00, y para también en Salinas y Piedras Blancas. Consulta los horarios exactos en alsa.es."
+      },
+      {
+        "mode": "Tren desde Madrid Chamartín",
+        "price": "Según antelación",
+        "durationMin": 0,
+        "note": "Los trenes de Renfe llegan a Oviedo en unas 3 h 10 a 3 h 35, según el tren, y siguen hasta Gijón. Consulta en renfe.com el horario hasta Gijón; el precio cambia según la antelación."
+      },
+      {
+        "mode": "Autobús ALSA desde Oviedo",
+        "price": "Consulta la tarifa en alsa.es",
+        "durationMin": 0,
+        "note": "Si llegas por Oviedo, ALSA une Oviedo con Gijón. Mira los horarios antes de ir."
+      },
+      {
+        "mode": "Coche para las rutas fuera del centro",
+        "price": "Según alquiler",
+        "durationMin": 0,
+        "note": "Lo más cómodo para la ruta en coche de la guía, de la Campa Torres a Veranes. Veranes está a unos 12 km por la AS-II, salida 17, con aparcamiento gratuito. Sin coche: a la Campa Torres llega el autobús 21, aunque la parada queda algo lejos."
+      }
+    ],
+    "monuments": [
+      {
+        "name": "Jardín Botánico Atlántico",
+        "price": "General 2,90 €. Reducida 1,80 € para jóvenes de 12 a 26 años y mayores de 65. Grupos de más de 10 personas, 2,20 €. Niños pequeños gratis, siempre con un adulto: confirma la edad en taquilla. Visitas guiadas incluidas en la entrada.",
+        "bookAheadDays": 0,
+        "note": "Reserva unas dos horas y pregunta en taquilla por las visitas guiadas: van incluidas en la entrada y se pueden reservar en el 985 185 130. En invierno cierra a las 18:00 y los lunes, y se entra hasta unos 45 minutos antes del cierre. Puede haber zonas que se visitan solo con guía: pregunta en taquilla.",
+        "bookingUrl": "https://www.gijon.es/es/directorio/jardin-botanico-atlantico-de-gijon"
+      },
+      {
+        "name": "Universidad Laboral, Ciudad de la Cultura",
+        "price": "Plaza y jardines: gratis. Visita guiada: 6 euros; reducida 4,50 euros (niños de 4 a 11 años, mayores de 65, personas con discapacidad, familias numerosas y titulares de carnés con convenio, como Club Cultura Asturias o Pasaporte Cultural, con documento); gratis de 0 a 3 años. Subida sola a la torre: 2,50 euros, sin tarifa reducida; gratis de 0 a 3 años.",
+        "bookAheadDays": 0,
+        "note": "La plaza y los jardines son de acceso libre. Para entrar en el teatro y la iglesia y subir a la torre necesitas la visita guiada (75 minutos, máximo 30 personas; los sábados y domingos a las 17:00 cambia el teatro por las antiguas cocinas y la lavandería): compra la entrada en la web de Turismo Asturias o en la recepción, junto al atrio. En diciembre hay pocos pases y la torre se cierra con mal tiempo. Desde el centro llegan las líneas 1, 2 y 18 de Emtusa, parada Universidad Laboral. El Jardín Botánico está a unos 500 metros.",
+        "bookingUrl": "https://www.laboralciudaddelacultura.com/visitas-guiadas"
+      },
+      {
+        "name": "Acuario de Gijón",
+        "price": "General (15 a 64 años): 21,50 €. Infantil (3 a 14 años): 13 €. Senior (65 años o más): 14 €. Menores de 3 años: gratis. Mira otros descuentos en la web oficial.",
+        "bookAheadDays": 0,
+        "note": "Compra la entrada en la web: el aforo es limitado y la propia web anima a comprar online para ahorrar. Calcula cerca de una hora y cuarenta minutos de visita y recuerda que la taquilla y el acceso cierran una hora antes del cierre. El acuario no tiene aparcamiento propio; hay un aparcamiento público a unos cincuenta metros, el de Poniente. Es accesible en silla de ruedas y tiene ascensor.",
+        "bookingUrl": "https://acuariogijon.es/entradas/"
+      }
+    ],
+    "luggage": [
+      {
+        "name": "Radical Storage",
+        "area": "Comercios de Gijón, cerca de la estación de tren, de la estación de autobuses y de la playa de San Lorenzo",
+        "price": "Consulta el precio en su web o app",
+        "bookingUrl": "https://radicalstorage.com/luggage-storage/gijon"
+      }
+    ],
+    "zones": [
+      {
+        "id": "cuesta-cholo-comer",
+        "kind": "comer",
+        "name": "Cuesta del Cholo (Gijón)",
+        "summary": "Cuesta corta y empedrada junto al puerto deportivo, con bares arriba y gente de pie con botellas de sidra para compartir.",
+        "tags": [
+          "Sidra",
+          "Sol de tarde"
+        ],
+        "bestTime": "Las tardes de sol, cuando da el sol de poniente",
+        "gettingThere": "Al pie de Cimadevilla, junto al puerto deportivo",
+        "latitude": 43.54707,
+        "longitude": -5.66586
+      },
+      {
+        "id": "san-lorenzo-aire-libre",
+        "kind": "aire_libre",
+        "name": "Muro y playa de San Lorenzo (Gijón)",
+        "summary": "Playa urbana de casi kilómetro y medio con un paseo de unos tres kilómetros que los gijoneses recorren todo el año.",
+        "tags": [
+          "Pasear",
+          "Nadar"
+        ],
+        "bestTime": "Con marea baja; en pleamar queda poca arena",
+        "gettingThere": "Desde la iglesia de San Pedro, junto a Cimadevilla",
+        "latitude": 43.54245,
+        "longitude": -5.6594
+      },
+      {
+        "id": "santa-catalina-aire-libre",
+        "kind": "aire_libre",
+        "name": "Cerro de Santa Catalina (Gijón)",
+        "summary": "Parque en lo alto de Cimadevilla con el Elogio del Horizonte de Chillida y vistas a San Lorenzo y al puerto deportivo.",
+        "tags": [
+          "Vistas",
+          "Pasear"
+        ],
+        "bestTime": "",
+        "gettingThere": "Subiendo a pie por el barrio de Cimadevilla",
+        "latitude": 43.54893,
+        "longitude": -5.663
+      }
+    ],
+    "zoneNotes": {
+      "aire_libre": "En las playas de Gijón manda la marea: con la pleamar queda poca arena. Mira la tabla de mareas antes de bajar."
+    },
+    "zonesLastVerified": "12/2026",
+    "nearbySearches": [
+      "Sidrería",
+      "Cachopo",
+      "Fabada",
+      "Café"
+    ],
+    "dayCost": {
+      "items": [
+        {
+          "label": "Menú del día",
+          "price": "14 €",
+          "note": "Media en Asturias en 2026, según Hostelería de España y Edenred."
+        },
+        {
+          "label": "Acuario de Gijón, adulto",
+          "price": "21,50 €",
+          "note": "De 3 a 14 años, 13 €. Mejor comprar online."
+        },
+        {
+          "label": "Laboral, visita guiada",
+          "price": "6 €",
+          "note": "Plaza y jardines, gratis. Reducida 4,50 €."
+        },
+        {
+          "label": "Jardín Botánico Atlántico",
+          "price": "2,90 €",
+          "note": "Reducida 1,80 €. Visitas guiadas incluidas."
+        }
+      ],
+      "days": [
+        {
+          "label": "Un día en Gijón a pie",
+          "price": "14 €",
+          "note": "Menú del día. Termas, Casa de Jovellanos y Museo del Ferrocarril, gratis."
+        },
+        {
+          "label": "Un día en Gijón con acuario",
+          "price": "35,50 €",
+          "note": "Acuario y menú del día. El paseo del Muro es gratis."
+        },
+        {
+          "label": "Laboral y Jardín Botánico",
+          "price": "22,90 €",
+          "note": "Visita guiada a la Laboral, Botánico y menú del día."
+        }
+      ]
+    }
+  },
+  "_coverCommons": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_2021,_Gij%C3%B3n.jpg",
+  "_coverCredit": {
+    "autor": "Fernando",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_2021,_Gij%C3%B3n.jpg"
+  }
+}

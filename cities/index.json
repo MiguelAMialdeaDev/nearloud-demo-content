@@ -3,11 +3,18 @@
     "cityId": "valencia",
     "name": "Valencia",
     "country": "ES",
+    "region": {
+      "id": "comunitat-valenciana",
+      "name": "Comunitat Valenciana",
+      "names": {
+        "en": "Valencian Community"
+      }
+    },
     "centerLatitude": 39.4753,
     "centerLongitude": -0.3757,
     "isPremium": false,
     "totalSizeBytes": 53085546,
-    "revision": 22,
+    "revision": 28,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/valencia-cover.jpg"
@@ -16,11 +23,18 @@
     "cityId": "sevilla",
     "name": "Sevilla",
     "country": "ES",
+    "region": {
+      "id": "andalucia",
+      "name": "Andalucía",
+      "names": {
+        "en": "Andalusia"
+      }
+    },
     "centerLatitude": 37.38583,
     "centerLongitude": -5.99312,
     "isPremium": false,
     "totalSizeBytes": 52801519,
-    "revision": 3,
+    "revision": 10,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/sevilla-cover.jpg"
@@ -29,11 +43,15 @@
     "cityId": "toledo",
     "name": "Toledo",
     "country": "ES",
+    "region": {
+      "id": "castilla-la-mancha",
+      "name": "Castilla-La Mancha"
+    },
     "centerLatitude": 39.8581,
     "centerLongitude": -4.0245,
     "isPremium": false,
     "totalSizeBytes": 51951578,
-    "revision": 3,
+    "revision": 11,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/toledo-cover.jpg"
@@ -45,10 +63,60 @@
     "centerLatitude": 39.4031,
     "centerLongitude": -0.4043,
     "isPremium": false,
-    "totalSizeBytes": 6924200,
-    "revision": 1,
+    "totalSizeBytes": 19731384,
+    "revision": 7,
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/catarroja-cover.jpg"
+  },
+  {
+    "cityId": "roma",
+    "name": "Roma",
+    "country": "IT",
+    "region": {
+      "id": "lazio",
+      "name": "Lacio",
+      "names": {
+        "en": "Lazio"
+      }
+    },
+    "centerLatitude": 41.8986,
+    "centerLongitude": 12.4769,
+    "isPremium": false,
+    "totalSizeBytes": 51561227,
+    "revision": 6,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/roma-cover.jpg"
+  },
+  {
+    "cityId": "asturias",
+    "name": "Gijón y alrededores",
+    "country": "ES",
+    "region": {
+      "id": "asturias",
+      "name": "Asturias"
+    },
+    "centerLatitude": 43.545,
+    "centerLongitude": -5.6625,
+    "isPremium": false,
+    "totalSizeBytes": 42846854,
+    "revision": 9,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/asturias-cover.jpg"
+  },
+  {
+    "cityId": "alcudia",
+    "name": "L'Alcúdia",
+    "country": "ES",
+    "centerLatitude": 39.19517,
+    "centerLongitude": -0.50721,
+    "isPremium": false,
+    "totalSizeBytes": 18175161,
+    "revision": 5,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/alcudia-cover.jpg"
   }
 ]
