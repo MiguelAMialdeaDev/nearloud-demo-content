@@ -1,0 +1,9 @@
+id,titulo,descripcion,dificultad,paradas,duracion_min,distancia_m,gratis
+mad-ruta-sol-gran-via,De Sol a Malasaña,"De la Puerta del Sol a la Plaza del Dos de Mayo pasando por San Ginés, las Descalzas, el Metrópolis y la Gran Vía.",facil,mad-puerta-del-sol mad-san-gines mad-descalzas mad-metropolis mad-telefonica mad-dos-de-mayo,75,3150,si
+mad-ruta-austrias,La Plaza Mayor y los Austrias,"De la Plaza Mayor a la calle Mayor, con el Mercado de San Miguel, el Arco de Cuchilleros y la Plaza de la Villa.",facil,mad-plaza-mayor mad-mercado-san-miguel mad-cuchilleros mad-plaza-villa mad-calle-mayor,40,900,si
+mad-ruta-palacio,"El Palacio, la catedral y las murallas","De la Plaza de Oriente al Campo del Moro, pasando por Ramales, el Palacio Real, la Almudena y la muralla árabe.",media,mad-plaza-oriente mad-plaza-ramales mad-palacio-real mad-almudena mad-muralla-arabe mad-campo-del-moro,50,1350,si
+mad-ruta-debod,De Debod a Sabatini,Del Templo de Debod a los Jardines de Sabatini por la Plaza de España.,facil,mad-debod mad-plaza-espana mad-sabatini,30,900,si
+mad-ruta-latina,"La Latina, el Rastro y Lavapiés","De la Plaza de la Paja a las corralas de Lavapiés, con San Francisco el Grande, la Cava Baja y el Rastro.",media,mad-plaza-paja mad-san-francisco-grande mad-cava-baja mad-rastro mad-lavapies,60,2200,si
+mad-ruta-letras,Barrio de las Letras,"De la Plaza de Santa Ana al Congreso, siguiendo a Valle-Inclán, Lope de Vega y Cervantes.",facil,mad-santa-ana mad-callejon-gato mad-barrio-letras mad-trinitarias mad-congreso,40,1050,si
+mad-ruta-arte,El Paseo del Arte,"De la Fuente de Neptuno al Guernica, pasando por el Museo Thyssen y el Prado.",facil,mad-neptuno mad-thyssen mad-prado mad-reina-sofia,40,1350,si
+mad-ruta-cibeles-retiro,De Cibeles al Retiro,De la Fuente de Cibeles al Estanque Grande del Retiro por la Puerta de Alcalá.,facil,mad-cibeles mad-palacio-cibeles mad-puerta-alcala mad-retiro-estanque,40,1250,si

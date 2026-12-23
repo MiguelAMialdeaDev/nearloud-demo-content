@@ -1,0 +1,424 @@
+{
+  "cityId": "madrid",
+  "name": "Madrid",
+  "country": "ES",
+  "region": {
+    "id": "comunidad-de-madrid",
+    "name": "Comunidad de Madrid",
+    "names": {
+      "en": "Community of Madrid"
+    }
+  },
+  "centerLatitude": 40.4168,
+  "centerLongitude": -3.7038,
+  "isPremium": false,
+  "revision": 1,
+  "summary": "Madrid nació como una fortaleza árabe del siglo nueve y es capital desde el siglo dieciséis: la Plaza Mayor de los Austrias, el Palacio Real, el Paseo del Arte con el Prado, el Thyssen y el Reina Sofía, y el Retiro, que con el Paseo del Prado es Patrimonio Mundial desde 2021. El centro histórico se recorre a pie.",
+  "food": [
+    "Cocido madrileño: garbanzos, verduras y carnes. Se toma en tres vuelcos: primero la sopa, luego los garbanzos con la verdura y al final las carnes. Es plato de invierno.",
+    "Bocadillo de calamares: anillas de calamar rebozadas y fritas dentro de una barra de pan. Su olor es de los que se asocian a la Plaza Mayor.",
+    "Callos a la madrileña: tripa de ternera guisada con pata, morro, chorizo, morcilla y pimentón. Se sirven muy calientes, en cazuela de barro.",
+    "Chocolate con churros, para desayunar o merendar. En el pasadizo de San Ginés se hacen churros desde 1894.",
+    "Rosquillas de San Isidro: las tontas van sin glaseado y las listas, con un baño de azúcar y limón. Se comen en mayo, por las fiestas del patrón."
+  ],
+  "funFacts": [
+    "En la Puerta del Sol está el kilómetro cero: desde 1950 marca el punto del que salen las seis carreteras radiales de España.",
+    "El metro de Madrid se inauguró el 17 de octubre de 1919 con una sola línea, de Sol a Cuatro Caminos: ocho estaciones y unos cuatro kilómetros.",
+    "El nombre de Madrid viene de Mayrit, como llamaron los árabes a la fortaleza que levantó aquí el emir Muhammad primero en el siglo nueve. Habla de agua abundante.",
+    "El libro Guinness tiene a Botín, en la calle de Cuchilleros, por el restaurante más antiguo del mundo. La casa da 1725 como fecha de fundación, aunque los historiadores lo discuten.",
+    "El Palacio Real tiene 3.418 estancias: es el mayor palacio real de Europa occidental.",
+    "Cuando el Real Madrid gana un título, su afición lo celebra en la fuente de Cibeles; la del Atlético, en la de Neptuno."
+  ],
+  "coverImageUrl": "file:///android_asset/catalog/images/madrid-cover.jpg",
+  "_coverCommons": "https://commons.wikimedia.org/wiki/File:Calle_de_Alcal%C3%A1_(Madrid)_24.jpg",
+  "practicalGuide": {
+    "lastVerified": "12/2026",
+    "arrival": [
+      {
+        "mode": "Metro (línea 8)",
+        "price": "4,50 a 5 €",
+        "durationMin": 35,
+        "note": "Línea 8 hasta Nuevos Ministerios y allí cambias hacia el centro. Billete sencillo más 3 € de suplemento de aeropuerto, y 2,50 € de la Tarjeta Multi la primera vez. Con el abono turístico no pagas suplemento."
+      },
+      {
+        "mode": "Bus Exprés Aeropuerto",
+        "price": "5 €",
+        "durationMin": 40,
+        "note": "Funciona las 24 horas. De día llega a Atocha y de noche a Cibeles. Se paga al subir, también con tarjeta. No entra en el abono turístico."
+      },
+      {
+        "mode": "Taxi",
+        "price": "33 €",
+        "durationMin": 0,
+        "note": "Tarifa fija entre el aeropuerto y cualquier punto dentro de la M-30, sin suplementos."
+      }
+    ],
+    "monuments": [
+      {
+        "name": "Palacio Real",
+        "price": "18 €",
+        "bookAheadDays": 1,
+        "note": "Precio hasta el 31 de diciembre de 2026, reducida 9 €; en 2027 está previsto que suba a 21 € (sin confirmar). Gratis de lunes a jueves por la tarde para ciudadanos de la UE e iberoamericanos, con documento. Aforo limitado: compra en la web oficial.",
+        "bookingUrl": "https://tickets.patrimonionacional.es/es/tickets/palacio-real-de-madrid"
+      },
+      {
+        "name": "Museo del Prado",
+        "price": "15 €",
+        "bookAheadDays": 0,
+        "note": "Reducida 7,50 €, gratis menores de 18 años. Entrada gratuita de lunes a sábado de 18:00 a 20:00 y domingos y festivos de 17:00 a 19:00. Lunes a sábado de 10:00 a 20:00, domingos y festivos de 10:00 a 19:00.",
+        "bookingUrl": "https://www.museodelprado.es/visita-museo"
+      },
+      {
+        "name": "Museo Reina Sofía",
+        "price": "12 €",
+        "bookAheadDays": 0,
+        "note": "Aquí está el Guernica. Gratis menores de 18 y mayores de 65. Gratis para todos con reserva online las dos últimas horas de cada día abierto. Martes cerrado.",
+        "bookingUrl": "https://entradas.museoreinasofia.es/es"
+      },
+      {
+        "name": "Museo Thyssen-Bornemisza",
+        "price": "14 €",
+        "bookAheadDays": 0,
+        "note": "Reducida 10 €, gratis menores de 18 años. La colección es gratis los lunes de 12:00 a 16:00.",
+        "bookingUrl": "https://www.museothyssen.org/visita/tarifas"
+      },
+      {
+        "name": "Monasterio de las Descalzas Reales",
+        "price": "9 €",
+        "bookAheadDays": 1,
+        "note": "Visita siempre guiada, incluida en el precio, y aforo limitado: compra antes en la web de Patrimonio Nacional. Gratis miércoles y jueves de 16:00 a 18:30 para ciudadanos de la UE e iberoamericanos. Lunes cerrado.",
+        "bookingUrl": "https://tickets.patrimonionacional.es/es/tickets/monasterio-descalzas"
+      },
+      {
+        "name": "Catedral de la Almudena (museo y cúpula)",
+        "price": "8 €",
+        "bookAheadDays": 0,
+        "note": "Reducida 5 €. A la catedral se entra libre con un donativo de 1 €. Museo y cúpula de lunes a sábado de 10:00 a 14:30.",
+        "bookingUrl": "https://catedraldelaalmudena.es/museoycupula/"
+      },
+      {
+        "name": "San Francisco el Grande",
+        "price": "6 €",
+        "bookAheadDays": 0,
+        "note": "Reducida 3,50 €, gratis los jueves. Visita de martes a sábado.",
+        "bookingUrl": "https://www.exteriores.gob.es/es/Ministerio/Museo-Basilica-San-Francisco-el-Grande/Paginas/Entrada-y-horarios.aspx"
+      },
+      {
+        "name": "Mirador del Palacio de Cibeles",
+        "price": "4 €",
+        "bookAheadDays": 0,
+        "note": "Reducida 2 €. El edificio y las exposiciones son gratis. Martes a domingo, con pases cada 30 minutos aproximadamente.",
+        "bookingUrl": "https://www.centrocentro.org/centrocentro/espacios/mirador-madrid"
+      }
+    ],
+    "luggage": [
+      {
+        "name": "Radical Storage",
+        "area": "Comercios junto a Sol, Plaza Mayor, Gran Vía, Atocha y Chamartín",
+        "price": "Desde unos 3,40 € por maleta y día, más 1,99 € de garantía",
+        "bookingUrl": "https://radicalstorage.com/es/consigna-equipaje/madrid"
+      },
+      {
+        "name": "Bounce",
+        "area": "Comercios del centro y junto a Atocha y Chamartín",
+        "price": "Desde unos 2,70 € por maleta y día",
+        "bookingUrl": "https://es.bounce.com/luggage-storage/madrid"
+      }
+    ],
+    "zones": [
+      {
+        "id": "latina-cava-baja-comer",
+        "kind": "comer",
+        "name": "La Latina y la Cava Baja",
+        "summary": "Calle de tabernas, mesones y bares de tapas sobre el antiguo foso de la muralla. El domingo se llena con la gente que sale del Rastro.",
+        "tags": [
+          "Tapas",
+          "Vermut",
+          "Tabernas"
+        ],
+        "bestTime": "Domingo a mediodía, después del Rastro",
+        "gettingThere": "Metro La Latina (L5)",
+        "latitude": 40.41236,
+        "longitude": -3.70925
+      },
+      {
+        "id": "plaza-mayor-comer",
+        "kind": "comer",
+        "name": "Plaza Mayor y Mercado de San Miguel",
+        "summary": "Bocadillo de calamares en los bares de alrededor de la Plaza Mayor y, al lado, el Mercado de San Miguel, de hierro y hoy gastronómico.",
+        "tags": [
+          "Bocadillo de calamares",
+          "Mercado",
+          "Tapas"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Sol (L1, L2, L3) y unos minutos a pie",
+        "latitude": 40.41539,
+        "longitude": -3.707
+      },
+      {
+        "id": "letras-comer",
+        "kind": "comer",
+        "name": "Barrio de las Letras y Santa Ana",
+        "summary": "Tabernas centenarias y bares de tapas entre la plaza de Santa Ana y la calle de las Huertas.",
+        "tags": [
+          "Tapas",
+          "Tabernas",
+          "Cañas"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Sol (L1, L2, L3) o Antón Martín (L1)",
+        "latitude": 40.4148,
+        "longitude": -3.70079
+      },
+      {
+        "id": "lavapies-comer",
+        "kind": "comer",
+        "name": "Lavapiés",
+        "summary": "Barrio multicultural: en pocas calles hay cocina india, bangladesí, marroquí y senegalesa, a precios contenidos.",
+        "tags": [
+          "Cocina india",
+          "Cocina marroquí",
+          "Barato"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Lavapiés (L3)",
+        "latitude": 40.408,
+        "longitude": -3.70275
+      },
+      {
+        "id": "preciados-compras",
+        "kind": "compras",
+        "name": "Sol, Preciados y Callao",
+        "summary": "Calle peatonal entre Sol y Callao con grandes almacenes y tiendas de moda de las cadenas más conocidas.",
+        "tags": [
+          "Moda",
+          "Grandes almacenes"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Sol (L1, L2, L3) o Callao (L3, L5)",
+        "latitude": 40.4199,
+        "longitude": -3.70748
+      },
+      {
+        "id": "salamanca-compras",
+        "kind": "compras",
+        "name": "Barrio de Salamanca",
+        "summary": "La Milla de Oro: grandes firmas de moda y joyerías en Serrano, Ortega y Gasset y las calles de alrededor.",
+        "tags": [
+          "Lujo",
+          "Moda",
+          "Joyería"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Serrano (L4)",
+        "latitude": 40.42535,
+        "longitude": -3.6869
+      },
+      {
+        "id": "rastro-compras",
+        "kind": "compras",
+        "name": "El Rastro",
+        "summary": "Mercadillo de cosas usadas documentado desde 1740: ropa, antigüedades, libros, discos y cuadros por la Ribera de Curtidores.",
+        "tags": [
+          "Antigüedades",
+          "Segunda mano",
+          "Libros"
+        ],
+        "bestTime": "Domingos y festivos por la mañana",
+        "gettingThere": "Metro La Latina (L5) o Tirso de Molina (L1)",
+        "latitude": 40.4104,
+        "longitude": -3.70729
+      },
+      {
+        "id": "malasana-compras",
+        "kind": "compras",
+        "name": "Malasaña",
+        "summary": "Ropa vintage, discos y tiendas independientes en Velarde, Espíritu Santo y la Palma. En Fuencarral, moda urbana.",
+        "tags": [
+          "Vintage",
+          "Discos",
+          "Moda"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Tribunal (L1, L10)",
+        "latitude": 40.42678,
+        "longitude": -3.70267
+      },
+      {
+        "id": "malasana-noche",
+        "kind": "noche",
+        "name": "Malasaña",
+        "summary": "Bares alrededor de la plaza del Dos de Mayo, foco de la Movida en los ochenta. Ambiente joven y alternativo.",
+        "tags": [
+          "Bares",
+          "Copas",
+          "Alternativo"
+        ],
+        "bestTime": "Por la noche, sobre todo el fin de semana",
+        "gettingThere": "Metro Tribunal (L1, L10) o Noviciado (L2)",
+        "latitude": 40.42697,
+        "longitude": -3.70409
+      },
+      {
+        "id": "chueca-noche",
+        "kind": "noche",
+        "name": "Chueca",
+        "summary": "El barrio LGTBI de Madrid: bares de copas y pubs que cierran tarde. En verano es el centro de las fiestas del Orgullo.",
+        "tags": [
+          "Copas",
+          "Pubs",
+          "LGTBI"
+        ],
+        "bestTime": "Por la noche; en verano, el Orgullo",
+        "gettingThere": "Metro Chueca (L5)",
+        "latitude": 40.42271,
+        "longitude": -3.69761
+      },
+      {
+        "id": "huertas-noche",
+        "kind": "noche",
+        "name": "Huertas y Santa Ana",
+        "summary": "Calles peatonales con muchos bares entre la calle del Príncipe y la de las Huertas. En Echegaray hay locales de flamenco.",
+        "tags": [
+          "Bares",
+          "Copas",
+          "Flamenco"
+        ],
+        "bestTime": "Por la noche",
+        "gettingThere": "Metro Sol (L1, L2, L3) o Antón Martín (L1)",
+        "latitude": 40.41399,
+        "longitude": -3.70076
+      },
+      {
+        "id": "retiro-aire-libre",
+        "kind": "aire_libre",
+        "name": "Parque del Retiro",
+        "summary": "Antiguo jardín real, hoy Patrimonio Mundial. Barcas de remo en el Estanque Grande y una rosaleda que florece en mayo y junio.",
+        "tags": [
+          "Barcas",
+          "Pasear",
+          "Flores"
+        ],
+        "bestTime": "Rosaleda: mayo y junio",
+        "gettingThere": "Metro Retiro (L2)",
+        "latitude": 40.41733,
+        "longitude": -3.68325
+      },
+      {
+        "id": "madrid-rio-aire-libre",
+        "kind": "aire_libre",
+        "name": "Madrid Río",
+        "summary": "Parque lineal a orillas del Manzanares, junto al puente de Segovia, con unos 30 km de carril bici.",
+        "tags": [
+          "Bici",
+          "Pasear"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Príncipe Pío (L6, L10, R)",
+        "latitude": 40.41397,
+        "longitude": -3.72286
+      },
+      {
+        "id": "debod-aire-libre",
+        "kind": "aire_libre",
+        "name": "Templo de Debod y Parque del Oeste",
+        "summary": "Templo egipcio alineado de este a oeste: al atardecer el sol se pone tras sus puertas. El estanque que lo rodea recuerda al Nilo.",
+        "tags": [
+          "Atardecer",
+          "Vistas",
+          "Fotos"
+        ],
+        "bestTime": "Al atardecer",
+        "gettingThere": "Metro Plaza de España (L2, L3, L10) o Ventura Rodríguez (L3)",
+        "latitude": 40.42407,
+        "longitude": -3.71761
+      },
+      {
+        "id": "casa-de-campo-aire-libre",
+        "kind": "aire_libre",
+        "name": "Casa de Campo y su lago",
+        "summary": "El mayor parque urbano de España, muy cerca del centro. En el lago se alquilan barcas de remo.",
+        "tags": [
+          "Barcas",
+          "Pasear"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Lago (L10)",
+        "latitude": 40.4188,
+        "longitude": -3.73269
+      }
+    ],
+    "zoneNotes": {
+      "aire_libre": "Madrid Río tiene unos 30 km de carril bici y estaciones de BiciMAD, la bici pública de Madrid."
+    },
+    "zonesLastVerified": "12/2026",
+    "nearbySearches": [
+      "Bocadillo de calamares",
+      "Cocido madrileño",
+      "Churros",
+      "Tapas"
+    ],
+    "dayCost": {
+      "items": [
+        {
+          "label": "Metro, billete sencillo zona A",
+          "price": "1,50 a 2 €",
+          "note": "Más la Tarjeta Multi, 2,50 €, solo la primera vez."
+        },
+        {
+          "label": "Autobús EMT, billete sencillo",
+          "price": "1,50 €",
+          "note": "Se paga al subir."
+        },
+        {
+          "label": "Metro y EMT, 10 viajes",
+          "price": "7,30 €",
+          "note": "Vale para el metro en zona A y para los autobuses EMT."
+        },
+        {
+          "label": "Abono turístico 1 día, zona A",
+          "price": "10,30 €",
+          "note": "Metro y EMT sin límite, sin suplemento de aeropuerto. No vale en el Exprés."
+        },
+        {
+          "label": "Bus Exprés Aeropuerto",
+          "price": "5 €",
+          "note": "Se paga al subir. No entra en el abono turístico."
+        },
+        {
+          "label": "Taxi aeropuerto, dentro de la M-30",
+          "price": "33 €",
+          "note": "Tarifa fija, sin suplementos."
+        },
+        {
+          "label": "Menú del día",
+          "price": "14,50 a 15 €",
+          "note": "Media de la Comunidad de Madrid según Hostelería de España."
+        },
+        {
+          "label": "Bocadillo de calamares",
+          "price": "3,50 a 5 €",
+          "note": "En los bares de alrededor de la Plaza Mayor."
+        }
+      ],
+      "days": [
+        {
+          "label": "Un día ajustado",
+          "price": "21 a 24 €",
+          "note": "Dos viajes en metro, menú del día y bocadillo de calamares."
+        },
+        {
+          "label": "Un día con abono turístico",
+          "price": "28,30 a 30,30 €",
+          "note": "Abono turístico de un día, menú del día y bocadillo de calamares."
+        }
+      ]
+    }
+  },
+  "_coverCredit": {
+    "autor": "Riverac",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Calle_de_Alcal%C3%A1_(Madrid)_24.jpg"
+  }
+}
