@@ -1,0 +1,461 @@
+{
+  "cityId": "londres",
+  "name": "Londres",
+  "country": "GB",
+  "region": {
+    "id": "gran-londres",
+    "name": "Gran Londres",
+    "names": {
+      "en": "Greater London"
+    }
+  },
+  "centerLatitude": 51.5074,
+  "centerLongitude": -0.1278,
+  "isPremium": false,
+  "revision": 1,
+  "summary": "Londres nació como la Londinium romana y creció con dos corazones: la City de los mercaderes, que Christopher Wren rehízo tras el Gran Incendio de 1666, y Westminster, con la abadía de las coronaciones, el Parlamento y el Big Ben. Tiene la Torre de Londres, el British Museum, la National Gallery, los parques reales y el Támesis con sus puentes. Cada barrio se recorre a pie.",
+  "food": [
+    "Borough Market: mercado de comida junto al puente de Londres, bajo los arcos del tren. Presume de unos mil años de historia y, desde 1998, vende al público productos de sus productores.",
+    "Chinatown, en Gerrard Street: restaurantes chinos que nacieron en la posguerra, cuando muchas familias pasaron de las lavanderías a la cocina. En los años sesenta llegaron cada vez más trabajadores de Hong Kong.",
+    "Brick Lane: el corazón de la comunidad bangladesí de Londres, llegada sobre todo de la región de Sylhet, con sus restaurantes.",
+    "Neal's Yard, junto a Seven Dials: allí abrió en 1976 una tienda de comida integral, barata y a granel, y detrás llegaron una quesería y un café que hoy se conocen en medio mundo.",
+    "El café de la cripta de St Martin-in-the-Fields: se come sobre antiguas lápidas, bajo bóvedas de ladrillo del siglo dieciocho, y lo que deja ayuda a sostener la obra de la iglesia."
+  ],
+  "funFacts": [
+    "Big Ben no es la torre, sino la campana, y está rajada: la grieta de 1859 nunca se reparó. La torre se llama Elizabeth Tower desde 2012.",
+    "El Monument mide doscientos dos pies, unos sesenta y un metros: exactamente la distancia hasta la panadería de Pudding Lane donde empezó el Gran Incendio de 1666.",
+    "En 1868, en Parliament Square, se instaló el primer semáforo del mundo. Funcionaba con gas y lo manejaba un policía.",
+    "La puerta del número diez de Downing Street no tiene cerradura por fuera: solo se abre desde dentro.",
+    "En 1952, un autobús de dos pisos saltó el hueco del Tower Bridge mientras el puente se abría. Nadie murió, y a su conductor le dieron diez libras y un día libre.",
+    "En 2013, el sol que reflejaba la fachada curva del rascacielos Walkie-Talkie derritió partes de un coche aparcado en la calle, y un periodista frió un huevo en la acera."
+  ],
+  "coverImageUrl": "file:///android_asset/catalog/images/londres-cover.jpg",
+  "_coverCommons": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
+  "practicalGuide": {
+    "lastVerified": "12/2026",
+    "arrival": [],
+    "monuments": [
+      {
+        "name": "Abadía de Westminster",
+        "price": "32 £",
+        "bookAheadDays": 1,
+        "note": "Reducida 29 £, de 6 a 17 años 14 £, gratis menores de 6. Guía multimedia incluida. Domingos solo culto.",
+        "bookingUrl": "https://www.westminster-abbey.org/visit-us/opening-times-and-prices/"
+      },
+      {
+        "name": "Apsley House",
+        "price": "13 a 18 £",
+        "bookAheadDays": 1,
+        "note": "Tarifas de English Heritage según temporada y día. En la web sale algo más barata. En invierno solo abre fines de semana. Precio sin confirmar, compruébalo en la web.",
+        "bookingUrl": "https://www.english-heritage.org.uk/visit/places/apsley-house/prices-and-opening-times/"
+      },
+      {
+        "name": "Banqueting House",
+        "price": "10 £",
+        "bookAheadDays": 1,
+        "note": "Reducida 8 £, de 16 y 17 años 5 £, gratis de 5 a 15 con un adulto. El interior solo abre en temporadas y días concretos. Precio sin confirmar, compruébalo en la web.",
+        "bookingUrl": "https://www.hrp.org.uk/banqueting-house/visit/tickets-and-prices/"
+      },
+      {
+        "name": "Sinagoga de Bevis Marks",
+        "price": "14,50 £",
+        "bookAheadDays": 1,
+        "note": "Hay que reservar por internet. La entrada vale un año con cada visita reservada.",
+        "bookingUrl": "https://bevismarksheritage.org.uk/plan-your-visit/visit-us/"
+      },
+      {
+        "name": "Big Ben (subida a la torre)",
+        "price": "55 £",
+        "bookAheadDays": 30,
+        "note": "De 11 a 17 años 35 £. Son 334 escalones. Las entradas salen con tres meses de antelación. Ver la torre desde la calle es gratis.",
+        "bookingUrl": "https://www.parliament.uk/visiting/visiting-and-tours/big-ben-tour/"
+      },
+      {
+        "name": "Palacio de Buckingham (Salones de Estado)",
+        "price": "35 £",
+        "bookAheadDays": 1,
+        "note": "Verano de 2027, comprando con antelación. De 18 a 24 años 23 £, de 5 a 17 años 17,50 £. Exterior y cambio de guardia, gratis.",
+        "bookingUrl": "https://www.rct.uk/visit/buckingham-palace"
+      },
+      {
+        "name": "Churchill War Rooms",
+        "price": "34 £",
+        "bookAheadDays": 2,
+        "note": "De 5 a 15 años 17 £, reducida 30,60 £. Audioguía incluida. Las horas se agotan.",
+        "bookingUrl": "https://www.iwm.org.uk/visits/churchill-war-rooms/booking"
+      },
+      {
+        "name": "Shakespeare's Globe (visita guiada)",
+        "price": "31 £",
+        "bookAheadDays": 1,
+        "note": "Menores de 16 años 14 £. El precio cambia según el día. El exterior se ve gratis. Precio sin confirmar, compruébalo en la web.",
+        "bookingUrl": "https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/"
+      },
+      {
+        "name": "Painted Hall (Old Royal Naval College)",
+        "price": "19 £",
+        "bookAheadDays": 0,
+        "note": "Reducida 9,50 £. Jardines y capilla gratis.",
+        "bookingUrl": "https://ornc.org/plan-a-visit/"
+      },
+      {
+        "name": "Cutty Sark",
+        "price": "22 £",
+        "bookAheadDays": 1,
+        "note": "Estudiantes 16,50 £, de 4 a 15 años 11 £. Última entrada a las 16:15.",
+        "bookingUrl": "https://www.rmg.co.uk/cutty-sark"
+      },
+      {
+        "name": "Museo de la Caballería de la Casa Real",
+        "price": "11 £",
+        "bookAheadDays": 0,
+        "note": "De 5 a 15 años y estudiantes 8 £. Ver los centinelas y el relevo es gratis.",
+        "bookingUrl": "https://householdcavalrymuseum.co.uk/tickets/"
+      },
+      {
+        "name": "El Monument",
+        "price": "7 £",
+        "bookAheadDays": 0,
+        "note": "De 5 a 15 años 3,50 £. Se compra en la taquilla. Son 311 escalones sin ascensor.",
+        "bookingUrl": "https://www.themonument.org.uk/plan/buy-tickets"
+      },
+      {
+        "name": "Palacio de Westminster",
+        "price": "31 a 40 £",
+        "bookAheadDays": 7,
+        "note": "40 £ la visita guiada y 31 £ con audioguía. Sobre todo los sábados y en vacaciones parlamentarias, y se agotan.",
+        "bookingUrl": "https://www.parliament.uk/visiting/"
+      },
+      {
+        "name": "Galería Courtauld (Somerset House)",
+        "price": "14 a 16 £",
+        "bookAheadDays": 0,
+        "note": "Gratis menores de 18 y estudiantes. Patio y terraza gratis. La galería no acepta efectivo. Precio sin confirmar, compruébalo en la web.",
+        "bookingUrl": "https://courtauld.ac.uk/gallery/plan-your-visit/"
+      },
+      {
+        "name": "London Eye",
+        "price": "Desde 29 £",
+        "bookAheadDays": 1,
+        "note": "Precio online de adulto; en taquilla desde 39 £.",
+        "bookingUrl": "https://www.londoneye.com/tickets-and-prices/"
+      },
+      {
+        "name": "Palacio de St James (visita guiada)",
+        "price": "85 £",
+        "bookAheadDays": 30,
+        "note": "Precio de 2025 y sin fechas publicadas para 2027. El exterior es gratis. Precio sin confirmar, compruébalo en la web.",
+        "bookingUrl": "https://www.rct.uk/visit/st-jamess-palace"
+      },
+      {
+        "name": "Catedral de St Paul",
+        "price": "27 £",
+        "bookAheadDays": 1,
+        "note": "28 £ desde el 4 de enero de 2027. Incluye cripta y galerías de la cúpula. Los cultos son gratis. Precio sin confirmar, compruébalo en la web.",
+        "bookingUrl": "https://www.stpauls.co.uk/visit"
+      },
+      {
+        "name": "Temple Church",
+        "price": "5 £",
+        "bookAheadDays": 0,
+        "note": "Reducida 3 £. Abre sobre todo de lunes a viernes. Cerrada a visitas del 24 de diciembre de 2026 al 3 de enero de 2027.",
+        "bookingUrl": "https://www.templechurch.com/contact-and-find-us/opening-times-and-charges"
+      },
+      {
+        "name": "Torre de Londres",
+        "price": "38 £",
+        "bookAheadDays": 1,
+        "note": "De 5 a 17 años 19 £, mayores de 65 y estudiantes 30,30 £. Cierra del 24 al 26 de diciembre. Precio sin confirmar, compruébalo en la web.",
+        "bookingUrl": "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/"
+      },
+      {
+        "name": "Tower Bridge (exposición)",
+        "price": "18 £",
+        "bookAheadDays": 1,
+        "note": "Reducida 13,50 £, de 5 a 15 años 9 £. En línea, un 10 % menos. Cruzar el puente es gratis.",
+        "bookingUrl": "https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge"
+      },
+      {
+        "name": "Golden Hinde",
+        "price": "6 £",
+        "bookAheadDays": 0,
+        "note": "Familia de 4, 20 £. Audioguía en español. Las ruinas de Winchester Palace son gratis.",
+        "bookingUrl": "https://www.goldenhinde.co.uk/visit"
+      },
+      {
+        "name": "Clink Prison Museum",
+        "price": "10 £",
+        "bookAheadDays": 0,
+        "note": "Menores de 16 años y reducida 8 £.",
+        "bookingUrl": "https://www.clink.co.uk/"
+      }
+    ],
+    "luggage": [
+      {
+        "name": "Consigna de la estación de Charing Cross",
+        "area": "Junto a Trafalgar Square y Whitehall, la más cercana a Churchill War Rooms",
+        "price": "Consultar en la estación",
+        "bookingUrl": ""
+      },
+      {
+        "name": "Consigna de la estación de Liverpool Street",
+        "area": "Borde este de la City, la más cercana a la sinagoga de Bevis Marks y a Spitalfields",
+        "price": "Consultar en la estación",
+        "bookingUrl": ""
+      }
+    ],
+    "zones": [
+      {
+        "id": "borough-market-comer",
+        "kind": "comer",
+        "name": "Borough Market",
+        "summary": "Mercado de comida bajo los arcos del tren, junto al puente de Londres. Desde 1998 vende al público, y su campana suena cada mañana al abrir.",
+        "tags": [
+          "Mercado",
+          "Productores"
+        ],
+        "bestTime": "Entre semana a primera hora; el sábado por la tarde se llena",
+        "gettingThere": "",
+        "latitude": 51.50562,
+        "longitude": -0.09141
+      },
+      {
+        "id": "chinatown-comer",
+        "kind": "comer",
+        "name": "Chinatown",
+        "summary": "Restaurantes chinos en Gerrard Street y sus calles, con puertas de estilo chino y rótulos en inglés y en chino.",
+        "tags": [
+          "Cocina china",
+          "Restaurantes"
+        ],
+        "bestTime": "Por la mañana, calma; la gran fiesta es el Año Nuevo chino",
+        "gettingThere": "",
+        "latitude": 51.51172,
+        "longitude": -0.13125
+      },
+      {
+        "id": "brick-lane-comer",
+        "kind": "comer",
+        "name": "Brick Lane",
+        "summary": "Calle del East End y corazón de la comunidad bangladesí, con sus restaurantes. Las farolas llevan los colores de la bandera de Bangladés.",
+        "tags": [
+          "Restaurantes",
+          "East End"
+        ],
+        "bestTime": "",
+        "gettingThere": "",
+        "latitude": 51.51924,
+        "longitude": -0.07205
+      },
+      {
+        "id": "neals-yard-comer",
+        "kind": "comer",
+        "name": "Neal's Yard y Seven Dials",
+        "summary": "Patio de antiguos almacenes donde nacieron una tienda de comida integral, una quesería y un café, junto a la glorieta de Seven Dials.",
+        "tags": [
+          "Café",
+          "Queso",
+          "Comida integral"
+        ],
+        "bestTime": "Temprano; a mediodía y en fin de semana se llena",
+        "gettingThere": "",
+        "latitude": 51.51377,
+        "longitude": -0.127
+      },
+      {
+        "id": "leadenhall-comer",
+        "kind": "comer",
+        "name": "Leadenhall Market",
+        "summary": "Galería victoriana de hierro y cristal en la City, antiguo mercado de aves, con tiendas, bares y restaurantes.",
+        "tags": [
+          "Bares",
+          "Restaurantes",
+          "City"
+        ],
+        "bestTime": "Entre semana; a mediodía la llenan los oficinistas",
+        "gettingThere": "Metro Monument o Bank",
+        "latitude": 51.5128,
+        "longitude": -0.08349
+      },
+      {
+        "id": "portobello-compras",
+        "kind": "compras",
+        "name": "Portobello Road",
+        "summary": "Mercado de antigüedades en el extremo sur de la calle, con galerías cubiertas llenas de puestos, entre casas de colores.",
+        "tags": [
+          "Antigüedades",
+          "Mercadillo"
+        ],
+        "bestTime": "El sábado, con todo el mercado; el viernes, más tranquilo",
+        "gettingThere": "Metro Notting Hill Gate y unos cinco minutos a pie",
+        "latitude": 51.51288,
+        "longitude": -0.20228
+      },
+      {
+        "id": "camden-compras",
+        "kind": "compras",
+        "name": "Camden Market",
+        "summary": "Mercados junto a las esclusas del Regent's Canal y en los antiguos establos de los caballos del tren, hoy el Stables Market.",
+        "tags": [
+          "Mercadillo",
+          "Vintage",
+          "Música"
+        ],
+        "bestTime": "Entre semana por la mañana; el fin de semana hay más gente",
+        "gettingThere": "",
+        "latitude": 51.54105,
+        "longitude": -0.14613
+      },
+      {
+        "id": "spitalfields-compras",
+        "kind": "compras",
+        "name": "Old Spitalfields Market",
+        "summary": "Mercado bajo naves de ladrillo de 1893, junto a Christ Church. El jueves hay puestos de antigüedades y vintage.",
+        "tags": [
+          "Mercado",
+          "Antigüedades",
+          "Vintage"
+        ],
+        "bestTime": "Jueves, antigüedades y vintage",
+        "gettingThere": "",
+        "latitude": 51.5191,
+        "longitude": -0.07462
+      },
+      {
+        "id": "covent-garden-compras",
+        "kind": "compras",
+        "name": "Covent Garden",
+        "summary": "El edificio del mercado de 1830, en una plaza peatonal con artistas callejeros delante del pórtico de St Paul.",
+        "tags": [
+          "Mercado",
+          "Artistas callejeros"
+        ],
+        "bestTime": "",
+        "gettingThere": "",
+        "latitude": 51.51175,
+        "longitude": -0.12327
+      },
+      {
+        "id": "leicester-square-noche",
+        "kind": "noche",
+        "name": "Leicester Square",
+        "summary": "La plaza de los grandes cines y los estrenos, a un paso de Chinatown y de Piccadilly Circus.",
+        "tags": [
+          "Cine",
+          "Estrenos"
+        ],
+        "bestTime": "Por la tarde y la noche; en los estrenos se llena",
+        "gettingThere": "",
+        "latitude": 51.5104,
+        "longitude": -0.12955
+      },
+      {
+        "id": "piccadilly-noche",
+        "kind": "noche",
+        "name": "Piccadilly Circus",
+        "summary": "Al anochecer se enciende la gran pantalla curva de anuncios sobre la fuente del arquero alado.",
+        "tags": [
+          "Luces",
+          "Fotos"
+        ],
+        "bestTime": "Al anochecer",
+        "gettingThere": "Metro Piccadilly Circus (Bakerloo y Piccadilly)",
+        "latitude": 51.50984,
+        "longitude": -0.13446
+      },
+      {
+        "id": "hyde-park-aire-libre",
+        "kind": "aire_libre",
+        "name": "Hyde Park y la Serpentine",
+        "summary": "Gran parque real con el lago de la Serpentine: barcas, pájaros y una zona de baño, el Lido.",
+        "tags": [
+          "Barcas",
+          "Pasear",
+          "Nadar"
+        ],
+        "bestTime": "A primera hora, para ver a los nadadores del club",
+        "gettingThere": "",
+        "latitude": 51.50454,
+        "longitude": -0.16716
+      },
+      {
+        "id": "st-james-park-aire-libre",
+        "kind": "aire_libre",
+        "name": "St James's Park",
+        "summary": "Parque junto a Buckingham con un lago de pelícanos. Desde el puente azul ves el palacio a un lado y Horse Guards al otro.",
+        "tags": [
+          "Pelícanos",
+          "Pasear",
+          "Fotos"
+        ],
+        "bestTime": "Hacia las 14:30, cuando dan de comer a los pelícanos",
+        "gettingThere": "",
+        "latitude": 51.50231,
+        "longitude": -0.13521
+      },
+      {
+        "id": "kensington-gardens-aire-libre",
+        "kind": "aire_libre",
+        "name": "Kensington Gardens",
+        "summary": "Jardines junto a Hyde Park, con la estatua de Peter Pan a orillas del Long Water y el palacio de Kensington al fondo.",
+        "tags": [
+          "Pasear",
+          "Niños"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Lancaster Gate o Queensway",
+        "latitude": 51.50863,
+        "longitude": -0.17583
+      },
+      {
+        "id": "south-bank-aire-libre",
+        "kind": "aire_libre",
+        "name": "South Bank",
+        "summary": "Paseo por la orilla sur del Támesis, del London Eye a la Tate Modern y el Globe, con vistas a Westminster y a St Paul.",
+        "tags": [
+          "Pasear",
+          "Vistas",
+          "Río"
+        ],
+        "bestTime": "",
+        "gettingThere": "",
+        "latitude": 51.5042,
+        "longitude": -0.11911
+      },
+      {
+        "id": "greenwich-park-aire-libre",
+        "kind": "aire_libre",
+        "name": "Greenwich Park",
+        "summary": "Colina con vistas al río, a la Queen's House y a Canary Wharf, junto al Real Observatorio del meridiano cero.",
+        "tags": [
+          "Vistas",
+          "Atardecer",
+          "Pasear"
+        ],
+        "bestTime": "Al atardecer; el parque cierra al anochecer",
+        "gettingThere": "DLR hasta Cutty Sark y una cuesta empinada",
+        "latitude": 51.47795,
+        "longitude": -0.00085
+      }
+    ],
+    "zoneNotes": {
+      "aire_libre": "En la Serpentine solo se nada en el Lido, la zona marcada con boyas; el baño público abre en verano y conviene reservar."
+    },
+    "zonesLastVerified": "12/2026",
+    "nearbySearches": [
+      "Pub",
+      "Mercado de comida",
+      "Restaurante chino",
+      "Café"
+    ],
+    "dayCost": {
+      "items": [],
+      "days": []
+    }
+  },
+  "_coverCredit": {
+    "autor": "Diliff",
+    "licencia": "CC BY-SA 2.5",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg"
+  }
+}

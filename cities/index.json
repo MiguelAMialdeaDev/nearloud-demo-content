@@ -118,5 +118,44 @@
     "audios": [],
     "routes": [],
     "coverImageUrl": "file:///android_asset/catalog/images/alcudia-cover.jpg"
+  },
+  {
+    "cityId": "madrid",
+    "name": "Madrid",
+    "country": "ES",
+    "centerLatitude": 40.4168,
+    "centerLongitude": -3.7038,
+    "isPremium": false,
+    "totalSizeBytes": 65087004,
+    "revision": 4,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/madrid-cover.jpg"
+  },
+  {
+    "cityId": "paris",
+    "name": "París",
+    "country": "FR",
+    "centerLatitude": 48.8546,
+    "centerLongitude": 2.3477,
+    "isPremium": false,
+    "totalSizeBytes": 116422239,
+    "revision": 3,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/paris-cover.jpg"
+  },
+  {
+    "cityId": "londres",
+    "name": "Londres",
+    "country": "GB",
+    "centerLatitude": 51.5074,
+    "centerLongitude": -0.1278,
+    "isPremium": false,
+    "totalSizeBytes": 111372522,
+    "revision": 3,
+    "audios": [],
+    "routes": [],
+    "coverImageUrl": "file:///android_asset/catalog/images/londres-cover.jpg"
   }
 ]
