@@ -1,0 +1,461 @@
+{
+  "cityId": "paris",
+  "name": "París",
+  "country": "FR",
+  "region": {
+    "id": "ile-de-france",
+    "name": "Isla de Francia",
+    "names": {
+      "en": "Île-de-France"
+    }
+  },
+  "centerLatitude": 48.8546,
+  "centerLongitude": 2.3477,
+  "isPremium": false,
+  "revision": 1,
+  "summary": "París nació en una isla del Sena, la Lutecia de los romanos: Notre-Dame y la Sainte-Chapelle en la isla de la Cité, el Louvre, que empezó siendo una fortaleza del siglo doce, la Bastilla y la Concordia de la Revolución, el Arco de Triunfo y los Inválidos de Napoleón y la Torre Eiffel de 1889. Las orillas del Sena son Patrimonio Mundial desde 1991. El centro histórico se recorre a pie, barrio a barrio.",
+  "food": [
+    "Babá al ron. Cuenta la leyenda que nació cuando Nicolas Stohrer, pastelero del rey Estanislao de Polonia, empapó en vino un kugelhopf que al rey le parecía seco; más tarde el vino se cambió por ron. Stohrer abrió en 1730, en la rue Montorgueil, la que se tiene por la pastelería más antigua de París.",
+    "Ostras: desde el siglo diecisiete, el pescado y las ostras de los puertos del norte entraban en París por la rue Montorgueil camino de Les Halles. En esa calle abrió en 1804 el Rocher de Cancale, especializado en ostras, al que iba Balzac.",
+    "Falafel en la rue des Rosiers, el viejo barrio judío del Marais: en el número 34 se sirve desde 1979. En la misma calle, una pastelería yiddish sigue en manos de la misma familia desde 1946.",
+    "La galette del Moulin de la Galette: los molineros de Montmartre vendían a los paseantes un panecillo de harina de centeno, primero con un vaso de leche y después con el vino de la colina.",
+    "Vino de Montmartre: la viña del Clos Montmartre se plantó en 1933 y da más de una tonelada de uva al año. Lo recaudado va a obras sociales del barrio, y en octubre se celebra la fiesta de la vendimia."
+  ],
+  "funFacts": [
+    "Delante de Notre-Dame, en el suelo, hay un medallón con una rosa de los vientos: el punto cero de las carreteras de Francia. Dicen que quien lo pisa vuelve algún día a París.",
+    "Pont Neuf quiere decir puente nuevo, y sin embargo es el más antiguo de los que hoy cruzan el Sena en París. Lo nuevo era que se hizo sin casas encima y con las primeras aceras de la ciudad.",
+    "La palabra francesa para huelga, grève, viene de la plaza del Ayuntamiento, que se llamó plaza de Grève: allí esperaban los jornaleros a que un patrón los contratara.",
+    "La Torre Eiffel solo tenía permiso para veinte años. Eiffel la salvó convirtiéndola en laboratorio de telegrafía sin hilos y de radio, y en 1910 la ciudad renovó la concesión.",
+    "En el asedio de 1870, con París pasando hambre, se mataron dos elefantes del zoo, Castor y Pollux, y en Navidad el restaurante Voisin servía consomé de elefante.",
+    "Cuentan que la palabra bistró nació en La Mère Catherine, en la place du Tertre, cuando unos cosacos pedían allí la bebida rápido, bistró en ruso. Los lingüistas no se lo creen: la palabra no aparece escrita hasta 1884."
+  ],
+  "coverImageUrl": "file:///android_asset/catalog/images/paris-cover.jpg",
+  "_coverCommons": "https://commons.wikimedia.org/wiki/File:Seine_and_Eiffel_Tower_from_Tour_Saint_Jacques_2013-08.JPG",
+  "practicalGuide": {
+    "lastVerified": "12/2026",
+    "arrival": [],
+    "monuments": [
+      {
+        "name": "Torre Eiffel",
+        "price": "14,80 € a 36,70 €",
+        "bookAheadDays": 0,
+        "note": "Hasta el 10 de enero de 2027: segunda planta por escalera 14,80 €, en ascensor 23,50 €; cima en ascensor 36,70 €. Desde el 11 de enero suben (cima 37,70 €). Gratis menores de 4 años. Compra con hora en la web oficial.",
+        "bookingUrl": "https://www.toureiffel.paris/fr/tarifs-horaires"
+      },
+      {
+        "name": "Museo del Louvre",
+        "price": "22 € o 32 €",
+        "bookAheadDays": 0,
+        "note": "22 € para el Espacio Económico Europeo, 32 € para el resto. Gratis menores de 18 años y residentes del EEE de 18 a 25. Reserva franja horaria. Martes cerrado.",
+        "bookingUrl": "https://www.louvre.fr/visiter/horaires-tarifs"
+      },
+      {
+        "name": "Museo de Orsay",
+        "price": "16 € en línea, 14 € en taquilla",
+        "bookAheadDays": 0,
+        "note": "Gratis menores de 18 años, jóvenes de 18 a 25 de la UE o el EEE y el primer domingo de mes con reserva. Lunes cerrado.",
+        "bookingUrl": "https://billetterie.musee-orsay.fr/fr-FR/accueil"
+      },
+      {
+        "name": "Museo de la Orangerie",
+        "price": "12,50 €",
+        "bookAheadDays": 0,
+        "note": "Reserva hora, también si entras gratis. Gratis menores de 18 años, jóvenes de la UE de 18 a 25 y el primer domingo de mes.",
+        "bookingUrl": "https://billetterie.musee-orangerie.fr/"
+      },
+      {
+        "name": "Museo Rodin",
+        "price": "14 €",
+        "bookAheadDays": 0,
+        "note": "Gratis menores de 18 años, residentes en la UE o el EEE de 18 a 25 y el primer domingo de mes de octubre a marzo. Lunes cerrado.",
+        "bookingUrl": "https://www.musee-rodin.fr/es/planea-tu-visita/informacion-practica"
+      },
+      {
+        "name": "Los Inválidos y tumba de Napoleón",
+        "price": "17 €",
+        "bookAheadDays": 0,
+        "note": "Reducida 12 €. Gratis menores de 18 años. El patio de honor y la catedral se visitan sin entrada.",
+        "bookingUrl": "https://www.musee-armee.fr/votre-visite/horaires-et-tarifs.html"
+      },
+      {
+        "name": "Hôtel de la Marine",
+        "price": "9 € a 17 €",
+        "bookAheadDays": 0,
+        "note": "La plaza es gratis. Recorrido completo 17 €. Gratis menores de 18 años y el primer domingo de mes de noviembre a marzo.",
+        "bookingUrl": "https://www.hotel-de-la-marine.paris/visiter/informations-pratiques"
+      },
+      {
+        "name": "Arco de Triunfo (terraza)",
+        "price": "22 €",
+        "bookAheadDays": 0,
+        "note": "22 € de abril a septiembre; en invierno 18 € por confirmar. Gratis menores de 18 años y jóvenes de la UE de 18 a 25. Se sube a pie, 284 escalones, con el ascensor en obras. La tumba del Soldado Desconocido se ve sin entrada.",
+        "bookingUrl": "https://www.paris-arc-de-triomphe.fr/visiter/informations-pratiques"
+      },
+      {
+        "name": "Ópera Garnier",
+        "price": "15 € o 25 €",
+        "bookAheadDays": 0,
+        "note": "Visita libre: 15 € para el Espacio Económico Europeo, 25 € el resto. Gratis hasta los 12 años. Solo venta en línea.",
+        "bookingUrl": "https://www.operadeparis.fr/visites/palais-garnier"
+      },
+      {
+        "name": "Grand Palais y Petit Palais (exposiciones)",
+        "price": "Según exposición",
+        "bookAheadDays": 0,
+        "note": "Las colecciones permanentes y el jardín del Petit Palais son gratis. En el Grand Palais se paga por exposición y conviene reservar. Lunes cerrado.",
+        "bookingUrl": "https://www.grandpalais.fr/fr/informations-pratiques"
+      },
+      {
+        "name": "Sainte-Chapelle",
+        "price": "16 € o 22 €",
+        "bookAheadDays": 0,
+        "note": "16 € para el Espacio Económico Europeo, 22 € el resto en 2026. Combinada con la Conciergerie desde 23 €. Gratis menores de 18 años.",
+        "bookingUrl": "https://www.sainte-chapelle.fr/visiter/informations-pratiques"
+      },
+      {
+        "name": "Conciergerie",
+        "price": "13 €",
+        "bookAheadDays": 0,
+        "note": "Gratis menores de 18 años. Hay obras y cambios anunciados desde enero de 2027: mira la web antes de ir.",
+        "bookingUrl": "https://www.paris-conciergerie.fr/visiter/informations-pratiques"
+      },
+      {
+        "name": "Torres de Notre-Dame",
+        "price": "16 €",
+        "bookAheadDays": 0,
+        "note": "La catedral es gratis. Las torres solo se venden en línea y con hora. Gratis menores de 18 años.",
+        "bookingUrl": "https://www.tours-notre-dame-de-paris.fr/visiter/informations-pratiques"
+      },
+      {
+        "name": "Panteón",
+        "price": "13 € a 16 €",
+        "bookAheadDays": 0,
+        "note": "16 € de abril a septiembre y 13 € de octubre a marzo. Gratis menores de 18 años y el primer domingo de mes de noviembre a marzo.",
+        "bookingUrl": "https://www.paris-pantheon.fr/visiter/informations-pratiques"
+      },
+      {
+        "name": "Museo de Cluny",
+        "price": "14 € (por confirmar)",
+        "bookAheadDays": 0,
+        "note": "Reducida 12 €. Gratis menores de 18 años y el primer domingo de mes. Lunes cerrado. El frigidario estará en obras de enero a agosto de 2027.",
+        "bookingUrl": "https://billetterie.musee-moyenage.fr/fr"
+      },
+      {
+        "name": "La Sorbona (visita guiada)",
+        "price": "8 € a 12 €",
+        "bookAheadDays": 14,
+        "note": "Solo visita guiada en francés con reserva en línea. Las sesiones se publican con dos a cuatro semanas de antelación. La plaza es gratis.",
+        "bookingUrl": "https://www.billetweb.fr/sorbonne-paris"
+      },
+      {
+        "name": "Museo Delacroix",
+        "price": "9 €",
+        "bookAheadDays": 0,
+        "note": "La iglesia es gratis. Gratis en el museo menores de 18 años y residentes del EEE menores de 26. Martes cerrado.",
+        "bookingUrl": ""
+      },
+      {
+        "name": "Instituto de Francia",
+        "price": "5 € a 15 €",
+        "bookAheadDays": 0,
+        "note": "Visita libre de la cúpula 5 €, guiada 15 €. Gratis menores de 18 años. Con reserva en línea. El puente es gratis.",
+        "bookingUrl": "https://www.institutdefrance.fr/decouvrir-le-palais/"
+      },
+      {
+        "name": "Gran Mezquita de París",
+        "price": "5 €",
+        "bookAheadDays": 0,
+        "note": "Reducida 3 €. La visita con minarete solo se compra en línea y con hora.",
+        "bookingUrl": "https://www.grandemosqueedeparis.fr/visites"
+      },
+      {
+        "name": "Jardin des Plantes: Gran Galería de la Evolución",
+        "price": "13 € (por confirmar)",
+        "bookAheadDays": 0,
+        "note": "El jardín es gratis. La galería cierra los martes. La Galería de Paleontología está en obras, con reapertura anunciada en 2027.",
+        "bookingUrl": "https://www.jardindesplantesdeparis.fr/fr/tarifs-horaires-acces"
+      },
+      {
+        "name": "Cúpula del Sacré-Cœur",
+        "price": "8 €",
+        "bookAheadDays": 0,
+        "note": "Niños hasta 15 años 5 €. La basílica es gratis. Se compra en su taquilla, sin reserva.",
+        "bookingUrl": "https://www.sacre-coeur-montmartre.com/infos-et-visites/visites/visite-du-dome/"
+      },
+      {
+        "name": "Torre Saint-Jacques (subida)",
+        "price": "12 € (última temporada)",
+        "bookAheadDays": 0,
+        "note": "La subida está cerrada por obras y las tarifas de la reapertura no están publicadas. Verla desde la calle es gratis.",
+        "bookingUrl": "https://www.paris.fr/lieux/tour-saint-jacques-5045"
+      },
+      {
+        "name": "Catacumbas",
+        "price": "31 €",
+        "bookAheadDays": 7,
+        "note": "Con audioguía. Reducida 25 €, de 8 a 17 años 15 €. Las entradas salen a la venta 7 días antes. Lunes cerrado.",
+        "bookingUrl": "https://www.catacombes.paris.fr/en/visit/individual-rates"
+      },
+      {
+        "name": "Columna de Julio (visita guiada)",
+        "price": "13 €",
+        "bookAheadDays": 0,
+        "note": "Reducida 6 €. La plaza es gratis. Con reserva. La web anuncia el monumento cerrado hasta finales de enero de 2027: confírmalo.",
+        "bookingUrl": "https://www.colonne-de-juillet.fr/visiter/informations-pratiques"
+      },
+      {
+        "name": "Hôtel de Sully (interiores)",
+        "price": "13 € (por confirmar)",
+        "bookAheadDays": 0,
+        "note": "Patio y jardín gratis. Los salones solo en visita guiada con reserva.",
+        "bookingUrl": "https://www.hotel-de-sully.fr/visiter/informations-pratiques"
+      }
+    ],
+    "luggage": [],
+    "zones": [
+      {
+        "id": "montorgueil-comer",
+        "kind": "comer",
+        "name": "Rue Montorgueil",
+        "summary": "Calle peatonal del viejo camino de las ostras: la pastelería Stohrer, de 1730, y restaurantes históricos como L'Escargot Montorgueil.",
+        "tags": [
+          "Ostras",
+          "Pastelería",
+          "Mercado"
+        ],
+        "bestTime": "Por la mañana, con ambiente de mercado",
+        "gettingThere": "",
+        "latitude": 48.86525,
+        "longitude": 2.34692
+      },
+      {
+        "id": "rosiers-comer",
+        "kind": "comer",
+        "name": "Rue des Rosiers y el Pletzl",
+        "summary": "El viejo barrio judío del Marais: falafel, pastelería yiddish y comercios judíos en pocas calles.",
+        "tags": [
+          "Falafel",
+          "Pastelería yiddish",
+          "Barato"
+        ],
+        "bestTime": "Entre semana por la mañana; el sábado cierran muchas tiendas",
+        "gettingThere": "Metro Saint-Paul (L1)",
+        "latitude": 48.85694,
+        "longitude": 2.35996
+      },
+      {
+        "id": "mouffetard-comer",
+        "kind": "comer",
+        "name": "Rue Mouffetard",
+        "summary": "Calle en cuesta sobre un antiguo camino romano. En su parte baja, hacia Saint-Médard, hay puestos de fruta, quesos y pescado.",
+        "tags": [
+          "Mercado",
+          "Quesos",
+          "Pescado"
+        ],
+        "bestTime": "Por la mañana, de martes a domingo",
+        "gettingThere": "",
+        "latitude": 48.84446,
+        "longitude": 2.34948
+      },
+      {
+        "id": "saint-germain-comer",
+        "kind": "comer",
+        "name": "Saint-Germain-des-Prés y Odéon",
+        "summary": "Los cafés literarios de la orilla izquierda: Les Deux Magots, el Café de Flore y Le Procope, en la cour du Commerce-Saint-André.",
+        "tags": [
+          "Cafés",
+          "Historia",
+          "Terrazas"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Saint-Germain-des-Prés (L4) u Odéon (L4, L10)",
+        "latitude": 48.85401,
+        "longitude": 2.33366
+      },
+      {
+        "id": "galerie-vivienne-compras",
+        "kind": "compras",
+        "name": "Galerie Vivienne y pasajes cubiertos",
+        "summary": "Pasajes del siglo diecinueve con techo de cristal, mosaicos y una librería de viejo. Por la rue Vivienne se llega a Panoramas y Jouffroy.",
+        "tags": [
+          "Pasajes",
+          "Libros antiguos",
+          "Tiendas"
+        ],
+        "bestTime": "A primera hora, con menos gente",
+        "gettingThere": "",
+        "latitude": 48.86619,
+        "longitude": 2.33928
+      },
+      {
+        "id": "village-saint-paul-compras",
+        "kind": "compras",
+        "name": "Village Saint-Paul",
+        "summary": "Cadena de patios unidos en el Marais, junto a la muralla medieval, con anticuarios, galerías y tiendas de diseño.",
+        "tags": [
+          "Antigüedades",
+          "Galerías",
+          "Diseño"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Saint-Paul (L1) o Pont Marie (L7)",
+        "latitude": 48.8536,
+        "longitude": 2.36076
+      },
+      {
+        "id": "bouquinistes-compras",
+        "kind": "compras",
+        "name": "Bouquinistes del Sena",
+        "summary": "Cajas verdes de libreros de viejo sobre el pretil de los muelles, con libros, grabados y carteles. Al lado, Shakespeare and Company.",
+        "tags": [
+          "Libros",
+          "Grabados",
+          "Segunda mano"
+        ],
+        "bestTime": "Por la tarde o en fin de semana; con lluvia, muchas cierran",
+        "gettingThere": "Metro Saint-Michel (L4) y RER B y C",
+        "latitude": 48.85398,
+        "longitude": 2.34403
+      },
+      {
+        "id": "huchette-noche",
+        "kind": "noche",
+        "name": "Rue de la Huchette",
+        "summary": "En el Caveau de la Huchette se toca jazz en sótanos abovedados desde la posguerra. Al lado, el teatro que representa a Ionesco desde 1957.",
+        "tags": [
+          "Jazz",
+          "Teatro",
+          "Bares"
+        ],
+        "bestTime": "Por la noche; los viernes y sábados llega pronto al Caveau",
+        "gettingThere": "Metro Saint-Michel (L4)",
+        "latitude": 48.85289,
+        "longitude": 2.34602
+      },
+      {
+        "id": "contrescarpe-noche",
+        "kind": "noche",
+        "name": "Place de la Contrescarpe",
+        "summary": "La plaza con la que Hemingway abre París era una fiesta. Por la noche se llena de terrazas y estudiantes.",
+        "tags": [
+          "Terrazas",
+          "Estudiantes",
+          "Barrio Latino"
+        ],
+        "bestTime": "Por la noche",
+        "gettingThere": "",
+        "latitude": 48.84446,
+        "longitude": 2.34948
+      },
+      {
+        "id": "montmartre-noche",
+        "kind": "noche",
+        "name": "Montmartre y el Lapin Agile",
+        "summary": "El viejo cabaret de los artistas de Montmartre, donde debutaron Georges Brassens y Claude Nougaro. Se reserva antes y no hay cena.",
+        "tags": [
+          "Cabaret",
+          "Canción francesa"
+        ],
+        "bestTime": "Por la noche, con reserva",
+        "gettingThere": "Metro Abbesses (L12)",
+        "latitude": 48.888,
+        "longitude": 2.33975
+      },
+      {
+        "id": "luxemburgo-aire-libre",
+        "kind": "aire_libre",
+        "name": "Jardín de Luxemburgo",
+        "summary": "El jardín de María de Médicis, con la fuente Médicis y su largo estanque. Las sillas verdes de metal son gratis y se pueden mover.",
+        "tags": [
+          "Pasear",
+          "Fuentes",
+          "Sillas verdes"
+        ],
+        "bestTime": "Cierra al anochecer",
+        "gettingThere": "Porte Médicis, en la rue de Médicis",
+        "latitude": 48.8481,
+        "longitude": 2.33845
+      },
+      {
+        "id": "tullerias-aire-libre",
+        "kind": "aire_libre",
+        "name": "Jardín de las Tullerías",
+        "summary": "Jardín de Le Nôtre entre el Louvre y la Concordia, con estanques, sillas verdes y bronces de Maillol alrededor del Arco del Carrusel.",
+        "tags": [
+          "Pasear",
+          "Estatuas",
+          "Estanques"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Tuileries",
+        "latitude": 48.86172,
+        "longitude": 2.33335
+      },
+      {
+        "id": "canal-saint-martin-aire-libre",
+        "kind": "aire_libre",
+        "name": "Canal Saint-Martin",
+        "summary": "Paseo entre esclusas, pasarelas de hierro y puentes giratorios, frente al Hôtel du Nord.",
+        "tags": [
+          "Pasear",
+          "Esclusas",
+          "Cine"
+        ],
+        "bestTime": "",
+        "gettingThere": "Metro Jacques Bonsergent (L5)",
+        "latitude": 48.87343,
+        "longitude": 2.36398
+      },
+      {
+        "id": "trocadero-aire-libre",
+        "kind": "aire_libre",
+        "name": "Trocadéro y Campo de Marte",
+        "summary": "La mejor vista de la Torre Eiffel, desde la explanada del Palais de Chaillot, y el gran césped del Campo de Marte a sus pies.",
+        "tags": [
+          "Vistas",
+          "Fotos",
+          "Torre Eiffel"
+        ],
+        "bestTime": "Temprano para la foto; de noche la torre centellea cada hora",
+        "gettingThere": "",
+        "latitude": 48.86192,
+        "longitude": 2.2887
+      },
+      {
+        "id": "vert-galant-aire-libre",
+        "kind": "aire_libre",
+        "name": "Square du Vert-Galant",
+        "summary": "El jardín de la punta de la isla de la Cité, bajo el Pont Neuf y casi a ras del agua.",
+        "tags": [
+          "Río",
+          "Pasear",
+          "Atardecer"
+        ],
+        "bestTime": "Si el Sena viene muy crecido, mejor mirarlo desde arriba",
+        "gettingThere": "Metro Pont Neuf (L7)",
+        "latitude": 48.85711,
+        "longitude": 2.34121
+      }
+    ],
+    "zoneNotes": {
+      "aire_libre": "En el Luxemburgo y en las Tullerías las sillas verdes de metal son gratis: coge una y llévala donde quieras."
+    },
+    "zonesLastVerified": "12/2026",
+    "nearbySearches": [
+      "Ostras",
+      "Falafel",
+      "Pastelería",
+      "Bistró"
+    ],
+    "dayCost": {
+      "items": [],
+      "days": []
+    }
+  },
+  "_coverCredit": {
+    "autor": "Zinneke",
+    "licencia": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Seine_and_Eiffel_Tower_from_Tour_Saint_Jacques_2013-08.JPG"
+  }
+}
