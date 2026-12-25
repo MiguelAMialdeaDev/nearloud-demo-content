@@ -5,7 +5,7 @@
   "centerLatitude": 39.4753,
   "centerLongitude": -0.3757,
   "isPremium": false,
-  "revision": 28,
+  "revision": 29,
   "summary": "Valencia mezcla dos mil años de historia con la ciudad más luminosa del Mediterráneo: un casco antiguo que fue romano, árabe y cristiano, la Lonja gótica Patrimonio de la Humanidad, y la huerta que inventó la paella. El centro se recorre a pie; a la Albufera y al mar llegas en autobús o tranvía.",
   "food": [
     "Paella valenciana: la original lleva pollo, conejo, garrofó y judía verde. La valenciana no lleva marisco; la de marisco es otro plato.",
@@ -1169,7 +1169,7 @@
       "audioSizeBytes": 1633743,
       "sha256": "f4b5abc2d434cb0062c961b262eb63f9af2902993d01097d4ae61903f83673e2",
       "durationSeconds": 195,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47457,
       "longitude": -0.37895,
       "geofenceRadiusMeters": 50,
@@ -1302,7 +1302,7 @@
       "audioSizeBytes": 1621569,
       "sha256": "fbf10ce8eb0017216e3b9e6632ee44e5d3f05896d10c70a8220bfb06313e6cfb",
       "durationSeconds": 194,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47283,
       "longitude": -0.37467,
       "geofenceRadiusMeters": 50,
@@ -1593,7 +1593,7 @@
       "audioSizeBytes": 1630140,
       "sha256": "921c98238a9e13e080b47860ca1ef50038265e37de2f785da826573514546332",
       "durationSeconds": 195,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47026,
       "longitude": -0.36395,
       "geofenceRadiusMeters": 50,
@@ -1740,7 +1740,7 @@
       "audioSizeBytes": 1668314,
       "sha256": "4a0ba44f2e7e62d727cc09e77fd357325346d2980f340e39b0ba9e2a014f21a4",
       "durationSeconds": 199,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47132,
       "longitude": -0.32986,
       "geofenceRadiusMeters": 50,
@@ -2470,7 +2470,7 @@
       "audioSizeBytes": 1694029,
       "sha256": "d1e7447e941ad6542ed3ceda68e86928d6d3df830be764780dea5656c92f28f7",
       "durationSeconds": 202,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47692,
       "longitude": -0.37685,
       "geofenceRadiusMeters": 50,
@@ -3682,7 +3682,7 @@
       "audioSizeBytes": 1858782,
       "sha256": "856e8644fdc9ea77b7b8b77dbeb3aab95f4942bd1468120e01e73cbb2a1f6cd8",
       "durationSeconds": 228,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47457,
       "longitude": -0.37895,
       "geofenceRadiusMeters": 50,
@@ -3815,7 +3815,7 @@
       "audioSizeBytes": 1700262,
       "sha256": "882a486104474342a2207564febb20f4221d81ec47374934a9e9e0921688e5b5",
       "durationSeconds": 209,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47283,
       "longitude": -0.37467,
       "geofenceRadiusMeters": 50,
@@ -4106,7 +4106,7 @@
       "audioSizeBytes": 1784908,
       "sha256": "64ab5ab9842bd84b9ee957c9185f35147605e998e637c7a35d08e6933afd6f62",
       "durationSeconds": 218,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47026,
       "longitude": -0.36395,
       "geofenceRadiusMeters": 50,
@@ -4253,7 +4253,7 @@
       "audioSizeBytes": 1912715,
       "sha256": "9a2b314f878bbc7f4883e4949f59b2dffb271235adb7bcb9ff31c79edb95e685",
       "durationSeconds": 233,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47132,
       "longitude": -0.32986,
       "geofenceRadiusMeters": 50,
@@ -4983,7 +4983,7 @@
       "audioSizeBytes": 1802976,
       "sha256": "7d3b81cad88168b5a92500e6440bd6241ab79df0bdbd3d50421508f973615f75",
       "durationSeconds": 221,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 39.47692,
       "longitude": -0.37685,
       "geofenceRadiusMeters": 50,
@@ -5632,7 +5632,7 @@
       "distanceMeters": 950,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5670,7 +5670,7 @@
       "distanceMeters": 1950,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5708,7 +5708,7 @@
       "distanceMeters": 1500,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5746,7 +5746,7 @@
       "distanceMeters": 3100,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5784,7 +5784,7 @@
       "distanceMeters": 1250,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5878,7 +5878,7 @@
       "distanceMeters": 950,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5916,7 +5916,7 @@
       "distanceMeters": 1950,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5954,7 +5954,7 @@
       "distanceMeters": 1500,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5992,7 +5992,7 @@
       "distanceMeters": 3100,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -6030,7 +6030,7 @@
       "distanceMeters": 1250,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,

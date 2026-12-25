@@ -5,7 +5,7 @@
   "centerLatitude": 41.8986,
   "centerLongitude": 12.4769,
   "isPremium": false,
-  "revision": 7,
+  "revision": 8,
   "summary": "Roma se recorre por capas: el Coliseo y el Foro, un Panteón de casi dos mil años que conserva su cúpula, iglesias levantadas sobre templos y plazas barrocas con fuentes de Bernini. Del Coliseo al Vaticano, casi todo se hace a pie.",
   "food": [
     "Carbonara: guanciale (carrillada de cerdo curada), pecorino romano, huevo y pimienta negra. Es uno de los cuatro platos de pasta clásicos de Roma.",
@@ -476,7 +476,7 @@
       "audioSizeBytes": 1761378,
       "sha256": "fd4a48d92eeb50cb1b45cc6f5c47d78fcb139b5e167fec927dfe83c35bfa8f14",
       "durationSeconds": 210,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.89,
       "longitude": 12.49105,
       "geofenceRadiusMeters": 50,
@@ -662,7 +662,7 @@
       "audioSizeBytes": 1673654,
       "sha256": "089c953c45570ec50dd914a7b55294e3ae4b57727f291175ffdc22574cf86a93",
       "durationSeconds": 199,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.90077,
       "longitude": 12.48335,
       "geofenceRadiusMeters": 40,
@@ -836,7 +836,7 @@
       "audioSizeBytes": 1779890,
       "sha256": "6f4440c78e2b4f220ae69f914b01ca990e8b44fb5ac3d8b626ffc952f24e948c",
       "durationSeconds": 212,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.902,
       "longitude": 12.46645,
       "geofenceRadiusMeters": 50,
@@ -1080,7 +1080,7 @@
       "audioSizeBytes": 1750251,
       "sha256": "e5346fd992cd40cecaa98d595dc60bc9737e89fa9c4f092494a552af4c93e9d7",
       "durationSeconds": 210,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.89566,
       "longitude": 12.47207,
       "geofenceRadiusMeters": 40,
@@ -2162,7 +2162,7 @@
       "audioSizeBytes": 1746546,
       "sha256": "f6cf32f320a6b28afbda5d28d316d1cacfea680e9e9a733caa51e73c0f6cb815",
       "durationSeconds": 208,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.89055,
       "longitude": 12.4779,
       "geofenceRadiusMeters": 40,
@@ -2276,7 +2276,7 @@
       "audioSizeBytes": 1823823,
       "sha256": "83453e94bf1733e549bda0e52606e2d9a517d189608a8bcfd4f78246d590d5fa",
       "durationSeconds": 224,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.89,
       "longitude": 12.49105,
       "geofenceRadiusMeters": 50,
@@ -2462,7 +2462,7 @@
       "audioSizeBytes": 1785707,
       "sha256": "56accc85b8236b360dfc4436c5d7df29807fc559b6a4758184e7ba75b42f8330",
       "durationSeconds": 223,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.90077,
       "longitude": 12.48335,
       "geofenceRadiusMeters": 40,
@@ -2636,7 +2636,7 @@
       "audioSizeBytes": 1852904,
       "sha256": "823f4a4fe003e121f528b839a2b541695b5109dbd2321b39d2d1e56bd73329db",
       "durationSeconds": 226,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.902,
       "longitude": 12.46645,
       "geofenceRadiusMeters": 50,
@@ -2880,7 +2880,7 @@
       "audioSizeBytes": 1755777,
       "sha256": "54df9bb9759127262f1273c8626cee38bf57ea4417e6edb8fd8740cef932aac1",
       "durationSeconds": 216,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.89566,
       "longitude": 12.47207,
       "geofenceRadiusMeters": 40,
@@ -3962,7 +3962,7 @@
       "audioSizeBytes": 1805240,
       "sha256": "a70df4be2153a2b4c86c5490aed54cce5aeee41b2e035a4d5d0825ee11b9af69",
       "durationSeconds": 221,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 41.89055,
       "longitude": 12.4779,
       "geofenceRadiusMeters": 40,
@@ -4158,7 +4158,7 @@
       "distanceMeters": 1954,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4191,7 +4191,7 @@
       "distanceMeters": 3200,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4219,7 +4219,7 @@
       "distanceMeters": 1743,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4257,7 +4257,7 @@
       "distanceMeters": 3461,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4290,7 +4290,7 @@
       "distanceMeters": 1767,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4399,7 +4399,7 @@
       "distanceMeters": 1954,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4432,7 +4432,7 @@
       "distanceMeters": 3200,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4460,7 +4460,7 @@
       "distanceMeters": 1743,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4498,7 +4498,7 @@
       "distanceMeters": 3461,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -4531,7 +4531,7 @@
       "distanceMeters": 1767,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,

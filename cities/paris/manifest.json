@@ -12,7 +12,7 @@
   "centerLatitude": 48.8546,
   "centerLongitude": 2.3477,
   "isPremium": false,
-  "revision": 4,
+  "revision": 5,
   "summary": "París nació en una isla del Sena, la Lutecia de los romanos: Notre-Dame y la Sainte-Chapelle en la isla de la Cité, el Louvre, que empezó siendo una fortaleza del siglo doce, la Bastilla y la Concordia de la Revolución, el Arco de Triunfo y los Inválidos de Napoleón y la Torre Eiffel de 1889. Las orillas del Sena son Patrimonio Mundial desde 1991. El centro histórico se recorre a pie, barrio a barrio.",
   "food": [
     "Babá al ron. Cuenta la leyenda que nació cuando Nicolas Stohrer, pastelero del rey Estanislao de Polonia, empapó en vino un kugelhopf que al rey le parecía seco; más tarde el vino se cambió por ron. Stohrer abrió en 1730, en la rue Montorgueil, la que se tiene por la pastelería más antigua de París.",
@@ -813,7 +813,7 @@
       "audioSizeBytes": 1792450,
       "sha256": "61903d7cf64cf0676a4a6f7271830f71391dcbe0bf896af8debb4bf914ae8482",
       "durationSeconds": 214,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.85711,
       "longitude": 2.34121,
       "geofenceRadiusMeters": 50,
@@ -1371,7 +1371,7 @@
       "audioSizeBytes": 1760563,
       "sha256": "d9ecc67cf95f96c80befd5357ceb3a10774b5f20d1674525e16313f7b72b86b8",
       "durationSeconds": 210,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.8551,
       "longitude": 2.3653,
       "geofenceRadiusMeters": 40,
@@ -1518,7 +1518,7 @@
       "audioSizeBytes": 1835974,
       "sha256": "f10952ce1ace3c4331486bee538f5bd50df9e5f2fd0ee194c631b448342174a3",
       "durationSeconds": 219,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.85708,
       "longitude": 2.36299,
       "geofenceRadiusMeters": 40,
@@ -2844,7 +2844,7 @@
       "audioSizeBytes": 1787289,
       "sha256": "410704ef9dd1df950827570684fa9bc0c55e3a7d3f0d91e543c0e1b9fdc1f5a1",
       "durationSeconds": 213,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.86192,
       "longitude": 2.2887,
       "geofenceRadiusMeters": 50,
@@ -3485,7 +3485,7 @@
       "audioSizeBytes": 1849902,
       "sha256": "30904139c64a34f953ec851278399333d1f5b62a369c623df81665dc2d5088d7",
       "durationSeconds": 221,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.8481,
       "longitude": 2.33845,
       "geofenceRadiusMeters": 50,
@@ -3559,7 +3559,7 @@
       "audioSizeBytes": 1932928,
       "sha256": "8df3d0ad88c50d8e56dd7cb08686e373378f8c71281cf8d060bce7b888796a85",
       "durationSeconds": 231,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.85398,
       "longitude": 2.34403,
       "geofenceRadiusMeters": 50,
@@ -5370,7 +5370,7 @@
       "audioSizeBytes": 1923808,
       "sha256": "6bbcf2609606ed13135799199814985c23c6d0459eafabe4b8cfe52e5e51dcc6",
       "durationSeconds": 225,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.85711,
       "longitude": 2.34121,
       "geofenceRadiusMeters": 50,
@@ -5928,7 +5928,7 @@
       "audioSizeBytes": 1833162,
       "sha256": "63c2c50648441b85f882796c2db07331305ea698f195a298d0bacf926a359e03",
       "durationSeconds": 216,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.8551,
       "longitude": 2.3653,
       "geofenceRadiusMeters": 40,
@@ -6075,7 +6075,7 @@
       "audioSizeBytes": 1947957,
       "sha256": "11224e00c0030420a4ae822ac28ac4627f7c560f81d536b930b90dc4cf4b6198",
       "durationSeconds": 228,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.85708,
       "longitude": 2.36299,
       "geofenceRadiusMeters": 40,
@@ -7401,7 +7401,7 @@
       "audioSizeBytes": 1699124,
       "sha256": "0b5b3380682dea9fa70dcae12d847a4bb8bdd18f206f4e6f88fcdccd23803538",
       "durationSeconds": 200,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.86192,
       "longitude": 2.2887,
       "geofenceRadiusMeters": 50,
@@ -8042,7 +8042,7 @@
       "audioSizeBytes": 1885337,
       "sha256": "dc7974f9e10f45d57ee290eed1037ea101fcc8ac73d16d20a1411302ab48e949",
       "durationSeconds": 223,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.8481,
       "longitude": 2.33845,
       "geofenceRadiusMeters": 50,
@@ -8116,7 +8116,7 @@
       "audioSizeBytes": 1981153,
       "sha256": "3280b72aa3de52502c471923ddb1ed7d7b00b38800da4cdc5d4a27c2a6c24d4d",
       "durationSeconds": 229,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 48.85398,
       "longitude": 2.34403,
       "geofenceRadiusMeters": 50,
@@ -9690,7 +9690,7 @@
       "distanceMeters": 3480,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9738,7 +9738,7 @@
       "distanceMeters": 3150,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9781,7 +9781,7 @@
       "distanceMeters": 1980,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9824,7 +9824,7 @@
       "distanceMeters": 2220,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9872,7 +9872,7 @@
       "distanceMeters": 880,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9900,7 +9900,7 @@
       "distanceMeters": 1800,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9948,7 +9948,7 @@
       "distanceMeters": 2430,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9986,7 +9986,7 @@
       "distanceMeters": 4660,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10034,7 +10034,7 @@
       "distanceMeters": 3110,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10163,7 +10163,7 @@
       "distanceMeters": 3480,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10211,7 +10211,7 @@
       "distanceMeters": 3150,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10254,7 +10254,7 @@
       "distanceMeters": 1980,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10297,7 +10297,7 @@
       "distanceMeters": 2220,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10345,7 +10345,7 @@
       "distanceMeters": 880,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10373,7 +10373,7 @@
       "distanceMeters": 1800,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10421,7 +10421,7 @@
       "distanceMeters": 2430,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10459,7 +10459,7 @@
       "distanceMeters": 4660,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -10507,7 +10507,7 @@
       "distanceMeters": 3110,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,

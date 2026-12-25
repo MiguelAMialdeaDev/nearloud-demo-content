@@ -12,7 +12,7 @@
   "centerLatitude": 40.4168,
   "centerLongitude": -3.7038,
   "isPremium": false,
-  "revision": 4,
+  "revision": 5,
   "summary": "Madrid nació como una fortaleza árabe del siglo nueve y es capital desde el siglo dieciséis: la Plaza Mayor de los Austrias, el Palacio Real, el Paseo del Arte con el Prado, el Thyssen y el Reina Sofía, y el Retiro, que con el Paseo del Prado es Patrimonio Mundial desde 2021. El centro histórico se recorre a pie.",
   "food": [
     "Cocido madrileño: garbanzos, verduras y carnes. Se toma en tres vuelcos: primero la sopa, luego los garbanzos con la verdura y al final las carnes. Es plato de invierno.",
@@ -1071,7 +1071,7 @@
       "audioSizeBytes": 1823503,
       "sha256": "25db57f770724419c89502e56cbd5ecfec587d03b0d2063e2b4b5fed06ab6a7b",
       "durationSeconds": 218,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41806,
       "longitude": -3.71222,
       "geofenceRadiusMeters": 50,
@@ -1374,7 +1374,7 @@
       "audioSizeBytes": 1742439,
       "sha256": "f8bfc731dd81061ca053d897f7fad37f0ecbd0e47a225282fe2df09be0f82ef5",
       "durationSeconds": 208,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41268,
       "longitude": -3.7116,
       "geofenceRadiusMeters": 40,
@@ -1679,7 +1679,7 @@
       "audioSizeBytes": 1615632,
       "sha256": "588db953a77888f5df4764644399c17476b9d15cfbafc308a9a2becf4838e37f",
       "durationSeconds": 193,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41471,
       "longitude": -3.7009,
       "geofenceRadiusMeters": 50,
@@ -2008,7 +2008,7 @@
       "audioSizeBytes": 1878563,
       "sha256": "a87c36c8ddd920e213ef5b6fef4ee0cd71036320dd4d6261f610044ed17cd55a",
       "durationSeconds": 224,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41513,
       "longitude": -3.69494,
       "geofenceRadiusMeters": 50,
@@ -2263,7 +2263,7 @@
       "audioSizeBytes": 1582711,
       "sha256": "1d02700cf812486b2a6879e3d7f9ad7e3fb3a60e015f2c344f707bc5d1a9e52e",
       "durationSeconds": 189,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41882,
       "longitude": -3.69356,
       "geofenceRadiusMeters": 50,
@@ -2752,7 +2752,7 @@
       "audioSizeBytes": 1699928,
       "sha256": "a1c96b769a2973d86d8b8f91079eae3652dbbef6f3d6c7b62546d09b5e303419",
       "durationSeconds": 202,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.42418,
       "longitude": -3.71682,
       "geofenceRadiusMeters": 50,
@@ -3439,7 +3439,7 @@
       "audioSizeBytes": 1953425,
       "sha256": "0bb67329c628cfa01c5fab0f84f5a2df71fddea3cbd3ea0b70949c1913b51805",
       "durationSeconds": 230,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41806,
       "longitude": -3.71222,
       "geofenceRadiusMeters": 50,
@@ -3742,7 +3742,7 @@
       "audioSizeBytes": 1905129,
       "sha256": "0eafb438175a71fe1ecbb1c4e6c454489fc2e96c2c48c9cfdb797e39f493670b",
       "durationSeconds": 225,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41268,
       "longitude": -3.7116,
       "geofenceRadiusMeters": 40,
@@ -4047,7 +4047,7 @@
       "audioSizeBytes": 1753543,
       "sha256": "4035b0c8578c1ad469992d8ed6e795470a9b8cbcd98cee05ef3a5ca9680aeb6b",
       "durationSeconds": 204,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41471,
       "longitude": -3.7009,
       "geofenceRadiusMeters": 50,
@@ -4376,7 +4376,7 @@
       "audioSizeBytes": 1962948,
       "sha256": "58be3079ecabbf74b25d83c3804e89efb5dc418163f8ad2dd19b282083dbc130",
       "durationSeconds": 231,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41513,
       "longitude": -3.69494,
       "geofenceRadiusMeters": 50,
@@ -4631,7 +4631,7 @@
       "audioSizeBytes": 1828179,
       "sha256": "f74a130f43bf0430f25d4ac311926c67f5789670fd29de4bf19658a5b5d9bfdd",
       "durationSeconds": 215,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.41882,
       "longitude": -3.69356,
       "geofenceRadiusMeters": 50,
@@ -5120,7 +5120,7 @@
       "audioSizeBytes": 1805771,
       "sha256": "10b638a2879709caab67d85363f34e3eee74ba0866796073aad14bfd0cfe7d03",
       "durationSeconds": 212,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 40.42418,
       "longitude": -3.71682,
       "geofenceRadiusMeters": 50,
@@ -5260,7 +5260,7 @@
       "distanceMeters": 1350,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5303,7 +5303,7 @@
       "distanceMeters": 900,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5331,7 +5331,7 @@
       "distanceMeters": 2200,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5369,7 +5369,7 @@
       "distanceMeters": 1050,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5407,7 +5407,7 @@
       "distanceMeters": 1350,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5440,7 +5440,7 @@
       "distanceMeters": 1250,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5554,7 +5554,7 @@
       "distanceMeters": 1350,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5597,7 +5597,7 @@
       "distanceMeters": 900,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5625,7 +5625,7 @@
       "distanceMeters": 2200,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5663,7 +5663,7 @@
       "distanceMeters": 1050,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5701,7 +5701,7 @@
       "distanceMeters": 1350,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -5734,7 +5734,7 @@
       "distanceMeters": 1250,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,

@@ -5,7 +5,7 @@
   "centerLatitude": 43.545,
   "centerLongitude": -5.6625,
   "isPremium": false,
-  "revision": 10,
+  "revision": 11,
   "summary": "Gijón se recorre a pie: Cimadevilla, el barrio viejo sobre su cerro, el Muro de San Lorenzo, Poniente y el centro. Para la Campa Torres, Veranes y la costa de Perlora, Candás y Luanco, el coche ayuda. Aquí hubo castro astur, termas romanas y astilleros, y en la cuesta del Cholo la sidra se pide por botellas.",
   "food": [
     "Fabada: fabes, las alubias blancas asturianas, cocidas despacio con su compango: chorizo, morcilla y tocino.",
@@ -259,7 +259,7 @@
       "audioSizeBytes": 1716714,
       "sha256": "557a713d7120de0779c7199495f20679d63c3f7a76655f1f510403747d2d853e",
       "durationSeconds": 205,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 43.52444,
       "longitude": -5.6146,
       "geofenceRadiusMeters": 50,
@@ -735,7 +735,7 @@
       "audioSizeBytes": 1729273,
       "sha256": "dcdfb5a326c4f28546f75c2cbd9e8ff697692098186eca6c82dfd88d8abd4996",
       "durationSeconds": 207,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 43.5699,
       "longitude": -5.7023,
       "geofenceRadiusMeters": 50,
@@ -1264,7 +1264,7 @@
       "audioSizeBytes": 1712773,
       "sha256": "e60c354b2b0544899675f6d4ed0585eddce1c33cb647fe5c3d26cb5565c200e6",
       "durationSeconds": 204,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 43.54825,
       "longitude": -5.6411,
       "geofenceRadiusMeters": 40,
@@ -1730,7 +1730,7 @@
       "audioSizeBytes": 1688630,
       "sha256": "925d54377c285b3dec943db4e621843ec654105e0dd68657206c420c89ba365c",
       "durationSeconds": 207,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 43.52444,
       "longitude": -5.6146,
       "geofenceRadiusMeters": 50,
@@ -2206,7 +2206,7 @@
       "audioSizeBytes": 1774289,
       "sha256": "922ed3df95dfe5ff90435fc79a45330faeca393c74573df7758383aed98c6179",
       "durationSeconds": 217,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 43.5699,
       "longitude": -5.7023,
       "geofenceRadiusMeters": 50,
@@ -2735,7 +2735,7 @@
       "audioSizeBytes": 1790024,
       "sha256": "3f605ee445539328540a2f9743243f9c3dc561ef954a6c130c03d27c9f647040",
       "durationSeconds": 220,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 43.54825,
       "longitude": -5.6411,
       "geofenceRadiusMeters": 40,
@@ -3226,7 +3226,7 @@
       "distanceMeters": 2358,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "zone": "Gijón",
       "points": [
         {
@@ -3260,7 +3260,7 @@
       "distanceMeters": 550,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "zone": "Gijón",
       "points": [
         {
@@ -3284,7 +3284,7 @@
       "distanceMeters": 18000,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "travelMode": "car",
       "zone": "Gijón",
       "points": [
@@ -3392,7 +3392,7 @@
       "distanceMeters": 2358,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "zone": "Gijón",
       "points": [
         {
@@ -3426,7 +3426,7 @@
       "distanceMeters": 550,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "zone": "Gijón",
       "points": [
         {
@@ -3450,7 +3450,7 @@
       "distanceMeters": 18000,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "travelMode": "car",
       "zone": "Gijón",
       "points": [

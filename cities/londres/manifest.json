@@ -12,7 +12,7 @@
   "centerLatitude": 51.5074,
   "centerLongitude": -0.1278,
   "isPremium": false,
-  "revision": 6,
+  "revision": 7,
   "summary": "Londres nació como la Londinium romana y creció con dos corazones: la City de los mercaderes, que Christopher Wren rehízo tras el Gran Incendio de 1666, y Westminster, con la abadía de las coronaciones, el Parlamento y el Big Ben. Tiene la Torre de Londres, el British Museum, la National Gallery, los parques reales y el Támesis con sus puentes. Cada barrio se recorre a pie.",
   "food": [
     "Borough Market: mercado de comida junto al puente de Londres, bajo los arcos del tren. Presume de unos mil años de historia y, desde 1998, vende al público productos de sus productores.",
@@ -479,7 +479,7 @@
       "audioSizeBytes": 1647565,
       "sha256": "fccdeebb1e8f62d8e3945885c2825c36032456fe5ad28eccd717a3e5128b69f5",
       "durationSeconds": 196,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.50806,
       "longitude": -0.12806,
       "geofenceRadiusMeters": 50,
@@ -746,7 +746,7 @@
       "audioSizeBytes": 1701194,
       "sha256": "db7b3402425d7e1bf772a9cebf87900bc302d371c73dbd58add96d457f42f7d6",
       "durationSeconds": 204,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.50665,
       "longitude": -0.12932,
       "geofenceRadiusMeters": 50,
@@ -1191,7 +1191,7 @@
       "audioSizeBytes": 1781899,
       "sha256": "fe5c38aec2eecf4060bd01a6dc7954b8533cb094d3e719220189565a065b2dc4",
       "durationSeconds": 213,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.51175,
       "longitude": -0.12327,
       "geofenceRadiusMeters": 50,
@@ -2629,7 +2629,7 @@
       "audioSizeBytes": 1896546,
       "sha256": "d05daaaa05ea2186dbfb3bf3db7a734b67cd9e43e8cab7d2bd5a6df452b6f112",
       "durationSeconds": 227,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.49564,
       "longitude": -0.1764,
       "geofenceRadiusMeters": 40,
@@ -3014,7 +3014,7 @@
       "audioSizeBytes": 1676340,
       "sha256": "5a1ce171cdb81af71582fcbe474c0fc6910363078e97eafa4a5bcc2d93a46594",
       "durationSeconds": 200,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.50968,
       "longitude": -0.09852,
       "geofenceRadiusMeters": 50,
@@ -3199,7 +3199,7 @@
       "audioSizeBytes": 1614793,
       "sha256": "298c3f2ed70d5eda93d5c100f784c40aa865b91aaf0a63071332a132423e2b81",
       "durationSeconds": 193,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.51884,
       "longitude": -0.10432,
       "geofenceRadiusMeters": 40,
@@ -4088,7 +4088,7 @@
       "audioSizeBytes": 1710750,
       "sha256": "647902d105cfa1a84f6ed40e69ce39096b0574a5fe8cf1fee71e9f78f04d3665",
       "durationSeconds": 204,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.50552,
       "longitude": -0.07548,
       "geofenceRadiusMeters": 40,
@@ -4582,7 +4582,7 @@
       "audioSizeBytes": 1819738,
       "sha256": "ab5ba542aac97e7a87e6362a8adb663fdc6d72a583015fe7d7a586e8c6de48ce",
       "durationSeconds": 217,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.47795,
       "longitude": -0.00085,
       "geofenceRadiusMeters": 50,
@@ -4661,7 +4661,7 @@
       "audioSizeBytes": 1768179,
       "sha256": "e1b95967aec48f56027e7576c4967401e131eaaddba8fa76658793d7e372b0d9",
       "durationSeconds": 206,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.50806,
       "longitude": -0.12806,
       "geofenceRadiusMeters": 50,
@@ -4928,7 +4928,7 @@
       "audioSizeBytes": 1868943,
       "sha256": "bba5a186bdc98530b3a5627e84df568ff675413ff3ad6f0b5f125eda19577e9a",
       "durationSeconds": 219,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.50665,
       "longitude": -0.12932,
       "geofenceRadiusMeters": 50,
@@ -5373,7 +5373,7 @@
       "audioSizeBytes": 1897567,
       "sha256": "9f1dea73398b6f564dadc29caad5790a8dfe2e54bce746d9b878fe72bc015ca6",
       "durationSeconds": 223,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.51175,
       "longitude": -0.12327,
       "geofenceRadiusMeters": 50,
@@ -6811,7 +6811,7 @@
       "audioSizeBytes": 1952176,
       "sha256": "bafaa095afd8d80fc370039f762f9b30c5a803ffb2ea8904f57b06ce73db5887",
       "durationSeconds": 228,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.49564,
       "longitude": -0.1764,
       "geofenceRadiusMeters": 40,
@@ -7196,7 +7196,7 @@
       "audioSizeBytes": 1885565,
       "sha256": "918d7cd4f4dae0b979da6910d2d8f9b67ff3b9e164db7e9645d4f56bad50750d",
       "durationSeconds": 222,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.50968,
       "longitude": -0.09852,
       "geofenceRadiusMeters": 50,
@@ -7381,7 +7381,7 @@
       "audioSizeBytes": 1734681,
       "sha256": "68fb688e279581e884c637dc6e36fcfa460b4040907154e7ddb8210b030071ed",
       "durationSeconds": 203,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.51884,
       "longitude": -0.10432,
       "geofenceRadiusMeters": 40,
@@ -8270,7 +8270,7 @@
       "audioSizeBytes": 1826343,
       "sha256": "f936eb33ecb0c42a1c43df0529d0df87343de18f92fdfd5e156fdb57ee684de2",
       "durationSeconds": 214,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.50552,
       "longitude": -0.07548,
       "geofenceRadiusMeters": 40,
@@ -8764,7 +8764,7 @@
       "audioSizeBytes": 1850767,
       "sha256": "56506e44695e5c6d4de06baf36dc854b25bb6f8495aae8ef21e158ecba5f39d5",
       "durationSeconds": 218,
-      "isPremium": false,
+      "isPremium": true,
       "latitude": 51.47795,
       "longitude": -0.00085,
       "geofenceRadiusMeters": 50,
@@ -8940,7 +8940,7 @@
       "distanceMeters": 5300,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -8988,7 +8988,7 @@
       "distanceMeters": 2950,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9021,7 +9021,7 @@
       "distanceMeters": 1350,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9069,7 +9069,7 @@
       "distanceMeters": 4600,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9117,7 +9117,7 @@
       "distanceMeters": 2400,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9160,7 +9160,7 @@
       "distanceMeters": 2300,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9208,7 +9208,7 @@
       "distanceMeters": 3000,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9256,7 +9256,7 @@
       "distanceMeters": 1000,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9375,7 +9375,7 @@
       "distanceMeters": 5300,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9423,7 +9423,7 @@
       "distanceMeters": 2950,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9456,7 +9456,7 @@
       "distanceMeters": 1350,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9504,7 +9504,7 @@
       "distanceMeters": 4600,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9552,7 +9552,7 @@
       "distanceMeters": 2400,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9595,7 +9595,7 @@
       "distanceMeters": 2300,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9643,7 +9643,7 @@
       "distanceMeters": 3000,
       "difficulty": "easy",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
@@ -9691,7 +9691,7 @@
       "distanceMeters": 1000,
       "difficulty": "medium",
       "coverImageUrl": null,
-      "isPremium": false,
+      "isPremium": true,
       "points": [
         {
           "orderIndex": 0,
